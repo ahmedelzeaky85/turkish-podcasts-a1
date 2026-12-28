@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep06",
+ "order": 6,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Bir Günüm",
+ "titleAr": "يومي",
+ "durationSeconds": 891.52,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18662095,
+   "sha256": "869614657f0b7db9b9f996f69c3688a116999f24044427b31fa3d3ac718939bf"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12889449,
+   "sha256": "629694c6f2a043470812b6cf201e6430678517c157956e434e7ecf49efdf6fb9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10417193,
+   "sha256": "1a40cf4f6e859bbb7456f330026e3a37a648c56d24ec64687b68730a918c79aa"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 201,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "ecd848bd",
+  "prefix": "tr-a1-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 17481,
+ "arVttSha256": "8bd3b3f87627f93051488b2eba2b11e8e2f50bc11f0129c3035414501ac39699",
+ "arabicLatinLines": []
+}
