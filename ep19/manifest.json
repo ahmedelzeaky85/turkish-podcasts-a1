@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep19",
+ "order": 19,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "İş Görüşmesi",
+ "titleAr": "مقابلة العمل",
+ "durationSeconds": 884.32,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18889343,
+   "sha256": "595066eda013e97a58930b4103b79b83c589ca68badbfb0e726c2308df4ec9da"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12474349,
+   "sha256": "da026850ff82a7cf94f6900cf82b3f74cd12c2be76b33ecedcdb869ae7803af2"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10156274,
+   "sha256": "11739cc150b8fd21c768365d1de484f28ad2684a9056363fbec5db1b6293ad38"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 185,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 185,
+  "ver": "d4aa06b3",
+  "prefix": "tr-a1-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 16510,
+ "arVttSha256": "a5d6fd11764e9d2588163a64f8611839d1a0a011d8bff9c605146680c7c02ba8",
+ "arabicLatinLines": []
+}
