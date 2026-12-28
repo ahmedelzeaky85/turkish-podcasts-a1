@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep09",
+ "order": 9,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Yol Tarifi",
+ "titleAr": "إرشادات الطريق",
+ "durationSeconds": 857.07,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17557907,
+   "sha256": "91261be22846da5d9e44523bb82ab8fe4d81c108de609441e64d8d7bc453c102"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12227196,
+   "sha256": "7d4a8c4fafd83b8a246981c91d50176f5201802052f486f2ac456c42f336dc0f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9899156,
+   "sha256": "ac824f382e77bf4476cc19e54086ca8804725f5c34eada86b880310f11671242"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 194,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 194,
+  "ver": "02f06ef9",
+  "prefix": "tr-a1-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 17438,
+ "arVttSha256": "793d96e7f8d6261f130048b539ded089ed768358b2a91477967ab779d217801f",
+ "arabicLatinLines": []
+}
