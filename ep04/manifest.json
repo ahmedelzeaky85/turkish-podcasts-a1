@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep04",
+ "order": 4,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Pazarda Alışveriş",
+ "titleAr": "التسوق في السوق",
+ "durationSeconds": 838.76,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17167466,
+   "sha256": "8eeb93461f768f3be8a18c65c4a18c0d999b5955a78df16952914e703677725e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11905565,
+   "sha256": "acf8fe53c8cc3b148a262f4487bf1f52f08e99bff634eb6a0259cab7aceef4bb"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9596125,
+   "sha256": "d66d1beb4583405cc41660ebae9588b659b528438a270b853f787f450d36462d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 189,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 189,
+  "ver": "6a5e578c",
+  "prefix": "tr-a1-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 16086,
+ "arVttSha256": "39e66b22e1223e0eb7d6607e7488acffddfefb5759a8d7f1f26d244139eb0a16",
+ "arabicLatinLines": []
+}

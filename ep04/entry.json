@@ -1,0 +1,1546 @@
+{
+ "id": "tr-a1-ep04",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 4,
+ "titleEn": "Pazarda Alışveriş",
+ "titleAr": "التسوق في السوق",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 838.76,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Merhaba ve «Türkçe Kolay»a hoş geldiniz.",
+   "ar": "أهلاً بكم في «توركجه كولاي».",
+   "start": 0.0,
+   "end": 3.4
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, A1 seviyesi, dördüncü bölüm.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة الرابعة.",
+   "start": 3.75,
+   "end": 7.47
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugünün hikâyesi: «Pazarda Alışveriş»",
+   "ar": "قصة اليوم: «التسوق في السوق»",
+   "start": 7.82,
+   "end": 11.78
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Elif ve Kerem pazara gidiyor. Meyve, sebze ve peynir alıyorlar.",
+   "ar": "تذهب إليف وكريم إلى السوق. يشتريان فاكهة وخضاراً وجبناً.",
+   "start": 12.13,
+   "end": 18.57
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم كرّروا بصوت عالٍ.",
+   "start": 18.92,
+   "end": 23.72
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Bugünün kelimeleri: pazar, fiyat, kilo, para ve çanta.",
+   "ar": "كلمات اليوم: السوق، والسعر، والكيلو، والمال، والحقيبة.",
+   "start": 24.07,
+   "end": 31.55
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Türkçede sayılar kolay: bir, iki, üç, dört, beş.",
+   "ar": "الأعداد في التركية سهلة: واحد، اثنان، ثلاثة، أربعة، خمسة.",
+   "start": 31.9,
+   "end": 38.78
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra cümleleri tekrar ediyoruz.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء نكرّر الجمل.",
+   "start": 39.13,
+   "end": 45.65
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on önemli cümleyi birlikte söylüyoruz.",
+   "ar": "وفي النهاية نقول معاً عشر جمل أساسية.",
+   "start": 46.0,
+   "end": 50.24
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.59,
+   "end": 53.23
+  },
+  {
+   "n": 11,
+   "speaker": "Kerem",
+   "en": "İşte pazar. Bugün çok kalabalık.",
+   "ar": "ها هو السوق. مزدحم جداً اليوم.",
+   "start": 54.23,
+   "end": 57.51
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Evet. Önce ne alalım?",
+   "ar": "نعم. ماذا نشتري أولاً؟",
+   "start": 57.86,
+   "end": 60.14
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Domates ve salatalık. Sonra peynir.",
+   "ar": "طماطم وخيار. ثم الجبن.",
+   "start": 60.49,
+   "end": 64.81
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Domates nerede?",
+   "ar": "أين الطماطم؟",
+   "start": 65.16,
+   "end": 66.92
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Şurada, solda. Adam çok kibar.",
+   "ar": "هناك، على اليسار. الرجل لطيف جداً.",
+   "start": 67.27,
+   "end": 70.75
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Merhaba. Domates ne kadar?",
+   "ar": "مرحباً. بكم الطماطم؟",
+   "start": 71.1,
+   "end": 73.54
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Kilosu on lira.",
+   "ar": "الكيلو بعشرة ليرات.",
+   "start": 73.89,
+   "end": 75.89
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Bir kilo domates, lütfen.",
+   "ar": "كيلو طماطم، من فضلك.",
+   "start": 76.24,
+   "end": 78.28
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Başka bir şey?",
+   "ar": "شيء آخر؟",
+   "start": 78.63,
+   "end": 79.99
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Salatalık da var mı?",
+   "ar": "هل يوجد خيار أيضاً؟",
+   "start": 80.34,
+   "end": 82.14
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "Var. İki salatalık kaç lira?",
+   "ar": "نعم. بكم خيارتان؟",
+   "start": 82.49,
+   "end": 85.45
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "İki salatalık beş lira.",
+   "ar": "خيارتان بخمس ليرات.",
+   "start": 85.8,
+   "end": 88.0
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "O zaman iki salatalık alalım.",
+   "ar": "إذن لنأخذ خيارتين.",
+   "start": 88.35,
+   "end": 90.79
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Toplam on beş lira, değil mi?",
+   "ar": "المجموع خمس عشرة ليرة، أليس كذلك؟",
+   "start": 91.14,
+   "end": 93.34
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "Evet, on beş lira. Buyurun.",
+   "ar": "نعم، خمس عشرة ليرة. تفضّلوا.",
+   "start": 93.69,
+   "end": 96.21
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Teşekkür ederim. İyi günler.",
+   "ar": "شكراً لك. نهاراً سعيداً.",
+   "start": 96.56,
+   "end": 98.96
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "Peynirci şurada. Peynir çok taze.",
+   "ar": "بائع الجبن هناك. الجبن طازج جداً.",
+   "start": 99.31,
+   "end": 103.11
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Beyaz peynir sever misin?",
+   "ar": "هل تحب الجبن الأبيض؟",
+   "start": 103.46,
+   "end": 105.78
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Çok severim. Kahvaltıda her gün yerim.",
+   "ar": "أحبه كثيراً. آكله كل يوم في الفطور.",
+   "start": 106.13,
+   "end": 109.57
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Yarım kilo beyaz peynir, lütfen.",
+   "ar": "نصف كيلو جبن أبيض، من فضلك.",
+   "start": 109.92,
+   "end": 112.76
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Zeytin de alalım mı?",
+   "ar": "هل نأخذ زيتوناً أيضاً؟",
+   "start": 113.11,
+   "end": 114.99
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Alalım. İki yüz gram zeytin.",
+   "ar": "لنأخذ. مئتا غرام من الزيتون.",
+   "start": 115.34,
+   "end": 118.22
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Bu pazarda her şey var.",
+   "ar": "في هذا السوق كل شيء موجود.",
+   "start": 118.57,
+   "end": 120.93
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Fiyatlar da iyi.",
+   "ar": "والأسعار أيضاً جيدة.",
+   "start": 121.28,
+   "end": 122.84
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "Evet, marketten daha iyi.",
+   "ar": "نعم، أفضل من السوق الصغير.",
+   "start": 123.19,
+   "end": 125.63
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Param kaldı mı?",
+   "ar": "هل بقي معي مال؟",
+   "start": 125.98,
+   "end": 127.66
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Evet, çantanda para var.",
+   "ar": "نعم، في حقيبتك مال.",
+   "start": 128.01,
+   "end": 130.41
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Güzel. Meyve de alalım.",
+   "ar": "جميل. لنأخذ فاكهة أيضاً.",
+   "start": 130.76,
+   "end": 132.92
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Birinci bölüm bitti. Önemli cümleleri bir daha dinleyelim.",
+   "ar": "انتهى الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 133.92,
+   "end": 138.12
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Pazar çok kalabalık.",
+   "ar": "السوق مزدحم جداً.",
+   "start": 138.47,
+   "end": 140.67
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Bir daha: Pazar çok kalabalık. Sıra sizde.",
+   "ar": "مرة أخرى: السوق مزدحم جداً. دوركم.",
+   "start": 141.02,
+   "end": 146.02
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Domates ne kadar?",
+   "ar": "بكم الطماطم؟",
+   "start": 151.7,
+   "end": 153.62
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Bir daha: Domates ne kadar? Sıra sizde.",
+   "ar": "مرة أخرى: بكم الطماطم؟ دوركم.",
+   "start": 153.97,
+   "end": 158.97
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Kilosu on lira.",
+   "ar": "الكيلو بعشرة ليرات.",
+   "start": 164.65,
+   "end": 166.53
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Bir daha: Kilosu on lira. Sıra sizde.",
+   "ar": "مرة أخرى: الكيلو بعشرة ليرات. دوركم.",
+   "start": 166.88,
+   "end": 171.32
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir kilo domates, lütfen.",
+   "ar": "كيلو طماطم، من فضلك.",
+   "start": 177.0,
+   "end": 179.4
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kilo domates, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: كيلو طماطم، من فضلك. دوركم.",
+   "start": 179.75,
+   "end": 185.23
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Başka bir şey?",
+   "ar": "شيء آخر؟",
+   "start": 190.91,
+   "end": 192.39
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Bir daha: Başka bir şey? Sıra sizde.",
+   "ar": "مرة أخرى: شيء آخر؟ دوركم.",
+   "start": 192.74,
+   "end": 196.74
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "İki salatalık beş lira.",
+   "ar": "خيارتان بخمس ليرات.",
+   "start": 202.42,
+   "end": 204.74
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Bir daha: İki salatalık beş lira. Sıra sizde.",
+   "ar": "مرة أخرى: خيارتان بخمس ليرات. دوركم.",
+   "start": 205.09,
+   "end": 210.21
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Toplam on beş lira.",
+   "ar": "المجموع خمس عشرة ليرة.",
+   "start": 215.89,
+   "end": 217.77
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Bir daha: Toplam on beş lira. Sıra sizde.",
+   "ar": "مرة أخرى: المجموع خمس عشرة ليرة. دوركم.",
+   "start": 218.12,
+   "end": 221.96
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Yarım kilo beyaz peynir.",
+   "ar": "نصف كيلو جبن أبيض.",
+   "start": 227.64,
+   "end": 230.04
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarım kilo beyaz peynir. Sıra sizde.",
+   "ar": "مرة أخرى: نصف كيلو جبن أبيض. دوركم.",
+   "start": 230.39,
+   "end": 235.31
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Elma ne kadar?",
+   "ar": "بكم التفاح؟",
+   "start": 236.31,
+   "end": 237.91
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Kilosu yirmi lira. Biraz pahalı.",
+   "ar": "الكيلو بعشرين ليرة. غالٍ قليلاً.",
+   "start": 238.26,
+   "end": 241.1
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "Evet ama elma çok güzel.",
+   "ar": "نعم، لكن التفاح لذيذ جداً.",
+   "start": 241.45,
+   "end": 244.05
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Bir kilo elma alalım.",
+   "ar": "لنأخذ كيلو تفاح.",
+   "start": 244.4,
+   "end": 246.16
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Portakal da var. Portakal kilosu on beş lira.",
+   "ar": "يوجد برتقال أيضاً. كيلو البرتقال بخمس عشرة ليرة.",
+   "start": 246.51,
+   "end": 250.39
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "İki kilo portakal, lütfen.",
+   "ar": "كيلوغرامان من البرتقال، من فضلك.",
+   "start": 250.74,
+   "end": 253.54
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Şimdi kaç lira oldu?",
+   "ar": "كم صار المجموع الآن؟",
+   "start": 253.89,
+   "end": 255.89
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Hesaplayalım. Otuz beş lira.",
+   "ar": "لنحسب. خمس وثلاثون ليرة.",
+   "start": 256.24,
+   "end": 259.16
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Cebimde elli lira var.",
+   "ar": "في جيبي خمسون ليرة.",
+   "start": 259.51,
+   "end": 262.11
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Yeter. Ben de ödeyeyim.",
+   "ar": "يكفي. سأدفع أنا أيضاً.",
+   "start": 262.46,
+   "end": 264.82
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Hayır, bugün ben ödüyorum.",
+   "ar": "لا، أنا أدفع اليوم.",
+   "start": 265.17,
+   "end": 267.29
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "O zaman çay benden.",
+   "ar": "إذن الشاي عليّ.",
+   "start": 267.64,
+   "end": 269.52
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "Anlaştık.",
+   "ar": "اتفقنا.",
+   "start": 269.87,
+   "end": 271.07
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Sayıları biliyor musun?",
+   "ar": "هل تعرف الأعداد؟",
+   "start": 271.42,
+   "end": 273.42
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "Biliyorum: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on.",
+   "ar": "أعرفها: واحد، اثنان، ثلاثة، أربعة، خمسة، ستة، سبعة، ثمانية، تسعة، عشرة.",
+   "start": 273.77,
+   "end": 286.81
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Sonra yirmi, otuz, kırk, elli.",
+   "ar": "ثم عشرون، ثلاثون، أربعون، خمسون.",
+   "start": 287.16,
+   "end": 292.32
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "Ve yüz. Yüz lira çok para.",
+   "ar": "ومئة. مئة ليرة مال كثير.",
+   "start": 292.67,
+   "end": 295.67
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Evet. Ama her şey pahalı.",
+   "ar": "نعم. لكن كل شيء غالٍ.",
+   "start": 296.02,
+   "end": 298.62
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Doğru. Yine de pazar iyi.",
+   "ar": "صحيح. ومع ذلك السوق جيد.",
+   "start": 298.97,
+   "end": 301.57
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Çantayı ben taşıyayım.",
+   "ar": "دعني أحمل الحقيبة.",
+   "start": 301.92,
+   "end": 303.64
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "Ağır mı?",
+   "ar": "هل هي ثقيلة؟",
+   "start": 303.99,
+   "end": 305.31
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Değil. Sadece meyve ve sebze.",
+   "ar": "لا. فقط فاكهة وخضار.",
+   "start": 305.66,
+   "end": 308.58
+  },
+  {
+   "n": 78,
+   "speaker": "Kerem",
+   "en": "Sen güçlüsün.",
+   "ar": "أنت قوية.",
+   "start": 308.93,
+   "end": 310.73
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Eczacıyım, kutular taşıyorum.",
+   "ar": "أنا صيدلانية، أحمل صناديق.",
+   "start": 311.08,
+   "end": 313.8
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Bu ikinci bölümdü. Önemli cümleleri bir daha dinleyelim.",
+   "ar": "كان هذا الجزء الثاني. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 314.8,
+   "end": 318.76
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Elma ne kadar?",
+   "ar": "بكم التفاح؟",
+   "start": 319.11,
+   "end": 320.83
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Bir daha: Elma ne kadar? Sıra sizde.",
+   "ar": "مرة أخرى: بكم التفاح؟ دوركم.",
+   "start": 321.18,
+   "end": 325.62
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Biraz pahalı.",
+   "ar": "غالٍ قليلاً.",
+   "start": 331.3,
+   "end": 332.82
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Bir daha: Biraz pahalı. Sıra sizde.",
+   "ar": "مرة أخرى: غالٍ قليلاً. دوركم.",
+   "start": 333.17,
+   "end": 337.69
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Bir kilo elma alalım.",
+   "ar": "لنأخذ كيلو تفاح.",
+   "start": 343.37,
+   "end": 345.33
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kilo elma alalım. Sıra sizde.",
+   "ar": "مرة أخرى: لنأخذ كيلو تفاح. دوركم.",
+   "start": 345.68,
+   "end": 350.96
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "İki kilo portakal, lütfen.",
+   "ar": "كيلوغرامان من البرتقال، من فضلك.",
+   "start": 356.64,
+   "end": 359.2
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir daha: İki kilo portakal, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: كيلوغرامان من البرتقال، من فضلك. دوركم.",
+   "start": 359.55,
+   "end": 365.39
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Kaç lira oldu?",
+   "ar": "كم صار المجموع؟",
+   "start": 371.07,
+   "end": 372.63
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Bir daha: Kaç lira oldu? Sıra sizde.",
+   "ar": "مرة أخرى: كم صار المجموع؟ دوركم.",
+   "start": 372.98,
+   "end": 377.74
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Otuz beş lira.",
+   "ar": "خمس وثلاثون ليرة.",
+   "start": 383.42,
+   "end": 385.02
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bir daha: Otuz beş lira. Sıra sizde.",
+   "ar": "مرة أخرى: خمس وثلاثون ليرة. دوركم.",
+   "start": 385.37,
+   "end": 389.89
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bugün ben ödüyorum.",
+   "ar": "أنا أدفع اليوم.",
+   "start": 395.57,
+   "end": 397.17
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Bir daha: Bugün ben ödüyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أنا أدفع اليوم. دوركم.",
+   "start": 397.52,
+   "end": 401.96
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "O zaman çay benden.",
+   "ar": "إذن الشاي عليّ.",
+   "start": 407.64,
+   "end": 409.48
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Bir daha: O zaman çay benden. Sıra sizde.",
+   "ar": "مرة أخرى: إذن الشاي عليّ. دوركم.",
+   "start": 409.83,
+   "end": 414.03
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Akşam. Elif mutfakta çantayı açıyor.",
+   "ar": "المساء. تفتح إليف الحقيبة في المطبخ.",
+   "start": 415.03,
+   "end": 418.91
+  },
+  {
+   "n": 98,
+   "speaker": "Kerem",
+   "en": "Çanta çok ağır oldu.",
+   "ar": "صارت الحقيبة ثقيلة جداً.",
+   "start": 419.26,
+   "end": 421.26
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Evet, ama yarın kahvaltı güzel olacak.",
+   "ar": "نعم، لكن الفطور غداً سيكون لذيذاً.",
+   "start": 421.61,
+   "end": 425.17
+  },
+  {
+   "n": 100,
+   "speaker": "Kerem",
+   "en": "Peynir nerede?",
+   "ar": "أين الجبن؟",
+   "start": 425.52,
+   "end": 427.04
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Buzdolabında. Zeytin de buzdolabında.",
+   "ar": "في الثلاجة. والزيتون أيضاً في الثلاجة.",
+   "start": 427.39,
+   "end": 430.55
+  },
+  {
+   "n": 102,
+   "speaker": "Kerem",
+   "en": "Meyve nerede?",
+   "ar": "وأين الفاكهة؟",
+   "start": 430.9,
+   "end": 432.38
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Masada. Yıkamam lazım.",
+   "ar": "على الطاولة. يجب أن أغسلها.",
+   "start": 432.73,
+   "end": 435.45
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Ben yıkarım.",
+   "ar": "سأغسلها أنا.",
+   "start": 435.8,
+   "end": 437.04
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Teşekkür ederim. Ben çay yapayım.",
+   "ar": "شكراً. سأُعِدّ الشاي أنا.",
+   "start": 437.39,
+   "end": 440.19
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Bugün kaç lira harcadık?",
+   "ar": "كم أنفقنا اليوم؟",
+   "start": 440.54,
+   "end": 442.34
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Elli lira. Bence iyi.",
+   "ar": "خمسون ليرة. أظن أنه جيد.",
+   "start": 442.69,
+   "end": 445.09
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Marketten daha iyi.",
+   "ar": "أفضل من السوق الصغير.",
+   "start": 445.44,
+   "end": 447.32
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Yarın da ekmek lazım.",
+   "ar": "غداً نحتاج خبزاً أيضاً.",
+   "start": 447.67,
+   "end": 449.63
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Fırın sabah yedide açılıyor.",
+   "ar": "المخبز يفتح في السابعة صباحاً.",
+   "start": 449.98,
+   "end": 452.54
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "O zaman erken giderim.",
+   "ar": "إذن سأذهب مبكراً.",
+   "start": 452.89,
+   "end": 454.97
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Ben de gelirim.",
+   "ar": "سآتي أنا أيضاً.",
+   "start": 455.32,
+   "end": 456.68
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "İki komşu, bir ekmek.",
+   "ar": "جاران، ورغيف خبز.",
+   "start": 457.03,
+   "end": 459.55
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Küçük şeyler güzel.",
+   "ar": "الأشياء الصغيرة جميلة.",
+   "start": 459.9,
+   "end": 462.22
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Haklısın.",
+   "ar": "أنت على حق.",
+   "start": 462.57,
+   "end": 463.85
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "Yarın görüşürüz.",
+   "ar": "أراك غداً.",
+   "start": 464.2,
+   "end": 465.76
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Görüşürüz. İyi geceler.",
+   "ar": "إلى اللقاء. ليلة سعيدة.",
+   "start": 466.11,
+   "end": 468.47
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Elif mutfakta gülümsüyor. Bugün güzel bir gündü.",
+   "ar": "تبتسم إليف في المطبخ. كان اليوم يوماً جميلاً.",
+   "start": 468.82,
+   "end": 472.98
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Bu üçüncü bölümdü. Son önemli cümleler.",
+   "ar": "كان هذا الجزء الثالث. آخر الجمل المهمة.",
+   "start": 473.98,
+   "end": 477.54
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Çanta çok ağır oldu.",
+   "ar": "صارت الحقيبة ثقيلة جداً.",
+   "start": 477.89,
+   "end": 480.25
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Bir daha: Çanta çok ağır oldu. Sıra sizde.",
+   "ar": "مرة أخرى: صارت الحقيبة ثقيلة جداً. دوركم.",
+   "start": 480.6,
+   "end": 485.68
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Peynir buzdolabında.",
+   "ar": "الجبن في الثلاجة.",
+   "start": 491.36,
+   "end": 493.4
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Bir daha: Peynir buzdolabında. Sıra sizde.",
+   "ar": "مرة أخرى: الجبن في الثلاجة. دوركم.",
+   "start": 493.75,
+   "end": 498.35
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Yıkamam lazım.",
+   "ar": "يجب أن أغسلها.",
+   "start": 504.03,
+   "end": 505.55
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Bir daha: Yıkamam lazım. Sıra sizde.",
+   "ar": "مرة أخرى: يجب أن أغسلها. دوركم.",
+   "start": 505.9,
+   "end": 510.42
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Kaç lira harcadık?",
+   "ar": "كم أنفقنا؟",
+   "start": 516.1,
+   "end": 518.14
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Bir daha: Kaç lira harcadık? Sıra sizde.",
+   "ar": "مرة أخرى: كم أنفقنا؟ دوركم.",
+   "start": 518.49,
+   "end": 522.97
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Elli lira.",
+   "ar": "خمسون ليرة.",
+   "start": 528.65,
+   "end": 530.49
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Bir daha: Elli lira. Sıra sizde.",
+   "ar": "مرة أخرى: خمسون ليرة. دوركم.",
+   "start": 530.84,
+   "end": 534.72
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Yarın ekmek lazım.",
+   "ar": "غداً نحتاج خبزاً.",
+   "start": 540.4,
+   "end": 542.4
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarın ekmek lazım. Sıra sizde.",
+   "ar": "مرة أخرى: غداً نحتاج خبزاً. دوركم.",
+   "start": 542.75,
+   "end": 546.91
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Fırın sabah yedide açılıyor.",
+   "ar": "المخبز يفتح في السابعة صباحاً.",
+   "start": 552.59,
+   "end": 555.47
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Bir daha: Fırın sabah yedide açılıyor. Sıra sizde.",
+   "ar": "مرة أخرى: المخبز يفتح في السابعة صباحاً. دوركم.",
+   "start": 555.82,
+   "end": 561.14
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "İyi geceler.",
+   "ar": "ليلة سعيدة.",
+   "start": 566.82,
+   "end": 568.1
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Bir daha: İyi geceler. Sıra sizde.",
+   "ar": "مرة أخرى: ليلة سعيدة. دوركم.",
+   "start": 568.45,
+   "end": 572.41
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Son olarak sekiz cümle. Okumadan tekrar edin.",
+   "ar": "في النهاية ثماني جمل. كرّروا بعدي، دون قراءة.",
+   "start": 573.41,
+   "end": 577.81
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Domates ne kadar?",
+   "ar": "بكم الطماطم؟",
+   "start": 578.16,
+   "end": 580.0
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Bir kilo, lütfen.",
+   "ar": "كيلو واحد، من فضلك.",
+   "start": 580.35,
+   "end": 582.27
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Yarım kilo peynir.",
+   "ar": "نصف كيلو جبن.",
+   "start": 582.62,
+   "end": 584.46
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Toplam kaç lira?",
+   "ar": "المجموع كم ليرة؟",
+   "start": 584.81,
+   "end": 586.85
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Çok pahalı.",
+   "ar": "غالٍ جداً.",
+   "start": 587.2,
+   "end": 588.72
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Pazar kalabalık.",
+   "ar": "السوق مزدحم.",
+   "start": 589.07,
+   "end": 590.95
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Ben ödüyorum.",
+   "ar": "أنا أدفع.",
+   "start": 591.3,
+   "end": 592.82
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Yarın görüşürüz.",
+   "ar": "أراك غداً.",
+   "start": 593.17,
+   "end": 594.77
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Son alıştırma: altı cümle. Sayılar ve fiyatlar.",
+   "ar": "آخر تدريب: ست جمل عن الأعداد والأسعار.",
+   "start": 595.77,
+   "end": 600.57
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Bir kilo elma yirmi lira.",
+   "ar": "كيلو التفاح بعشرين ليرة.",
+   "start": 600.92,
+   "end": 603.52
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "İki ekmek alıyorum.",
+   "ar": "أشتري رغيفي خبز.",
+   "start": 603.87,
+   "end": 605.55
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Üç kilo portakal çok.",
+   "ar": "ثلاثة كيلو من البرتقال كثير.",
+   "start": 605.9,
+   "end": 608.18
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "On beş lira yeter.",
+   "ar": "خمس عشرة ليرة تكفي.",
+   "start": 608.53,
+   "end": 610.21
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Cebimde elli lira var.",
+   "ar": "في جيبي خمسون ليرة.",
+   "start": 610.56,
+   "end": 612.68
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Yüz lira çok para.",
+   "ar": "مئة ليرة مال كثير.",
+   "start": 613.03,
+   "end": 614.95
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Şimdi tekrar zamanı. Bugünün hikâyesinden on önemli cümle.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 615.95,
+   "end": 621.27
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Her cümleyi iki kere söylüyorum. İkinci seferde siz de söyleyin.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 621.62,
+   "end": 626.42
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Numara bir. Pazar çok kalabalık.",
+   "ar": "رقم واحد. السوق مزدحم جداً.",
+   "start": 626.77,
+   "end": 630.21
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Bir daha: Pazar çok kalabalık. Sıra sizde.",
+   "ar": "مرة أخرى: السوق مزدحم جداً. دوركم.",
+   "start": 630.56,
+   "end": 635.0
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Numara iki. Domates ne kadar?",
+   "ar": "رقم اثنان. بكم الطماطم؟",
+   "start": 640.68,
+   "end": 643.76
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Bir daha: Domates ne kadar? Sıra sizde.",
+   "ar": "مرة أخرى: بكم الطماطم؟ دوركم.",
+   "start": 644.11,
+   "end": 648.75
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Numara üç. Kilosu on lira.",
+   "ar": "رقم ثلاثة. الكيلو بعشرة ليرات.",
+   "start": 654.43,
+   "end": 657.39
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Bir daha: Kilosu on lira. Sıra sizde.",
+   "ar": "مرة أخرى: الكيلو بعشرة ليرات. دوركم.",
+   "start": 657.74,
+   "end": 662.1
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Numara dört. Bir kilo domates, lütfen.",
+   "ar": "رقم أربعة. كيلو طماطم، من فضلك.",
+   "start": 667.78,
+   "end": 671.14
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kilo domates, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: كيلو طماطم، من فضلك. دوركم.",
+   "start": 671.49,
+   "end": 676.61
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Numara beş. Yarım kilo peynir.",
+   "ar": "رقم خمسة. نصف كيلو جبن.",
+   "start": 682.29,
+   "end": 685.33
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarım kilo peynir. Sıra sizde.",
+   "ar": "مرة أخرى: نصف كيلو جبن. دوركم.",
+   "start": 685.68,
+   "end": 690.6
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Numara altı. Toplam on beş lira.",
+   "ar": "رقم ستة. المجموع خمس عشرة ليرة.",
+   "start": 696.28,
+   "end": 699.72
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Bir daha: Toplam on beş lira. Sıra sizde.",
+   "ar": "مرة أخرى: المجموع خمس عشرة ليرة. دوركم.",
+   "start": 700.07,
+   "end": 704.95
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Numara yedi. Biraz pahalı.",
+   "ar": "رقم سبعة. غالٍ قليلاً.",
+   "start": 710.63,
+   "end": 713.67
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Bir daha: Biraz pahalı. Sıra sizde.",
+   "ar": "مرة أخرى: غالٍ قليلاً. دوركم.",
+   "start": 714.02,
+   "end": 718.54
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Numara sekiz. Bugün ben ödüyorum.",
+   "ar": "رقم ثمانية. أنا أدفع اليوم.",
+   "start": 724.22,
+   "end": 727.22
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Bir daha: Bugün ben ödüyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أنا أدفع اليوم. دوركم.",
+   "start": 727.57,
+   "end": 732.49
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Numara dokuz. Elli lira harcadık.",
+   "ar": "رقم تسعة. أنفقنا خمسين ليرة.",
+   "start": 738.17,
+   "end": 741.73
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Bir daha: Elli lira harcadık. Sıra sizde.",
+   "ar": "مرة أخرى: أنفقنا خمسين ليرة. دوركم.",
+   "start": 742.08,
+   "end": 746.4
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Numara on. İyi geceler.",
+   "ar": "رقم عشرة. ليلة سعيدة.",
+   "start": 752.08,
+   "end": 754.64
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Bir daha: İyi geceler. Sıra sizde.",
+   "ar": "مرة أخرى: ليلة سعيدة. دوركم.",
+   "start": 754.99,
+   "end": 758.71
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bugün için ödevleriniz bunlar.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 759.71,
+   "end": 762.23
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Birinci ödev: birden yüze kadar sayın.",
+   "ar": "الواجب الأول: عدّوا من واحد إلى مئة.",
+   "start": 762.58,
+   "end": 766.5
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "İkinci ödev: bir alışveriş listesi yazın.",
+   "ar": "الواجب الثاني: اكتبوا قائمة تسوّق.",
+   "start": 766.85,
+   "end": 770.73
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Üçüncü ödev: «ne kadar» ile üç soru sorun.",
+   "ar": "الواجب الثالث: اسألوا ثلاثة أسئلة بكلمة «ne kadar» أي بكم.",
+   "start": 771.08,
+   "end": 775.28
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Dördüncü ödev: fiyatları yüksek sesle söyleyin.",
+   "ar": "الواجب الرابع: قولوا الأسعار بصوت عالٍ.",
+   "start": 775.63,
+   "end": 779.75
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Cümlelerinizi bugün üç kere yüksek sesle söyleyin. Yüksek ses sırdır.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 780.1,
+   "end": 786.7
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Bazı bölümler zor geldiyse, yarın bölümü bir daha dinleyin.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 787.05,
+   "end": 791.93
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif ve Kerem kafede yemek siparişi veriyor.",
+   "ar": "في الحلقة القادمة تطلب إليف وكريم طعاماً في المقهى.",
+   "start": 792.28,
+   "end": 797.6
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla olan yolculuğunuzun bir parçası.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 797.95,
+   "end": 803.27
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve podcasti dinleyin.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 803.62,
+   "end": 810.1
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Azar azar, gün be gün Türkçe konuşacaksınız.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 810.45,
+   "end": 814.73
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkürler. A1 seviyesi.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الأول.",
+   "start": 815.08,
+   "end": 819.8
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Çalışmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 820.15,
+   "end": 824.83
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Son bir kere sloganımız: dinle, tekrar et, hatırla.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 825.18,
+   "end": 830.66
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Dinle. Tekrar et. Hatırla.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 831.01,
+   "end": 834.81
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da gelecek bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة على «توركجه كولاي».",
+   "start": 835.16,
+   "end": 838.76
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 189,
+  "ver": "6a5e578c",
+  "prefix": "tr-a1-ep04"
+ }
+}
