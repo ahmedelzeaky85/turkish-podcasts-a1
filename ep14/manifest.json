@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep14",
+ "order": 14,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Telefon Görüşmesi",
+ "titleAr": "مكالمة هاتفية",
+ "durationSeconds": 857.46,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17832859,
+   "sha256": "80c0ced0f2e7f81a25a2657556e492de2ca855ce3635fe50038b35c284dedb8d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11687553,
+   "sha256": "62fb4e4857cdde0a365bf1c01daae0dd14cb9c8c81fd99260d16f76303ca64c8"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9500777,
+   "sha256": "aabe2c59e308d49fcced3df2bf2f0919217a4beb61744b8c7bf8c2661e1a0d53"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "b1d1450b",
+  "prefix": "tr-a1-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 15541,
+ "arVttSha256": "701f0a4ba9bdf93b8edce293f57372195ebc4eb627236285af84d1f05461e84b",
+ "arabicLatinLines": []
+}
