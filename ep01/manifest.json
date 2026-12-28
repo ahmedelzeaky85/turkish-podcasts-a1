@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep01",
+ "order": 1,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Yeni Komşular",
+ "titleAr": "الجيران الجدد",
+ "durationSeconds": 931.8,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19880376,
+   "sha256": "88d15df7a0686a923f96622607b94452df646e5f464c4092dcd2e74d70d90c4c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13735017,
+   "sha256": "c599305a9420619d7c54480d6821b7db1ec3c322addc19508f336e8457b2f4e1"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11092758,
+   "sha256": "a77d8749fdab6d3f8ad05d609b0947350ba0686b3dabc01639569217ca8fa2ac"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "7fcd3210",
+  "prefix": "tr-a1-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 18584,
+ "arVttSha256": "01149546c909562c51c0352717b9fb12d36240c298b041ea2af3529e578b5650",
+ "arabicLatinLines": []
+}
