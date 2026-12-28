@@ -1,0 +1,1634 @@
+{
+ "id": "tr-a1-ep02",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 2,
+ "titleEn": "Evim ve Ailem",
+ "titleAr": "بيتي وعائلتي",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 897.49,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz.",
+   "ar": "أهلاً بكم من جديد في «توركجه كولاي».",
+   "start": 0.0,
+   "end": 4.08
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, A1 seviyesi, ikinci bölüm.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة الثانية.",
+   "start": 4.43,
+   "end": 7.87
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugünün hikâyesi: «Evim ve Ailem».",
+   "ar": "قصة اليوم: «بيتي وعائلتي».",
+   "start": 8.22,
+   "end": 12.34
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Elif komşusu Kerem'i evine davet ediyor.",
+   "ar": "تدعو إليف جارها كريم إلى بيتها.",
+   "start": 12.69,
+   "end": 16.61
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم كرّروا بصوت عالٍ.",
+   "start": 16.96,
+   "end": 21.92
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Bugünün kelimeleri: ev, oda, mutfak, aile ve çocuk.",
+   "ar": "كلمات اليوم: البيت، والغرفة، والمطبخ، والعائلة، والطفل.",
+   "start": 22.27,
+   "end": 29.67
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Türkçede iyelik eki var: ev, benim evim demek.",
+   "ar": "في التركية لاحقة الملكية: كلمة «ev» تعني بيت، و«benim evim» تعني بيتي.",
+   "start": 30.02,
+   "end": 33.98
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra cümleleri tekrar ediyoruz.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء نكرّر الجمل.",
+   "start": 34.33,
+   "end": 40.57
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on önemli cümleyi birlikte söylüyoruz.",
+   "ar": "وفي النهاية نقول معاً عشر جمل أساسية.",
+   "start": 40.92,
+   "end": 45.12
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 45.47,
+   "end": 47.55
+  },
+  {
+   "n": 11,
+   "speaker": "Kerem",
+   "en": "Merhaba Elif. Evin çok güzel.",
+   "ar": "مرحباً يا إليف. بيتك جميل جداً.",
+   "start": 48.55,
+   "end": 51.71
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Teşekkür ederim. Hoş geldin. İçeri gel.",
+   "ar": "شكراً. أهلاً بك. تفضّل بالدخول.",
+   "start": 52.06,
+   "end": 55.38
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Kaç odan var?",
+   "ar": "كم غرفة لديك؟",
+   "start": 55.73,
+   "end": 57.33
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Üç odam var: bir oturma odası, iki yatak odası.",
+   "ar": "لديّ ثلاث غرف: غرفة جلوس وغرفتا نوم.",
+   "start": 57.68,
+   "end": 62.16
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Mutfak nerede?",
+   "ar": "وأين المطبخ؟",
+   "start": 62.51,
+   "end": 64.11
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Mutfak solda. Küçük ama yeni.",
+   "ar": "المطبخ على اليسار. صغير لكنه جديد.",
+   "start": 64.46,
+   "end": 67.98
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Banyo da var mı?",
+   "ar": "وهل يوجد حمّام أيضاً؟",
+   "start": 68.33,
+   "end": 69.93
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Var. Banyo koridorun sonunda.",
+   "ar": "نعم. الحمّام في نهاية الممر.",
+   "start": 70.28,
+   "end": 73.4
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Balkon var mı?",
+   "ar": "وهل هناك شرفة؟",
+   "start": 73.75,
+   "end": 75.31
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Küçük bir balkonum var. Çiçeklerim orada.",
+   "ar": "لديّ شرفة صغيرة. أزهاري هناك.",
+   "start": 75.66,
+   "end": 79.22
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "Evde çamaşır makinesi var mı?",
+   "ar": "هل توجد غسالة في البيت؟",
+   "start": 79.57,
+   "end": 82.37
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Var, mutfakta. Buzdolabı da mutfakta.",
+   "ar": "نعم، في المطبخ. والثلاجة أيضاً في المطبخ.",
+   "start": 82.72,
+   "end": 86.52
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "Salon büyük mü?",
+   "ar": "هل غرفة الجلوس كبيرة؟",
+   "start": 86.87,
+   "end": 88.43
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Evet, salon geniş ve aydınlık. Kitaplarım salonda.",
+   "ar": "نعم، غرفة الجلوس واسعة ومشرقة. كتبي في غرفة الجلوس.",
+   "start": 88.78,
+   "end": 94.18
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "Bu fotoğraf kim?",
+   "ar": "من في هذه الصورة؟",
+   "start": 94.53,
+   "end": 96.33
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Bu benim eşim. Adı Murat.",
+   "ar": "هذا زوجي. اسمه مراد.",
+   "start": 96.68,
+   "end": 99.32
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "O da mühendis, değil mi?",
+   "ar": "هو أيضاً مهندس، أليس كذلك؟",
+   "start": 99.67,
+   "end": 101.59
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Evet, o mühendis. İstasyona yakın bir ofiste çalışıyor.",
+   "ar": "نعم، هو مهندس. يعمل في مكتب قريب من المحطة.",
+   "start": 101.94,
+   "end": 106.66
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Bu çocuklar kim?",
+   "ar": "ومن هؤلاء الأطفال؟",
+   "start": 107.01,
+   "end": 108.65
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Bu oğlum Emre. Beş yaşında.",
+   "ar": "هذا ابني أمره. عمره خمس سنوات.",
+   "start": 109.0,
+   "end": 112.44
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Kızın da var, değil mi?",
+   "ar": "ولديك ابنة أيضاً، أليس كذلك؟",
+   "start": 112.79,
+   "end": 114.51
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Evet, kızım Zeynep. O üç yaşında.",
+   "ar": "نعم، ابنتي زينب. عمرها ثلاث سنوات.",
+   "start": 114.86,
+   "end": 118.5
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Çocuklar şimdi nerede?",
+   "ar": "وأين الأطفال الآن؟",
+   "start": 118.85,
+   "end": 121.13
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Okulda. Saat üçte geliyorlar.",
+   "ar": "في المدرسة. يعودون في الثالثة.",
+   "start": 121.48,
+   "end": 124.6
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "Bu evde her şey var.",
+   "ar": "في هذا البيت كل شيء موجود.",
+   "start": 124.95,
+   "end": 126.87
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Evet, ama çok eşya yok. Sade bir ev.",
+   "ar": "نعم، لكن ليس فيه أشياء كثيرة. بيت بسيط.",
+   "start": 127.22,
+   "end": 131.18
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Sade ev iyidir.",
+   "ar": "البيت البسيط جيد.",
+   "start": 131.53,
+   "end": 133.73
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Çay içer misin?",
+   "ar": "هل تشرب الشاي؟",
+   "start": 134.08,
+   "end": 135.76
+  },
+  {
+   "n": 39,
+   "speaker": "Kerem",
+   "en": "Evet, lütfen. Sade çay.",
+   "ar": "نعم، من فضلك. شاي بدون سكر.",
+   "start": 136.11,
+   "end": 138.47
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Bir dakika. Mutfaktan geliyorum.",
+   "ar": "لحظة واحدة. سأعود من المطبخ.",
+   "start": 138.82,
+   "end": 141.18
+  },
+  {
+   "n": 41,
+   "speaker": "Kerem",
+   "en": "Tabii, acele etme.",
+   "ar": "طبعاً، لا تستعجلي.",
+   "start": 141.53,
+   "end": 143.21
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Birinci bölüm bitti. Önemli cümleleri bir daha dinleyelim.",
+   "ar": "انتهى الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 144.21,
+   "end": 148.17
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Evin çok güzel.",
+   "ar": "بيتك جميل جداً.",
+   "start": 148.52,
+   "end": 150.24
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Bir daha: Evin çok güzel. Sıra sizde.",
+   "ar": "مرة أخرى: بيتك جميل جداً. دوركم.",
+   "start": 150.59,
+   "end": 155.11
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Kaç odan var?",
+   "ar": "كم غرفة لديك؟",
+   "start": 160.79,
+   "end": 162.59
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir daha: Kaç odan var? Sıra sizde.",
+   "ar": "مرة أخرى: كم غرفة لديك؟ دوركم.",
+   "start": 162.94,
+   "end": 167.34
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Üç odam var.",
+   "ar": "لديّ ثلاث غرف.",
+   "start": 173.02,
+   "end": 174.58
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Üç odam var. Sıra sizde.",
+   "ar": "مرة أخرى: لديّ ثلاث غرف. دوركم.",
+   "start": 174.93,
+   "end": 179.93
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Mutfak solda.",
+   "ar": "المطبخ على اليسار.",
+   "start": 185.61,
+   "end": 187.45
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Mutfak solda. Sıra sizde.",
+   "ar": "مرة أخرى: المطبخ على اليسار. دوركم.",
+   "start": 187.8,
+   "end": 191.84
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Banyo koridorun sonunda.",
+   "ar": "الحمّام في نهاية الممر.",
+   "start": 197.52,
+   "end": 200.08
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Banyo koridorun sonunda. Sıra sizde.",
+   "ar": "مرة أخرى: الحمّام في نهاية الممر. دوركم.",
+   "start": 200.43,
+   "end": 205.91
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Küçük bir balkonum var.",
+   "ar": "لديّ شرفة صغيرة.",
+   "start": 211.59,
+   "end": 213.75
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: Küçük bir balkonum var. Sıra sizde.",
+   "ar": "مرة أخرى: لديّ شرفة صغيرة. دوركم.",
+   "start": 214.1,
+   "end": 218.58
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Bu benim eşim.",
+   "ar": "هذا زوجي.",
+   "start": 224.26,
+   "end": 226.38
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu benim eşim. Sıra sizde.",
+   "ar": "مرة أخرى: هذا زوجي. دوركم.",
+   "start": 226.73,
+   "end": 231.69
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Bu oğlum Emre.",
+   "ar": "هذا ابني أمره.",
+   "start": 237.37,
+   "end": 239.49
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu oğlum Emre. Sıra sizde.",
+   "ar": "مرة أخرى: هذا ابني أمره. دوركم.",
+   "start": 239.84,
+   "end": 244.48
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Çay hazır. Şeker ister misin?",
+   "ar": "الشاي جاهز. هل تريد سكراً؟",
+   "start": 245.48,
+   "end": 248.24
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Hayır, teşekkür ederim. Sade içiyorum.",
+   "ar": "لا، شكراً. أشربه بدون سكر.",
+   "start": 248.59,
+   "end": 251.71
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Ben de sade içiyorum.",
+   "ar": "أنا أيضاً أشربه بدون سكر.",
+   "start": 252.06,
+   "end": 253.82
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Ailen nerede oturuyor?",
+   "ar": "أين تسكن عائلتك؟",
+   "start": 254.17,
+   "end": 256.25
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Annem ve babam İzmir'de oturuyor.",
+   "ar": "أمي وأبي يسكنان في إزمير.",
+   "start": 256.6,
+   "end": 259.8
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Onların evi büyük mü?",
+   "ar": "هل بيتهما كبير؟",
+   "start": 260.15,
+   "end": 262.35
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Evet, bahçeli bir ev. Bahçede ağaçlar var.",
+   "ar": "نعم، بيت فيه حديقة. في الحديقة أشجار.",
+   "start": 262.7,
+   "end": 266.94
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Kardeşin var mı?",
+   "ar": "هل لديك إخوة؟",
+   "start": 267.29,
+   "end": 268.69
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Bir kız kardeşim var. Adı Selin.",
+   "ar": "لديّ أخت. اسمها سيلين.",
+   "start": 269.04,
+   "end": 271.92
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "O da İzmir'de mi?",
+   "ar": "هل هي أيضاً في إزمير؟",
+   "start": 272.27,
+   "end": 273.95
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Evet. O evli ve iki çocuğu var.",
+   "ar": "نعم. هي متزوجة ولديها طفلان.",
+   "start": 274.3,
+   "end": 277.9
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "Çocuklarının adı ne?",
+   "ar": "ما اسم طفليها؟",
+   "start": 278.25,
+   "end": 279.97
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Oğlu Can, kızı Duru.",
+   "ar": "ابنها جان، وابنتها دورو.",
+   "start": 280.32,
+   "end": 282.88
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "Senin ailen büyük mü?",
+   "ar": "هل عائلتك كبيرة؟",
+   "start": 283.23,
+   "end": 285.19
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Fena değil. Anne, baba, bir kardeş ve ben.",
+   "ar": "لا بأس بها. أم وأب وأخت وأنا.",
+   "start": 285.54,
+   "end": 290.38
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Benim ailem kalabalık. Üç kardeşim var.",
+   "ar": "عائلتي كثيرة العدد. لديّ ثلاثة إخوة.",
+   "start": 290.73,
+   "end": 294.53
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Hepsi İstanbul'da mı?",
+   "ar": "هل هم جميعاً في إسطنبول؟",
+   "start": 294.88,
+   "end": 296.92
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "İki kardeşim İstanbul'da, bir kardeşim Ankara'da.",
+   "ar": "أخوان في إسطنبول، وأخ في أنقرة.",
+   "start": 297.27,
+   "end": 301.79
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Ankara uzak ama güzel.",
+   "ar": "أنقرة بعيدة لكنها جميلة.",
+   "start": 302.14,
+   "end": 304.98
+  },
+  {
+   "n": 78,
+   "speaker": "Kerem",
+   "en": "Evet. Bayramda görüşüyoruz.",
+   "ar": "نعم. نلتقي في العيد.",
+   "start": 305.33,
+   "end": 307.97
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Ailenle çok mu konuşuyorsun?",
+   "ar": "هل تتحدث مع عائلتك كثيراً؟",
+   "start": 308.32,
+   "end": 311.12
+  },
+  {
+   "n": 80,
+   "speaker": "Kerem",
+   "en": "Her akşam annemi arıyorum.",
+   "ar": "كل مساء أتصل بأمي.",
+   "start": 311.47,
+   "end": 314.03
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Bu çok güzel.",
+   "ar": "هذا جميل جداً.",
+   "start": 314.38,
+   "end": 316.1
+  },
+  {
+   "n": 82,
+   "speaker": "Kerem",
+   "en": "Sen annenle konuşuyor musun?",
+   "ar": "وأنت، هل تتحدثين مع أمك؟",
+   "start": 316.45,
+   "end": 318.81
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Haftada iki kere. O da torunlarını soruyor.",
+   "ar": "مرتين في الأسبوع. وهي أيضاً تسأل عن الأحفاد.",
+   "start": 319.16,
+   "end": 322.48
+  },
+  {
+   "n": 84,
+   "speaker": "Kerem",
+   "en": "Torunlar herkesin kalbinde.",
+   "ar": "الأحفاد في قلب الجميع.",
+   "start": 322.83,
+   "end": 325.51
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Kesinlikle.",
+   "ar": "بالتأكيد.",
+   "start": 325.86,
+   "end": 327.3
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bu ikinci bölümdü. Önemli cümleleri bir daha dinleyelim.",
+   "ar": "كان هذا الجزء الثاني. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 328.3,
+   "end": 332.3
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Sade çay içiyorum.",
+   "ar": "أشرب الشاي بدون سكر.",
+   "start": 332.65,
+   "end": 334.49
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir daha: Sade çay içiyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أشرب الشاي بدون سكر. دوركم.",
+   "start": 334.84,
+   "end": 339.16
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Ailen nerede oturuyor?",
+   "ar": "أين تسكن عائلتك؟",
+   "start": 344.84,
+   "end": 347.08
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Bir daha: Ailen nerede oturuyor? Sıra sizde.",
+   "ar": "مرة أخرى: أين تسكن عائلتك؟ دوركم.",
+   "start": 347.43,
+   "end": 352.67
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Annem ve babam İzmir'de oturuyor.",
+   "ar": "أمي وأبي يسكنان في إزمير.",
+   "start": 358.35,
+   "end": 361.43
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bir daha: Annem ve babam İzmir'de oturuyor. Sıra sizde.",
+   "ar": "مرة أخرى: أمي وأبي يسكنان في إزمير. دوركم.",
+   "start": 361.78,
+   "end": 367.58
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bahçeli bir ev.",
+   "ar": "بيت فيه حديقة.",
+   "start": 373.26,
+   "end": 375.1
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Bir daha: Bahçeli bir ev. Sıra sizde.",
+   "ar": "مرة أخرى: بيت فيه حديقة. دوركم.",
+   "start": 375.45,
+   "end": 379.81
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Bir kız kardeşim var.",
+   "ar": "لديّ أخت.",
+   "start": 385.49,
+   "end": 387.57
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kız kardeşim var. Sıra sizde.",
+   "ar": "مرة أخرى: لديّ أخت. دوركم.",
+   "start": 387.92,
+   "end": 392.52
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "O evli ve iki çocuğu var.",
+   "ar": "هي متزوجة ولديها طفلان.",
+   "start": 398.2,
+   "end": 401.44
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bir daha: O evli ve iki çocuğu var. Sıra sizde.",
+   "ar": "مرة أخرى: هي متزوجة ولديها طفلان. دوركم.",
+   "start": 401.79,
+   "end": 407.35
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Her akşam annemi arıyorum.",
+   "ar": "كل مساء أتصل بأمي.",
+   "start": 413.03,
+   "end": 415.47
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bir daha: Her akşam annemi arıyorum. Sıra sizde.",
+   "ar": "مرة أخرى: كل مساء أتصل بأمي. دوركم.",
+   "start": 415.82,
+   "end": 422.14
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Torunlar herkesin kalbinde.",
+   "ar": "الأحفاد في قلب الجميع.",
+   "start": 427.82,
+   "end": 430.66
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bir daha: Torunlar herkesin kalbinde. Sıra sizde.",
+   "ar": "مرة أخرى: الأحفاد في قلب الجميع. دوركم.",
+   "start": 431.01,
+   "end": 435.97
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Saat üç. Çocuklar okuldan geliyor.",
+   "ar": "الساعة الثالثة. يعود الأطفال من المدرسة.",
+   "start": 436.97,
+   "end": 440.69
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Emre, merhaba! Ben Kerem. Komşunuzum.",
+   "ar": "أمره، مرحباً! أنا كريم. أنا جاركم.",
+   "start": 441.04,
+   "end": 444.24
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Emre, bu Kerem Amca.",
+   "ar": "أمره، هذا العم كريم.",
+   "start": 444.59,
+   "end": 446.87
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Zeynep de geldi mi?",
+   "ar": "هل عادت زينب أيضاً؟",
+   "start": 447.22,
+   "end": 448.86
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Evet, mutfakta. O çok utangaç.",
+   "ar": "نعم، إنها في المطبخ. إنها خجولة جداً.",
+   "start": 449.21,
+   "end": 452.37
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Sorun değil.",
+   "ar": "لا مشكلة.",
+   "start": 452.72,
+   "end": 453.96
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Emre, odana git ve ellerini yıka.",
+   "ar": "أمره، اذهب إلى غرفتك واغسل يديك.",
+   "start": 454.31,
+   "end": 457.31
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Emre kaçıncı sınıfta?",
+   "ar": "في أي صف أمره؟",
+   "start": 457.66,
+   "end": 459.5
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Ana sınıfında. Gelecek yıl birinci sınıf.",
+   "ar": "في الصف التحضيري. السنة القادمة الصف الأول.",
+   "start": 459.85,
+   "end": 463.09
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Benim oğlum da ana sınıfında.",
+   "ar": "ابني أيضاً في الصف التحضيري.",
+   "start": 463.44,
+   "end": 465.88
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Gerçekten mi? Aynı okulda mı?",
+   "ar": "حقاً؟ في المدرسة نفسها؟",
+   "start": 466.23,
+   "end": 469.07
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Sanırım evet. Okul parkın arkasında, değil mi?",
+   "ar": "أظن نعم. المدرسة خلف الحديقة، أليس كذلك؟",
+   "start": 469.42,
+   "end": 473.26
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Evet. Yarın çocukları birlikte götürelim.",
+   "ar": "نعم. غداً لنأخذ الأطفال معاً.",
+   "start": 473.61,
+   "end": 476.81
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "Çok iyi fikir.",
+   "ar": "فكرة جيدة جداً.",
+   "start": 477.16,
+   "end": 478.64
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Emre, arkadaşın gelecek. Adı ne?",
+   "ar": "أمره، سيأتي صديقك. ما اسمه؟",
+   "start": 478.99,
+   "end": 482.43
+  },
+  {
+   "n": 118,
+   "speaker": "Kerem",
+   "en": "Adı Kaan. Kerem'in oğlu Kaan.",
+   "ar": "اسمه كان. كان ابن كريم.",
+   "start": 482.78,
+   "end": 486.1
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Emre duyuyor musun? Kaan geliyor.",
+   "ar": "أمره، هل تسمع؟ كان قادم.",
+   "start": 486.45,
+   "end": 489.41
+  },
+  {
+   "n": 120,
+   "speaker": "Kerem",
+   "en": "Kaan da çok sevinecek.",
+   "ar": "كان أيضاً سيكون سعيداً جداً.",
+   "start": 489.76,
+   "end": 491.56
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Çayın soğudu. Yeni çay yapayım mı?",
+   "ar": "برد الشاي. هل أُعِدّ شاياً جديداً؟",
+   "start": 491.91,
+   "end": 495.15
+  },
+  {
+   "n": 122,
+   "speaker": "Kerem",
+   "en": "Hayır, teşekkürler. Ben kalkıyorum.",
+   "ar": "لا، شكراً. أنا سأقوم.",
+   "start": 495.5,
+   "end": 498.18
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Bu kadar erken mi?",
+   "ar": "في هذا الوقت المبكر؟",
+   "start": 498.53,
+   "end": 500.25
+  },
+  {
+   "n": 124,
+   "speaker": "Kerem",
+   "en": "Dersim var. Saat beşte başlıyor.",
+   "ar": "لديّ درس. يبدأ في الخامسة.",
+   "start": 500.6,
+   "end": 503.88
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Anladım. Yarın görüşürüz.",
+   "ar": "فهمت. أراك غداً.",
+   "start": 504.23,
+   "end": 506.71
+  },
+  {
+   "n": 126,
+   "speaker": "Kerem",
+   "en": "Evin çok güzel. Ailen de çok iyi.",
+   "ar": "بيتك جميل جداً. وعائلتك طيبة جداً.",
+   "start": 507.06,
+   "end": 510.66
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Teşekkür ederim. Kapıyı kapatayım.",
+   "ar": "شكراً. سأغلق الباب.",
+   "start": 511.01,
+   "end": 513.61
+  },
+  {
+   "n": 128,
+   "speaker": "Kerem",
+   "en": "Görüşürüz Elif. Çocuklara selam söyle.",
+   "ar": "إلى اللقاء يا إليف. بلّغي تحياتي للأطفال.",
+   "start": 513.96,
+   "end": 516.88
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Söylerim. İyi dersler.",
+   "ar": "سأبلّغها. حظاً موفقاً في الدرس.",
+   "start": 517.23,
+   "end": 519.23
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bu üçüncü bölümdü. Son önemli cümleler.",
+   "ar": "كان هذا الجزء الثالث. آخر الجمل المهمة.",
+   "start": 520.23,
+   "end": 524.35
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Çocuklar okuldan geliyor.",
+   "ar": "يعود الأطفال من المدرسة.",
+   "start": 524.7,
+   "end": 527.02
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar okuldan geliyor. Sıra sizde.",
+   "ar": "مرة أخرى: يعود الأطفال من المدرسة. دوركم.",
+   "start": 527.37,
+   "end": 532.09
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Emre kaçıncı sınıfta?",
+   "ar": "في أي صف أمره؟",
+   "start": 537.77,
+   "end": 540.01
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Emre kaçıncı sınıfta? Sıra sizde.",
+   "ar": "مرة أخرى: في أي صف أمره؟ دوركم.",
+   "start": 540.36,
+   "end": 545.2
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Benim oğlum da ana sınıfında.",
+   "ar": "ابني أيضاً في الصف التحضيري.",
+   "start": 550.88,
+   "end": 553.04
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bir daha: Benim oğlum da ana sınıfında. Sıra sizde.",
+   "ar": "مرة أخرى: ابني أيضاً في الصف التحضيري. دوركم.",
+   "start": 553.39,
+   "end": 558.71
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Aynı okulda mı?",
+   "ar": "في المدرسة نفسها؟",
+   "start": 564.39,
+   "end": 566.03
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Bir daha: Aynı okulda mı? Sıra sizde.",
+   "ar": "مرة أخرى: في المدرسة نفسها؟ دوركم.",
+   "start": 566.38,
+   "end": 570.66
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Yarın çocukları birlikte götürelim.",
+   "ar": "غداً لنأخذ الأطفال معاً.",
+   "start": 576.34,
+   "end": 579.18
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarın çocukları birlikte götürelim. Sıra sizde.",
+   "ar": "مرة أخرى: غداً لنأخذ الأطفال معاً. دوركم.",
+   "start": 579.53,
+   "end": 585.53
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Çok iyi fikir.",
+   "ar": "فكرة جيدة جداً.",
+   "start": 591.21,
+   "end": 592.73
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Bir daha: Çok iyi fikir. Sıra sizde.",
+   "ar": "مرة أخرى: فكرة جيدة جداً. دوركم.",
+   "start": 593.08,
+   "end": 597.4
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Ben kalkıyorum.",
+   "ar": "أنا سأقوم.",
+   "start": 603.08,
+   "end": 604.44
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Bir daha: Ben kalkıyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أنا سأقوم. دوركم.",
+   "start": 604.79,
+   "end": 608.67
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Çocuklara selam söyle.",
+   "ar": "بلّغ تحياتي للأطفال.",
+   "start": 614.35,
+   "end": 616.35
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklara selam söyle. Sıra sizde.",
+   "ar": "مرة أخرى: بلّغ تحياتي للأطفال. دوركم.",
+   "start": 616.7,
+   "end": 621.66
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Son olarak sekiz cümle. Okumadan tekrar edin.",
+   "ar": "في النهاية ثماني جمل. كرّروا بعدي، دون قراءة.",
+   "start": 622.66,
+   "end": 626.5
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Evim üç odalı.",
+   "ar": "بيتي فيه ثلاث غرف.",
+   "start": 626.85,
+   "end": 628.61
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Mutfak küçük ama yeni.",
+   "ar": "المطبخ صغير لكنه جديد.",
+   "start": 628.96,
+   "end": 631.4
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Bir balkonum var.",
+   "ar": "لديّ شرفة.",
+   "start": 631.75,
+   "end": 633.55
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Bu benim eşim.",
+   "ar": "هذا زوجي.",
+   "start": 633.9,
+   "end": 635.98
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "İki çocuğum var.",
+   "ar": "لديّ طفلان.",
+   "start": 636.33,
+   "end": 637.97
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Annem İzmir'de oturuyor.",
+   "ar": "أمي تسكن في إزمير.",
+   "start": 638.32,
+   "end": 640.52
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Her akşam onu arıyorum.",
+   "ar": "كل مساء أتصل بها.",
+   "start": 640.87,
+   "end": 642.95
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Ailem benim için önemli.",
+   "ar": "عائلتي مهمة بالنسبة لي.",
+   "start": 643.3,
+   "end": 645.86
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Son alıştırma: altı cümle. Ev ve aile hakkında.",
+   "ar": "آخر تدريب: ست جمل عن البيت والعائلة.",
+   "start": 646.86,
+   "end": 651.58
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Evde iki yatak odası var.",
+   "ar": "في البيت غرفتا نوم.",
+   "start": 651.93,
+   "end": 654.29
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Banyo koridorun sonunda.",
+   "ar": "الحمّام في نهاية الممر.",
+   "start": 654.64,
+   "end": 657.16
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Kitaplarım salonda.",
+   "ar": "كتبي في غرفة الجلوس.",
+   "start": 657.51,
+   "end": 659.55
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Kardeşimin iki çocuğu var.",
+   "ar": "لأختي طفلان.",
+   "start": 659.9,
+   "end": 662.14
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Babam bahçede çalışıyor.",
+   "ar": "أبي يعمل في الحديقة.",
+   "start": 662.49,
+   "end": 664.85
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Ailem kalabalık ama sıcak.",
+   "ar": "عائلتي كثيرة العدد لكنها دافئة.",
+   "start": 665.2,
+   "end": 668.2
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Şimdi tekrar zamanı. Bugünün hikâyesinden on önemli cümle.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 669.2,
+   "end": 674.36
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Her cümleyi iki kere söylüyorum. İkinci seferde siz de söyleyin.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 674.71,
+   "end": 679.95
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Numara bir. Evin çok güzel.",
+   "ar": "رقم واحد. بيتك جميل جداً.",
+   "start": 680.3,
+   "end": 683.5
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Bir daha: Evin çok güzel. Sıra sizde.",
+   "ar": "مرة أخرى: بيتك جميل جداً. دوركم.",
+   "start": 683.85,
+   "end": 688.73
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Numara iki. Üç odam var.",
+   "ar": "رقم اثنان. لديّ ثلاث غرف.",
+   "start": 694.41,
+   "end": 697.49
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Bir daha: Üç odam var. Sıra sizde.",
+   "ar": "مرة أخرى: لديّ ثلاث غرف. دوركم.",
+   "start": 697.84,
+   "end": 702.24
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Numara üç. Banyo koridorun sonunda.",
+   "ar": "رقم ثلاثة. الحمّام في نهاية الممر.",
+   "start": 707.92,
+   "end": 711.76
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Bir daha: Banyo koridorun sonunda. Sıra sizde.",
+   "ar": "مرة أخرى: الحمّام في نهاية الممر. دوركم.",
+   "start": 712.11,
+   "end": 717.19
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Numara dört. Bu benim eşim.",
+   "ar": "رقم أربعة. هذا زوجي.",
+   "start": 722.87,
+   "end": 725.59
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu benim eşim. Sıra sizde.",
+   "ar": "مرة أخرى: هذا زوجي. دوركم.",
+   "start": 725.94,
+   "end": 730.26
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Numara beş. Bu oğlum Emre.",
+   "ar": "رقم خمسة. هذا ابني أمره.",
+   "start": 735.94,
+   "end": 739.7
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu oğlum Emre. Sıra sizde.",
+   "ar": "مرة أخرى: هذا ابني أمره. دوركم.",
+   "start": 740.05,
+   "end": 745.01
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Numara altı. Annem İzmir'de oturuyor.",
+   "ar": "رقم ستة. أمي تسكن في إزمير.",
+   "start": 750.69,
+   "end": 754.77
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Bir daha: Annem İzmir'de oturuyor. Sıra sizde.",
+   "ar": "مرة أخرى: أمي تسكن في إزمير. دوركم.",
+   "start": 755.12,
+   "end": 759.92
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Numara yedi. Bir kız kardeşim var.",
+   "ar": "رقم سبعة. لديّ أخت.",
+   "start": 765.6,
+   "end": 769.12
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kız kardeşim var. Sıra sizde.",
+   "ar": "مرة أخرى: لديّ أخت. دوركم.",
+   "start": 769.47,
+   "end": 774.15
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Numara sekiz. Her akşam annemi arıyorum.",
+   "ar": "رقم ثمانية. كل مساء أتصل بأمي.",
+   "start": 779.83,
+   "end": 783.59
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Bir daha: Her akşam annemi arıyorum. Sıra sizde.",
+   "ar": "مرة أخرى: كل مساء أتصل بأمي. دوركم.",
+   "start": 783.94,
+   "end": 789.98
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Numara dokuz. Yarın görüşürüz.",
+   "ar": "رقم تسعة. أراك غداً.",
+   "start": 795.66,
+   "end": 798.7
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarın görüşürüz. Sıra sizde.",
+   "ar": "مرة أخرى: أراك غداً. دوركم.",
+   "start": 799.05,
+   "end": 803.37
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Numara on. Ailem benim için önemli.",
+   "ar": "رقم عشرة. عائلتي مهمة بالنسبة لي.",
+   "start": 809.05,
+   "end": 813.29
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Bir daha: Ailem benim için önemli. Sıra sizde.",
+   "ar": "مرة أخرى: عائلتي مهمة بالنسبة لي. دوركم.",
+   "start": 813.64,
+   "end": 819.08
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Bugün için ödevleriniz bunlar.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 820.08,
+   "end": 822.68
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Birinci ödev: evinizdeki odaları sayın.",
+   "ar": "الواجب الأول: عدّوا غرف بيتكم.",
+   "start": 823.03,
+   "end": 826.43
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "İkinci ödev: aileniz hakkında üç cümle yazın.",
+   "ar": "الواجب الثاني: اكتبوا ثلاث جمل عن عائلتكم.",
+   "start": 826.78,
+   "end": 831.1
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Üçüncü ödev: «benim» ile beş cümle kurun.",
+   "ar": "الواجب الثالث: اكتبوا خمس جمل بكلمة «benim» أي ضمير الملكية.",
+   "start": 831.45,
+   "end": 835.49
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Dördüncü ödev: bir yakınınızı telefonla arayın.",
+   "ar": "الواجب الرابع: اتصلوا بأحد أقاربكم هاتفياً.",
+   "start": 835.84,
+   "end": 839.6
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Cümlelerinizi bugün üç kere yüksek sesle söyleyin. Yüksek ses sırdır.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 839.95,
+   "end": 845.87
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Bazı bölümler zor geldiyse, yarın bölümü bir daha dinleyin.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 846.22,
+   "end": 850.86
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif şehirde yol arıyor: nerede, nasıl gidilir?",
+   "ar": "في الحلقة القادمة تبحث إليف عن طريقها في المدينة: أين، وكيف الوصول؟",
+   "start": 851.21,
+   "end": 856.97
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla olan yolculuğunuzun bir parçası.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 857.32,
+   "end": 862.72
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve podcasti dinleyin.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 863.07,
+   "end": 869.51
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Azar azar, gün be gün Türkçe konuşacaksınız.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 869.86,
+   "end": 874.3
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkürler. A1 seviyesi.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الأول.",
+   "start": 874.65,
+   "end": 879.45
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "Çalışmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 879.8,
+   "end": 884.16
+  },
+  {
+   "n": 198,
+   "speaker": "Elif",
+   "en": "Son bir kere sloganımız: dinle, tekrar et, hatırla.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 884.51,
+   "end": 889.87
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "en": "Dinle. Tekrar et. Hatırla.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 890.22,
+   "end": 893.94
+  },
+  {
+   "n": 200,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da gelecek bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة على «توركجه كولاي».",
+   "start": 894.29,
+   "end": 897.49
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "346f9e83",
+  "prefix": "tr-a1-ep02"
+ }
+}

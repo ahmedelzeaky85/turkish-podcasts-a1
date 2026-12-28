@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep02",
+ "order": 2,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Evim ve Ailem",
+ "titleAr": "بيتي وعائلتي",
+ "durationSeconds": 897.49,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18892784,
+   "sha256": "c3e4336b1fd3b764dce597ed0f1872b6d3b9f567c273951fbb14314408e2b5f5"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13048639,
+   "sha256": "c9950f37c55020c676c6a95296b6a1144a543ddf08a1c310d05b0a5bab13be1f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10522913,
+   "sha256": "5b08d42f49df94bc15f9ce366576b978a2be18135f09a928b89a550e80c1100b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "346f9e83",
+  "prefix": "tr-a1-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 17430,
+ "arVttSha256": "bca118c5f12b9f849867ce733cc1f4033fe79db966a64e6c12378cd28862e6e0",
+ "arabicLatinLines": []
+}
