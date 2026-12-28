@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep20",
+ "order": 20,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Tekrar ve Veda",
+ "titleAr": "مراجعة ووداع",
+ "durationSeconds": 867.23,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18264473,
+   "sha256": "9c163dd075eb7878640688147d824428c0ec29a5c6e01d6cdbb5a5de00e2be52"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12054327,
+   "sha256": "fbc34939fe0d0d598b73b259348b6edfb54f94194cdef03f209a944f10e3e414"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9820404,
+   "sha256": "477c64a5aee8a15bf540926904531d641b3a32fcfff1549a6bc51560cd61d835"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 190,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "4384ba1d",
+  "prefix": "tr-a1-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 16410,
+ "arVttSha256": "8d7ebbf7744992323abacdf32d0400d1d1197ad319a69516f28ae8b3b7890301",
+ "arabicLatinLines": []
+}
