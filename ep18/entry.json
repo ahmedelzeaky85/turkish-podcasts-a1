@@ -1,0 +1,1490 @@
+{
+ "id": "tr-a1-ep18",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 18,
+ "titleEn": "Bayram",
+ "titleAr": "العيد",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 864.27,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Merhaba ve «Türkçe Kolay»a hoş geldiniz. A1 seviyesi, on sekizinci bölüm.",
+   "ar": "أهلاً بكم في «توركجه كولاي». المستوى المبتدئ الأول، الحلقة الثامنة عشرة.",
+   "start": 0.0,
+   "end": 6.12
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bugün bayramdan bahsediyoruz.",
+   "ar": "اليوم نتحدث عن العيد.",
+   "start": 6.47,
+   "end": 8.99
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Basit kelimeler kullanıyoruz: bayram, misafir, tatlı ve hediye.",
+   "ar": "نستخدم كلمات بسيطة: العيد، والضيف، والحلوى، والهدية.",
+   "start": 9.34,
+   "end": 16.94
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Dinleyin ve cümleleri yüksek sesle tekrar edin. Sonunda birlikte tekrar ediyoruz.",
+   "ar": "استمعوا وكرّروا الجمل بصوت عالٍ. وفي النهاية نراجع معاً.",
+   "start": 17.29,
+   "end": 23.33
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 23.68,
+   "end": 26.0
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: bayram nedir?",
+   "ar": "الجزء الأول: ما هو العيد؟",
+   "start": 27.0,
+   "end": 30.04
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Türkiye'de yılda iki büyük bayram var.",
+   "ar": "في تركيا عيدان كبيران في السنة.",
+   "start": 30.39,
+   "end": 33.87
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Birincisi Ramazan Bayramı.",
+   "ar": "الأول عيد الفطر.",
+   "start": 34.22,
+   "end": 36.62
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "İkincisi Kurban Bayramı.",
+   "ar": "والثاني عيد الأضحى.",
+   "start": 36.97,
+   "end": 39.49
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Ramazan Bayramı üç gün sürer.",
+   "ar": "عيد الفطر يستمر ثلاثة أيام.",
+   "start": 39.84,
+   "end": 42.6
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Kurban Bayramı dört gün sürer.",
+   "ar": "وعيد الأضحى يستمر أربعة أيام.",
+   "start": 42.95,
+   "end": 45.95
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Bayramda herkes tatil yapar.",
+   "ar": "في العيد الجميع في عطلة.",
+   "start": 46.3,
+   "end": 49.34
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Okullar kapalı. İş yerleri kapalı.",
+   "ar": "المدارس مغلقة. أماكن العمل مغلقة.",
+   "start": 49.69,
+   "end": 53.53
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "İnsanlar ailelerini ziyaret eder.",
+   "ar": "الناس يزورون عائلاتهم.",
+   "start": 53.88,
+   "end": 57.68
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Büyüklerin eli öpülür.",
+   "ar": "يُقبّل الصغار أيدي الكبار.",
+   "start": 58.03,
+   "end": 60.27
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Çocuklara harçlık verilir.",
+   "ar": "يُعطى الأطفال نقوداً.",
+   "start": 60.62,
+   "end": 62.9
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Herkes yeni giysiler giyer.",
+   "ar": "الجميع يلبس ثياباً جديدة.",
+   "start": 63.25,
+   "end": 65.61
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Evler temizlenir, misafir gelir.",
+   "ar": "تُنظّف البيوت، ويأتي الضيوف.",
+   "start": 65.96,
+   "end": 69.04
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Tatlı olarak baklava ve şeker var.",
+   "ar": "الحلوى هي البقلاوة والحلوى السكرية.",
+   "start": 69.39,
+   "end": 72.51
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Çay her zaman var.",
+   "ar": "والشاي موجود دائماً.",
+   "start": 72.86,
+   "end": 74.94
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Bayram sabahı erken başlar.",
+   "ar": "صباح العيد يبدأ مبكراً.",
+   "start": 75.29,
+   "end": 77.93
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "İnsanlar birbirini arar.",
+   "ar": "الناس يتصلون ببعضهم.",
+   "start": 78.28,
+   "end": 80.68
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Uzaktaki akrabalar aranır.",
+   "ar": "يُتصل بالأقارب البعيدين.",
+   "start": 81.03,
+   "end": 83.67
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Ben annemi sabah ararım.",
+   "ar": "أنا أتصل بأمي صباحاً.",
+   "start": 84.02,
+   "end": 86.5
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "O da der: bayramın kutlu olsun kızım.",
+   "ar": "وتقول: عيدك مبارك يا ابنتي.",
+   "start": 86.85,
+   "end": 89.97
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Bu cümle çok sıcak.",
+   "ar": "هذه الجملة دافئة جداً.",
+   "start": 90.32,
+   "end": 92.56
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: bayramınız kutlu olsun.",
+   "ar": "استمعوا الآن: عيدكم مبارك.",
+   "start": 92.91,
+   "end": 96.75
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Bir daha: bayramınız kutlu olsun. Sıra sizde.",
+   "ar": "مرة أخرى: عيدكم مبارك. دوركم.",
+   "start": 97.75,
+   "end": 102.59
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Ve: iyi bayramlar.",
+   "ar": "و: عيداً سعيداً.",
+   "start": 108.27,
+   "end": 110.23
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Bir daha: iyi bayramlar. Sıra sizde.",
+   "ar": "مرة أخرى: عيداً سعيداً. دوركم.",
+   "start": 111.23,
+   "end": 115.39
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "İkinci bölüm: bayramdan önce.",
+   "ar": "الجزء الثاني: قبل العيد.",
+   "start": 116.39,
+   "end": 119.15
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Bayramdan bir hafta önce hazırlık başlar.",
+   "ar": "تبدأ الاستعدادات قبل العيد بأسبوع.",
+   "start": 119.5,
+   "end": 122.78
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Önce ev temizlenir.",
+   "ar": "أولاً يُنظّف البيت.",
+   "start": 123.13,
+   "end": 125.13
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Camlar silinir, yerler yıkanır.",
+   "ar": "تُمسح النوافذ، وتُغسل الأرضيات.",
+   "start": 125.48,
+   "end": 128.96
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Ben de perdeleri yıkadım.",
+   "ar": "أنا أيضاً غسلت الستائر.",
+   "start": 129.31,
+   "end": 131.23
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Sonra alışveriş yapılır.",
+   "ar": "ثم يُتسوّق.",
+   "start": 131.58,
+   "end": 134.14
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Şeker, çikolata ve kahve alınır.",
+   "ar": "تُشترى الحلوى والشوكولاتة والقهوة.",
+   "start": 134.49,
+   "end": 138.13
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Çocuklara yeni giysiler alınır.",
+   "ar": "تُشترى للأطفال ثياب جديدة.",
+   "start": 138.48,
+   "end": 141.68
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Ben Emre'ye bir gömlek aldım.",
+   "ar": "اشتريت لأمره قميصاً.",
+   "start": 142.03,
+   "end": 145.39
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Zeynep'e bir elbise aldım.",
+   "ar": "واشتريت لزينب فستاناً.",
+   "start": 145.74,
+   "end": 148.14
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Kendime de bir şey aldım. Ama küçük bir şey.",
+   "ar": "واشتريت لنفسي شيئاً. لكن شيئاً صغيراً.",
+   "start": 148.49,
+   "end": 151.77
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Bayramdan önce tatlı yapılır.",
+   "ar": "قبل العيد تُصنع الحلوى.",
+   "start": 152.12,
+   "end": 154.56
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Bizde baklava komşudan geliyor.",
+   "ar": "عندنا البقلاوة تأتي من الجار.",
+   "start": 154.91,
+   "end": 157.63
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Ayşe Hanım her yıl baklava yapar.",
+   "ar": "السيدة عائشة تصنع البقلاوة كل سنة.",
+   "start": 157.98,
+   "end": 160.78
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Ben de ona börek götürürüm.",
+   "ar": "وأنا آخذ لها فطائر.",
+   "start": 161.13,
+   "end": 163.45
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bayramdan önce çarşı çok kalabalık olur.",
+   "ar": "قبل العيد يكون السوق مزدحماً جداً.",
+   "start": 163.8,
+   "end": 167.44
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Herkes alışveriş yapar.",
+   "ar": "الجميع يتسوّقون.",
+   "start": 167.79,
+   "end": 170.19
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Ben erken gittim. Kalabalık yoktu.",
+   "ar": "ذهبت مبكراً. لم يكن هناك زحام.",
+   "start": 170.54,
+   "end": 173.38
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Bir saatte her şeyi aldım.",
+   "ar": "اشتريت كل شيء في ساعة.",
+   "start": 173.73,
+   "end": 176.13
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Sonra eve döndüm ve temizliğe başladım.",
+   "ar": "ثم عدت إلى البيت وبدأت التنظيف.",
+   "start": 176.48,
+   "end": 180.04
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: bayram hazırlığı başladı.",
+   "ar": "استمعوا الآن: بدأ الاستعداد للعيد.",
+   "start": 180.39,
+   "end": 184.31
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: bayram hazırlığı başladı. Sıra sizde.",
+   "ar": "مرة أخرى: بدأ الاستعداد للعيد. دوركم.",
+   "start": 185.31,
+   "end": 190.23
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Ve: çocuklara yeni giysiler alınır.",
+   "ar": "و: تُشترى للأطفال ثياب جديدة.",
+   "start": 195.91,
+   "end": 198.91
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: çocuklara yeni giysiler alınır. Sıra sizde.",
+   "ar": "مرة أخرى: تُشترى للأطفال ثياب جديدة. دوركم.",
+   "start": 199.91,
+   "end": 205.95
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: bayramın ilk günü.",
+   "ar": "الجزء الثالث: أول يوم من العيد.",
+   "start": 206.95,
+   "end": 209.83
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Sabah erken kalktık. Hepimiz yeni giysiler giydik.",
+   "ar": "استيقظنا مبكراً. لبسنا جميعاً ثياباً جديدة.",
+   "start": 210.18,
+   "end": 214.82
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Önce büyükler ziyaret edilir.",
+   "ar": "أولاً تُزار العائلة الكبيرة.",
+   "start": 215.17,
+   "end": 217.97
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Biz Ayşe Hanım'a gittik.",
+   "ar": "ذهبنا إلى السيدة عائشة.",
+   "start": 218.32,
+   "end": 220.56
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Kapıda dedik: bayramınız kutlu olsun.",
+   "ar": "قلنا عند الباب: عيدكم مبارك.",
+   "start": 220.91,
+   "end": 224.03
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "O dedi: sağ olun, sizin de bayramınız kutlu olsun.",
+   "ar": "قالت: شكراً، وعيدكم مبارك أيضاً.",
+   "start": 224.38,
+   "end": 228.78
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "İçeri girdik. Masa hazırdı.",
+   "ar": "دخلنا. كانت الطاولة جاهزة.",
+   "start": 229.13,
+   "end": 231.81
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Baklava, şeker, çikolata ve çay vardı.",
+   "ar": "كان هناك بقلاوة وحلوى وشوكولاتة وشاي.",
+   "start": 232.16,
+   "end": 236.08
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Çocuklar dedi: iyi bayramlar.",
+   "ar": "قال الأطفال: عيداً سعيداً.",
+   "start": 236.43,
+   "end": 239.35
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Ayşe Hanım çocuklara harçlık verdi.",
+   "ar": "أعطت السيدة عائشة الأطفال نقوداً.",
+   "start": 239.7,
+   "end": 242.74
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Emre çok sevindi. Zeynep utandı.",
+   "ar": "فرح أمره كثيراً. وخجلت زينب.",
+   "start": 243.09,
+   "end": 247.13
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Sonra komşular geldi. Ev kalabalık oldu.",
+   "ar": "ثم جاء الجيران. أصبح البيت مزدحماً.",
+   "start": 247.48,
+   "end": 251.68
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Herkes birbirine sarıldı.",
+   "ar": "تعانق الجميع.",
+   "start": 252.03,
+   "end": 254.43
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Bir saat sonra başka bir eve gittik.",
+   "ar": "بعد ساعة ذهبنا إلى بيت آخر.",
+   "start": 254.78,
+   "end": 257.98
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Bayram günü böyle geçiyor.",
+   "ar": "هكذا يمر يوم العيد.",
+   "start": 258.33,
+   "end": 260.81
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Akşam eve döndük. Herkes yorgundu.",
+   "ar": "في المساء عدنا إلى البيت. كان الجميع متعبين.",
+   "start": 261.16,
+   "end": 264.56
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Ama kimse şikâyet etmedi.",
+   "ar": "لكن أحداً لم يشتكِ.",
+   "start": 264.91,
+   "end": 267.19
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Çocuklar harçlıkları saydı.",
+   "ar": "عدّ الأطفال نقودهم.",
+   "start": 267.54,
+   "end": 270.1
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Emre dedi: yarın kitap alacağım.",
+   "ar": "قال أمره: غداً سأشتري كتاباً.",
+   "start": 270.45,
+   "end": 273.57
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Zeynep dedi: ben oyuncak istiyorum.",
+   "ar": "قالت زينب: أريد لعبة.",
+   "start": 273.92,
+   "end": 277.44
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: bayramınız kutlu olsun.",
+   "ar": "استمعوا الآن: عيدكم مبارك.",
+   "start": 277.79,
+   "end": 281.91
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Bir daha: bayramınız kutlu olsun. Sıra sizde.",
+   "ar": "مرة أخرى: عيدكم مبارك. دوركم.",
+   "start": 282.91,
+   "end": 287.75
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Ve: çocuklara harçlık verildi.",
+   "ar": "و: أُعطي الأطفال نقوداً.",
+   "start": 293.43,
+   "end": 296.07
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Bir daha: çocuklara harçlık verildi. Sıra sizde.",
+   "ar": "مرة أخرى: أُعطي الأطفال نقوداً. دوركم.",
+   "start": 297.07,
+   "end": 302.15
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Dördüncü bölüm: bayramdan sonra.",
+   "ar": "الجزء الرابع: بعد العيد.",
+   "start": 303.15,
+   "end": 306.07
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Bayram bitince her şey normale dönüyor.",
+   "ar": "عندما ينتهي العيد يعود كل شيء إلى طبيعته.",
+   "start": 306.42,
+   "end": 309.9
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Okullar açılıyor. İş başlıyor.",
+   "ar": "تفتح المدارس. ويبدأ العمل.",
+   "start": 310.25,
+   "end": 313.49
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Ama güzel anılar kalıyor.",
+   "ar": "لكن الذكريات الجميلة تبقى.",
+   "start": 313.84,
+   "end": 315.88
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Çocuklar harçlıklarıyla ne yaptı?",
+   "ar": "ماذا فعل الأطفال بنقودهم؟",
+   "start": 316.23,
+   "end": 319.03
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Emre bir kitap aldı.",
+   "ar": "اشترى أمره كتاباً.",
+   "start": 319.38,
+   "end": 321.9
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Zeynep bir oyuncak aldı.",
+   "ar": "واشترت زينب لعبة.",
+   "start": 322.25,
+   "end": 324.69
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Ben bayramda çok yoruldum ama mutluydum.",
+   "ar": "أنا تعبت كثيراً في العيد لكنني كنت سعيدة.",
+   "start": 325.04,
+   "end": 328.52
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Bir sürü misafir geldi.",
+   "ar": "جاء ضيوف كثيرون.",
+   "start": 328.87,
+   "end": 331.15
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir sürü çay içtim.",
+   "ar": "شربت شاياً كثيراً.",
+   "start": 331.5,
+   "end": 333.46
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Bir sürü tatlı yedim.",
+   "ar": "أكلت حلوى كثيرة.",
+   "start": 333.81,
+   "end": 335.81
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Komşuluk bayramda daha güçlü oluyor.",
+   "ar": "الجيرة تصبح أقوى في العيد.",
+   "start": 336.16,
+   "end": 339.32
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "İnsanlar birbirini hatırlıyor.",
+   "ar": "الناس يتذكرون بعضهم.",
+   "start": 339.67,
+   "end": 342.23
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bu yüzden bayramı seviyorum.",
+   "ar": "لهذا السبب أحب العيد.",
+   "start": 342.58,
+   "end": 344.82
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: bayram bitince her şey normale dönüyor.",
+   "ar": "استمعوا الآن: عندما ينتهي العيد يعود كل شيء إلى طبيعته.",
+   "start": 345.17,
+   "end": 349.97
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Bir daha: bayram bitince her şey normale dönüyor. Sıra sizde.",
+   "ar": "مرة أخرى: عندما ينتهي العيد يعود كل شيء إلى طبيعته. دوركم.",
+   "start": 350.97,
+   "end": 357.09
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Ve: bayramı seviyorum.",
+   "ar": "و: أحب العيد.",
+   "start": 362.77,
+   "end": 364.93
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Bir daha: bayramı seviyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أحب العيد. دوركم.",
+   "start": 365.93,
+   "end": 370.49
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Bayramınız kutlu olsun.",
+   "ar": "عيدكم مبارك.",
+   "start": 376.17,
+   "end": 378.29
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bir daha: Bayramınız kutlu olsun. Sıra sizde.",
+   "ar": "مرة أخرى: عيدكم مبارك. دوركم.",
+   "start": 378.64,
+   "end": 383.16
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "İyi bayramlar.",
+   "ar": "عيداً سعيداً.",
+   "start": 388.84,
+   "end": 390.44
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bir daha: İyi bayramlar. Sıra sizde.",
+   "ar": "مرة أخرى: عيداً سعيداً. دوركم.",
+   "start": 390.79,
+   "end": 395.03
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Bayram iki gün sürer.",
+   "ar": "العيد يستمر يومين.",
+   "start": 400.71,
+   "end": 403.07
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bir daha: Bayram iki gün sürer. Sıra sizde.",
+   "ar": "مرة أخرى: العيد يستمر يومين. دوركم.",
+   "start": 403.42,
+   "end": 408.66
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Çocuklara harçlık verilir.",
+   "ar": "يُعطى الأطفال نقوداً.",
+   "start": 414.34,
+   "end": 416.42
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklara harçlık verilir. Sıra sizde.",
+   "ar": "مرة أخرى: يُعطى الأطفال نقوداً. دوركم.",
+   "start": 416.77,
+   "end": 421.77
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Ev temizlenir.",
+   "ar": "يُنظّف البيت.",
+   "start": 427.45,
+   "end": 429.09
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: Ev temizlenir. Sıra sizde.",
+   "ar": "مرة أخرى: يُنظّف البيت. دوركم.",
+   "start": 429.44,
+   "end": 433.84
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Baklava yapıldı.",
+   "ar": "صُنعت البقلاوة.",
+   "start": 439.52,
+   "end": 441.24
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Bir daha: Baklava yapıldı. Sıra sizde.",
+   "ar": "مرة أخرى: صُنعت البقلاوة. دوركم.",
+   "start": 441.59,
+   "end": 445.87
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Herkes yeni giysiler giyer.",
+   "ar": "الجميع يلبس ثياباً جديدة.",
+   "start": 451.55,
+   "end": 454.03
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Bir daha: Herkes yeni giysiler giyer. Sıra sizde.",
+   "ar": "مرة أخرى: الجميع يلبس ثياباً جديدة. دوركم.",
+   "start": 454.38,
+   "end": 459.98
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Misafirler geliyor.",
+   "ar": "الضيوف قادمون.",
+   "start": 465.66,
+   "end": 467.82
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Bir daha: Misafirler geliyor. Sıra sizde.",
+   "ar": "مرة أخرى: الضيوف قادمون. دوركم.",
+   "start": 468.17,
+   "end": 472.45
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Şimdi tekrar zamanı. Bugünün on cümlesi.",
+   "ar": "الآن وقت المراجعة. عشر جمل من اليوم.",
+   "start": 473.45,
+   "end": 477.09
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Her cümleyi iki kere söylüyorum. İkinci seferde siz de söyleyin.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 477.44,
+   "end": 482.72
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Numara bir. Bayramınız kutlu olsun.",
+   "ar": "رقم واحد. عيدكم مبارك.",
+   "start": 483.07,
+   "end": 486.15
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Bir daha: Bayramınız kutlu olsun. Sıra sizde.",
+   "ar": "مرة أخرى: عيدكم مبارك. دوركم.",
+   "start": 486.5,
+   "end": 491.54
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Numara iki. İyi bayramlar.",
+   "ar": "رقم اثنان. عيداً سعيداً.",
+   "start": 497.22,
+   "end": 500.22
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Bir daha: İyi bayramlar. Sıra sizde.",
+   "ar": "مرة أخرى: عيداً سعيداً. دوركم.",
+   "start": 500.57,
+   "end": 505.29
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Numara üç. Bayramda herkes tatil yapar.",
+   "ar": "رقم ثلاثة. في العيد الجميع في عطلة.",
+   "start": 510.97,
+   "end": 514.97
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Bir daha: Bayramda herkes tatil yapar. Sıra sizde.",
+   "ar": "مرة أخرى: في العيد الجميع في عطلة. دوركم.",
+   "start": 515.32,
+   "end": 521.28
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Numara dört. Ev temizlenir.",
+   "ar": "رقم أربعة. يُنظّف البيت.",
+   "start": 526.96,
+   "end": 529.84
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Bir daha: Ev temizlenir. Sıra sizde.",
+   "ar": "مرة أخرى: يُنظّف البيت. دوركم.",
+   "start": 530.19,
+   "end": 535.95
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Numara beş. Çocuklara yeni giysiler alınır.",
+   "ar": "رقم خمسة. تُشترى للأطفال ثياب جديدة.",
+   "start": 541.63,
+   "end": 545.67
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklara yeni giysiler alınır. Sıra sizde.",
+   "ar": "مرة أخرى: تُشترى للأطفال ثياب جديدة. دوركم.",
+   "start": 546.02,
+   "end": 552.02
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Numara altı. Baklava ve şeker var.",
+   "ar": "رقم ستة. هناك بقلاوة وحلوى.",
+   "start": 557.7,
+   "end": 561.34
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Bir daha: Baklava ve şeker var. Sıra sizde.",
+   "ar": "مرة أخرى: هناك بقلاوة وحلوى. دوركم.",
+   "start": 561.69,
+   "end": 567.21
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Numara yedi. Büyükler ziyaret edilir.",
+   "ar": "رقم سبعة. تُزار العائلة الكبيرة.",
+   "start": 572.89,
+   "end": 576.29
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bir daha: Büyükler ziyaret edilir. Sıra sizde.",
+   "ar": "مرة أخرى: تُزار العائلة الكبيرة. دوركم.",
+   "start": 576.64,
+   "end": 581.52
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Numara sekiz. Çocuklara harçlık verilir.",
+   "ar": "رقم ثمانية. يُعطى الأطفال نقوداً.",
+   "start": 587.2,
+   "end": 591.0
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklara harçlık verilir. Sıra sizde.",
+   "ar": "مرة أخرى: يُعطى الأطفال نقوداً. دوركم.",
+   "start": 591.35,
+   "end": 596.59
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Numara dokuz. Herkes birbirine sarıldı.",
+   "ar": "رقم تسعة. تعانق الجميع.",
+   "start": 602.27,
+   "end": 606.07
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Herkes birbirine sarıldı. Sıra sizde.",
+   "ar": "مرة أخرى: تعانق الجميع. دوركم.",
+   "start": 606.42,
+   "end": 611.14
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Numara on. Bayramı seviyorum.",
+   "ar": "رقم عشرة. أحب العيد.",
+   "start": 616.82,
+   "end": 619.9
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Bayramı seviyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أحب العيد. دوركم.",
+   "start": 620.25,
+   "end": 624.73
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Bir blok daha. Altı cümle, iki kere.",
+   "ar": "بلوك آخر. ست جمل، مرتين.",
+   "start": 625.73,
+   "end": 629.13
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bayram sabahı erken kalktık.",
+   "ar": "استيقظنا مبكراً صباح العيد.",
+   "start": 629.48,
+   "end": 632.2
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Bir daha: Bayram sabahı erken kalktık. Sıra sizde.",
+   "ar": "مرة أخرى: استيقظنا مبكراً صباح العيد. دوركم.",
+   "start": 632.55,
+   "end": 637.91
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Annemi aradım.",
+   "ar": "اتصلت بأمي.",
+   "start": 643.59,
+   "end": 645.19
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Bir daha: Annemi aradım. Sıra sizde.",
+   "ar": "مرة أخرى: اتصلت بأمي. دوركم.",
+   "start": 645.54,
+   "end": 649.94
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Komşuya gittik.",
+   "ar": "ذهبنا إلى الجار.",
+   "start": 655.62,
+   "end": 657.34
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Bir daha: Komşuya gittik. Sıra sizde.",
+   "ar": "مرة أخرى: ذهبنا إلى الجار. دوركم.",
+   "start": 657.69,
+   "end": 662.53
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Çocuklar harçlık aldı.",
+   "ar": "أخذ الأطفال نقوداً.",
+   "start": 668.21,
+   "end": 670.25
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar harçlık aldı. Sıra sizde.",
+   "ar": "مرة أخرى: أخذ الأطفال نقوداً. دوركم.",
+   "start": 670.6,
+   "end": 674.88
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Akşam eve döndük.",
+   "ar": "عدنا إلى البيت مساءً.",
+   "start": 680.56,
+   "end": 682.44
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Bir daha: Akşam eve döndük. Sıra sizde.",
+   "ar": "مرة أخرى: عدنا إلى البيت مساءً. دوركم.",
+   "start": 682.79,
+   "end": 686.99
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Herkes yorgundu ama mutluydu.",
+   "ar": "كان الجميع متعبين لكن سعداء.",
+   "start": 692.67,
+   "end": 695.83
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Bir daha: Herkes yorgundu ama mutluydu. Sıra sizde.",
+   "ar": "مرة أخرى: كان الجميع متعبين لكن سعداء. دوركم.",
+   "start": 696.18,
+   "end": 702.34
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Son alıştırma: altı cümle. Bayram.",
+   "ar": "آخر تدريب: ست جمل عن العيد.",
+   "start": 703.34,
+   "end": 707.7
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Bayram yaklaşıyor.",
+   "ar": "العيد يقترب.",
+   "start": 708.05,
+   "end": 709.89
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Hazırlık başladı.",
+   "ar": "بدأ الاستعداد.",
+   "start": 710.24,
+   "end": 712.2
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Tatlı aldık.",
+   "ar": "اشترينا حلوى.",
+   "start": 712.55,
+   "end": 713.99
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Misafir geldi.",
+   "ar": "جاء الضيف.",
+   "start": 714.34,
+   "end": 716.1
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Çay içtik.",
+   "ar": "شربنا الشاي.",
+   "start": 716.45,
+   "end": 717.81
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Bayram güzel geçti.",
+   "ar": "مرّ العيد جميلاً.",
+   "start": 718.16,
+   "end": 720.08
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Bir blok daha. Altı cümle, iki kere.",
+   "ar": "بلوك آخر. ست جمل، مرتين.",
+   "start": 721.08,
+   "end": 724.32
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Bayram üç gün sürer.",
+   "ar": "العيد يستمر ثلاثة أيام.",
+   "start": 724.67,
+   "end": 727.15
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Bir daha: Bayram üç gün sürer. Sıra sizde.",
+   "ar": "مرة أخرى: العيد يستمر ثلاثة أيام. دوركم.",
+   "start": 727.5,
+   "end": 733.02
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Okullar kapalı.",
+   "ar": "المدارس مغلقة.",
+   "start": 738.7,
+   "end": 740.54
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Bir daha: Okullar kapalı. Sıra sizde.",
+   "ar": "مرة أخرى: المدارس مغلقة. دوركم.",
+   "start": 740.89,
+   "end": 745.01
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Ailemizi ziyaret ediyoruz.",
+   "ar": "نزور عائلتنا.",
+   "start": 750.69,
+   "end": 753.13
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Bir daha: Ailemizi ziyaret ediyoruz. Sıra sizde.",
+   "ar": "مرة أخرى: نزور عائلتنا. دوركم.",
+   "start": 753.48,
+   "end": 758.84
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Çocuklar mutlu.",
+   "ar": "الأطفال سعداء.",
+   "start": 764.52,
+   "end": 766.24
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar mutlu. Sıra sizde.",
+   "ar": "مرة أخرى: الأطفال سعداء. دوركم.",
+   "start": 766.59,
+   "end": 771.55
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Bir sürü çay içtik.",
+   "ar": "شربنا شاياً كثيراً.",
+   "start": 777.23,
+   "end": 779.07
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir sürü çay içtik. Sıra sizde.",
+   "ar": "مرة أخرى: شربنا شاياً كثيراً. دوركم.",
+   "start": 779.42,
+   "end": 784.26
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Yine görüşürüz.",
+   "ar": "سنلتقي مرة أخرى.",
+   "start": 789.94,
+   "end": 791.42
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Bir daha: Yine görüşürüz. Sıra sizde.",
+   "ar": "مرة أخرى: سنلتقي مرة أخرى. دوركم.",
+   "start": 791.77,
+   "end": 795.69
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Bugün için ödevleriniz bunlar.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 796.69,
+   "end": 799.29
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Birinci ödev: bayram tebriği yazın.",
+   "ar": "الواجب الأول: اكتبوا تهنئة عيد.",
+   "start": 799.64,
+   "end": 802.88
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "İkinci ödev: bayramda ne yaptığınızı anlatın.",
+   "ar": "الواجب الثاني: احكوا ما فعلتموه في العيد.",
+   "start": 803.23,
+   "end": 807.03
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Üçüncü ödev: bir aile ziyareti anlatın.",
+   "ar": "الواجب الثالث: احكوا عن زيارة عائلية.",
+   "start": 807.38,
+   "end": 810.82
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Dördüncü ödev: «kutlu olsun» cümlesini kullanın.",
+   "ar": "الواجب الرابع: استخدموا عبارة «عيدكم مبارك».",
+   "start": 811.17,
+   "end": 815.01
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Cümlelerinizi bugün üç kere yüksek sesle söyleyin. Yüksek ses sırdır.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 815.36,
+   "end": 821.24
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bazı bölümler zor geldiyse, yarın bölümü bir daha dinleyin.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 821.59,
+   "end": 826.27
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde bir iş görüşmesi var.",
+   "ar": "في الحلقة القادمة هناك مقابلة عمل.",
+   "start": 826.62,
+   "end": 829.58
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla olan yolculuğunuzun bir parçası.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 829.93,
+   "end": 835.09
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve podcasti dinleyin.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 835.44,
+   "end": 841.72
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Azar azar, gün be gün Türkçe konuşacaksınız.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 842.07,
+   "end": 846.75
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkürler. A1 seviyesi.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الأول.",
+   "start": 847.1,
+   "end": 851.54
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Çalışmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 851.89,
+   "end": 856.65
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Dinle. Tekrar et. Hatırla.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 857.0,
+   "end": 860.88
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da gelecek bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة على «توركجه كولاي».",
+   "start": 861.23,
+   "end": 864.27
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 182,
+  "ver": "defa8b5d",
+  "prefix": "tr-a1-ep18"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep18",
+ "order": 18,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Bayram",
+ "titleAr": "العيد",
+ "durationSeconds": 864.27,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18322910,
+   "sha256": "2d9d6f0c7f7662af939b7ec178c9579dd1279ca9e9b83d7620096f042795ab19"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12036259,
+   "sha256": "f9673cbfc15cd5a09a1f1035c5bb0f33ad2d19214bec1e6629f7ca94dceb27b9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9843657,
+   "sha256": "f7984867d7c4bb4c2c7110875dc1369930dc0d035f522a161fdbcff75397a427"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 182,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 182,
+  "ver": "defa8b5d",
+  "prefix": "tr-a1-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 15899,
+ "arVttSha256": "25c7f310746c8a9866cdd59e7709cd3e5fae68ef9d00466920badd901a3325ad",
+ "arabicLatinLines": []
+}
