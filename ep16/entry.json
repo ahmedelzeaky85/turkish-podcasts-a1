@@ -1,0 +1,1522 @@
+{
+ "id": "tr-a1-ep16",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 16,
+ "titleEn": "Otobüs Bileti",
+ "titleAr": "تذكرة الحافلة",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 848.83,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Merhaba ve «Türkçe Kolay»a hoş geldiniz. A1 seviyesi, on altıncı bölüm.",
+   "ar": "أهلاً بكم في «توركجه كولاي». المستوى المبتدئ الأول، الحلقة السادسة عشرة.",
+   "start": 0.0,
+   "end": 5.64
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bugün otobüs bileti alıyoruz.",
+   "ar": "اليوم نشتري تذكرة حافلة.",
+   "start": 5.99,
+   "end": 8.63
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Basit kelimeler kullanıyoruz: bilet, sefer, kalkış ve varış.",
+   "ar": "نستخدم كلمات بسيطة: التذكرة، والرحلة، والمغادرة، والوصول.",
+   "start": 8.98,
+   "end": 15.42
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Dinleyin ve cümleleri yüksek sesle tekrar edin. Sonunda birlikte tekrar ediyoruz.",
+   "ar": "استمعوا وكرّروا الجمل بصوت عالٍ. وفي النهاية نراجع معاً.",
+   "start": 15.77,
+   "end": 22.85
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 23.2,
+   "end": 25.76
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: bir yolculuk planı.",
+   "ar": "الجزء الأول: خطة سفر.",
+   "start": 26.76,
+   "end": 29.8
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Haftaya annemi görmek istiyorum.",
+   "ar": "الأسبوع القادم أريد أن أرى أمي.",
+   "start": 30.15,
+   "end": 32.43
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Annem İzmir'de oturuyor.",
+   "ar": "أمي تسكن في إزمير.",
+   "start": 32.78,
+   "end": 35.02
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "İstanbul'dan İzmir'e otobüs var.",
+   "ar": "هناك حافلة من إسطنبول إلى إزمير.",
+   "start": 35.37,
+   "end": 38.65
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Uçak da var ama pahalı.",
+   "ar": "الطائرة أيضاً موجودة لكنها غالية.",
+   "start": 39.0,
+   "end": 41.52
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Otobüs daha ucuz. Ve gece gidiyor.",
+   "ar": "الحافلة أرخص. وتسافر ليلاً.",
+   "start": 41.87,
+   "end": 45.67
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Gece yolculuğu iyi. Sabah orada oluyorum.",
+   "ar": "السفر ليلاً جيد. أكون هناك صباحاً.",
+   "start": 46.02,
+   "end": 49.5
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Yolculuk yaklaşık sekiz saat.",
+   "ar": "الرحلة حوالي ثماني ساعات.",
+   "start": 49.85,
+   "end": 52.49
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Çocuklarla gitmek biraz zor.",
+   "ar": "السفر مع الأطفال صعب قليلاً.",
+   "start": 52.84,
+   "end": 55.44
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Ama annem onları çok özlüyor.",
+   "ar": "لكن أمي تشتاق إليهما كثيراً.",
+   "start": 55.79,
+   "end": 58.63
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Bu yüzden gidiyoruz.",
+   "ar": "لهذا السبب نذهب.",
+   "start": 58.98,
+   "end": 60.7
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Önce bileti almam lazım.",
+   "ar": "أولاً يجب أن أشتري التذكرة.",
+   "start": 61.05,
+   "end": 63.61
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Bilet almak için iki yol var.",
+   "ar": "لشراء التذكرة طريقان.",
+   "start": 63.96,
+   "end": 66.68
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Terminale gidebilirim.",
+   "ar": "أستطيع الذهاب إلى المحطة.",
+   "start": 67.03,
+   "end": 68.87
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Ya da internetten alabilirim.",
+   "ar": "أو أشتريها من الإنترنت.",
+   "start": 69.22,
+   "end": 71.46
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "İnternetten almak kolay.",
+   "ar": "الشراء من الإنترنت سهل.",
+   "start": 71.81,
+   "end": 74.05
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Ama terminalde sormak daha iyi. İnsan öğreniyor.",
+   "ar": "لكن السؤال في المحطة أفضل. الإنسان يتعلم.",
+   "start": 74.4,
+   "end": 78.2
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: bilet almam lazım.",
+   "ar": "استمعوا الآن: يجب أن أشتري تذكرة.",
+   "start": 78.55,
+   "end": 81.55
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Bir daha: bilet almam lazım. Sıra sizde.",
+   "ar": "مرة أخرى: يجب أن أشتري تذكرة. دوركم.",
+   "start": 82.55,
+   "end": 87.59
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Ve: İzmir'e gitmek istiyorum.",
+   "ar": "و: أريد أن أذهب إلى إزمير.",
+   "start": 93.27,
+   "end": 95.79
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Bir daha: İzmir'e gitmek istiyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أريد أن أذهب إلى إزمير. دوركم.",
+   "start": 96.79,
+   "end": 102.31
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "İkinci bölüm: bilet gişesinde.",
+   "ar": "الجزء الثاني: في شبّاك التذاكر.",
+   "start": 103.31,
+   "end": 106.07
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Otobüs terminali şehir merkezinde.",
+   "ar": "محطة الحافلات في وسط المدينة.",
+   "start": 106.42,
+   "end": 109.46
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Terminale gittim ve gişeye yaklaştım.",
+   "ar": "ذهبت إلى المحطة واقتربت من الشبّاك.",
+   "start": 109.81,
+   "end": 113.21
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Dedim: merhaba, İzmir'e bilet var mı?",
+   "ar": "قلت: مرحباً، هل هناك تذكرة إلى إزمير؟",
+   "start": 113.56,
+   "end": 117.04
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Memur dedi: hangi gün?",
+   "ar": "قال الموظف: أي يوم؟",
+   "start": 117.39,
+   "end": 119.95
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Ben dedim: cuma gecesi.",
+   "ar": "قلت: ليلة الجمعة.",
+   "start": 120.3,
+   "end": 122.7
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Memur dedi: saat kaçta?",
+   "ar": "قال الموظف: في أي ساعة؟",
+   "start": 123.05,
+   "end": 126.33
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Ben dedim: gece on birde olabilir.",
+   "ar": "قلت: في الحادية عشرة ليلاً يمكن.",
+   "start": 126.68,
+   "end": 129.64
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Memur dedi: evet, on birde bir sefer var.",
+   "ar": "قال الموظف: نعم، هناك رحلة في الحادية عشرة.",
+   "start": 129.99,
+   "end": 133.79
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Ben sordum: kaç para?",
+   "ar": "سألت: كم السعر؟",
+   "start": 134.14,
+   "end": 136.38
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Memur dedi: kişi başı altı yüz lira.",
+   "ar": "قال الموظف: ست مئة ليرة للشخص.",
+   "start": 136.73,
+   "end": 139.93
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Ben sordum: çocuklar için indirim var mı?",
+   "ar": "سألت: هل هناك تخفيض للأطفال؟",
+   "start": 140.28,
+   "end": 143.4
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Memur dedi: evet, çocuk yarı fiyat.",
+   "ar": "قال الموظف: نعم، الطفل بنصف السعر.",
+   "start": 143.75,
+   "end": 147.35
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Ben dedim: o zaman üç bilet, lütfen.",
+   "ar": "قلت: إذن ثلاث تذاكر، من فضلك.",
+   "start": 147.7,
+   "end": 151.3
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Memur dedi: iki büyük, bir çocuk, değil mi?",
+   "ar": "قال الموظف: اثنتان للكبار وواحدة للطفل، أليس كذلك؟",
+   "start": 151.65,
+   "end": 155.73
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Ben dedim: evet, doğru.",
+   "ar": "قلت: نعم، صحيح.",
+   "start": 156.08,
+   "end": 158.6
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Memur dedi: bin beş yüz lira.",
+   "ar": "قال الموظف: ألف وخمس مئة ليرة.",
+   "start": 158.95,
+   "end": 161.63
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Kartla ödedim ve biletleri aldım.",
+   "ar": "دفعت بالبطاقة وأخذت التذاكر.",
+   "start": 161.98,
+   "end": 164.82
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Biletleri cüzdanıma koydum.",
+   "ar": "وضعت التذاكر في محفظتي.",
+   "start": 165.17,
+   "end": 167.61
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir de koltuk numaralarına baktım.",
+   "ar": "ونظرت أيضاً إلى أرقام المقاعد.",
+   "start": 167.96,
+   "end": 170.44
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "On dört, on beş ve on altı.",
+   "ar": "أربعة عشر، وخمسة عشر، وستة عشر.",
+   "start": 170.79,
+   "end": 174.87
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Yan yana, iyi.",
+   "ar": "متجاورة، جيد.",
+   "start": 175.22,
+   "end": 177.66
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Memura teşekkür ettim ve çıktım.",
+   "ar": "شكرت الموظف وخرجت.",
+   "start": 178.01,
+   "end": 180.81
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: İzmir'e bilet var mı?",
+   "ar": "استمعوا الآن: هل هناك تذكرة إلى إزمير؟",
+   "start": 181.16,
+   "end": 184.64
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Bir daha: İzmir'e bilet var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل هناك تذكرة إلى إزمير؟ دوركم.",
+   "start": 185.64,
+   "end": 190.2
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Ve: kaç para?",
+   "ar": "و: كم السعر؟",
+   "start": 195.88,
+   "end": 197.48
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Bir daha: kaç para? Sıra sizde.",
+   "ar": "مرة أخرى: كم السعر؟ دوركم.",
+   "start": 198.48,
+   "end": 202.2
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: yolculuk günü.",
+   "ar": "الجزء الثالث: يوم السفر.",
+   "start": 203.2,
+   "end": 205.88
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Cuma akşamı çantaları hazırladım.",
+   "ar": "مساء الجمعة جهّزت الحقائب.",
+   "start": 206.23,
+   "end": 208.87
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Üç çanta: bir büyük, iki küçük.",
+   "ar": "ثلاث حقائب: كبيرة واثنتان صغيرتان.",
+   "start": 209.22,
+   "end": 213.22
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Çocuklar için su ve bisküvi aldım.",
+   "ar": "أخذت ماءً وبسكويت للأطفال.",
+   "start": 213.57,
+   "end": 216.69
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Terminale taksiyle gittik.",
+   "ar": "ذهبنا إلى المحطة بسيارة أجرة.",
+   "start": 217.04,
+   "end": 219.36
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Taksi on dakika sürdü.",
+   "ar": "استغرقت سيارة الأجرة عشر دقائق.",
+   "start": 219.71,
+   "end": 222.27
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Terminalde çok insan vardı.",
+   "ar": "كان في المحطة ناس كثيرون.",
+   "start": 222.62,
+   "end": 225.5
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Peron numarasını sordum.",
+   "ar": "سألت عن رقم الرصيف.",
+   "start": 225.85,
+   "end": 227.89
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Memur dedi: peron yedi.",
+   "ar": "قال الموظف: الرصيف سبعة.",
+   "start": 228.24,
+   "end": 230.88
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Otobüs on birde kalktı.",
+   "ar": "انطلقت الحافلة في الحادية عشرة.",
+   "start": 231.23,
+   "end": 233.63
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Koltuklar rahattı. Çocuklar hemen uyudu.",
+   "ar": "كانت المقاعد مريحة. نام الأطفال فوراً.",
+   "start": 233.98,
+   "end": 237.74
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Ben biraz kitap okudum.",
+   "ar": "قرأت كتاباً قليلاً.",
+   "start": 238.09,
+   "end": 239.93
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Otobüste bir mola verdik.",
+   "ar": "أخذنا استراحة في الحافلة.",
+   "start": 240.28,
+   "end": 242.84
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Mola yerinde çay içtik.",
+   "ar": "شربنا الشاي في مكان الاستراحة.",
+   "start": 243.19,
+   "end": 245.35
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Çocuklar tuvalete gitti.",
+   "ar": "ذهب الأطفال إلى الحمام.",
+   "start": 245.7,
+   "end": 247.9
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Yirmi dakika sonra yola devam ettik.",
+   "ar": "بعد عشرين دقيقة واصلنا الطريق.",
+   "start": 248.25,
+   "end": 251.41
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Yol uzundu ama sakin geçti.",
+   "ar": "كان الطريق طويلاً لكنه مرّ هادئاً.",
+   "start": 251.76,
+   "end": 254.8
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Sonra ben de uyudum.",
+   "ar": "ثم نمت أنا أيضاً.",
+   "start": 255.15,
+   "end": 256.95
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Sabah altıda İzmir'e vardık.",
+   "ar": "صباحاً في السادسة وصلنا إلى إزمير.",
+   "start": 257.3,
+   "end": 260.3
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Annem terminalde bekliyordu.",
+   "ar": "كانت أمي تنتظر في المحطة.",
+   "start": 260.65,
+   "end": 263.05
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Bizi görünce çok sevindi.",
+   "ar": "فرحت كثيراً عندما رأتنا.",
+   "start": 263.4,
+   "end": 265.76
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Dedi: hoş geldiniz, çok yoruldunuz mu?",
+   "ar": "قالت: أهلاً بكم، هل تعبتم كثيراً؟",
+   "start": 266.11,
+   "end": 269.55
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Ben dedim: biraz, ama iyiyiz.",
+   "ar": "قلت: قليلاً، لكننا بخير.",
+   "start": 269.9,
+   "end": 273.06
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: otobüs on birde kalktı.",
+   "ar": "استمعوا الآن: انطلقت الحافلة في الحادية عشرة.",
+   "start": 273.41,
+   "end": 277.69
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Bir daha: otobüs on birde kalktı. Sıra sizde.",
+   "ar": "مرة أخرى: انطلقت الحافلة في الحادية عشرة. دوركم.",
+   "start": 278.69,
+   "end": 284.41
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Ve: İzmir'e vardık.",
+   "ar": "و: وصلنا إلى إزمير.",
+   "start": 290.09,
+   "end": 292.09
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Bir daha: İzmir'e vardık. Sıra sizde.",
+   "ar": "مرة أخرى: وصلنا إلى إزمير. دوركم.",
+   "start": 293.09,
+   "end": 297.45
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Dördüncü bölüm: yolculuk tavsiyeleri.",
+   "ar": "الجزء الرابع: نصائح السفر.",
+   "start": 298.45,
+   "end": 301.49
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Birincisi: bileti erken alın.",
+   "ar": "أولاً: اشتروا التذكرة مبكراً.",
+   "start": 301.84,
+   "end": 304.84
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Erken alınca yer seçebiliyorsunuz.",
+   "ar": "عند الشراء المبكر يمكنكم اختيار المقعد.",
+   "start": 305.19,
+   "end": 308.07
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "İkincisi: kimliğinizi yanınıza alın.",
+   "ar": "ثانياً: خذوا هويتكم معكم.",
+   "start": 308.42,
+   "end": 311.58
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Üçüncüsü: su ve bir şeyler yiyin.",
+   "ar": "ثالثاً: اشربوا الماء وكلوا شيئاً.",
+   "start": 311.93,
+   "end": 315.33
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Dördüncüsü: ince bir ceket alın. Otobüs serin oluyor.",
+   "ar": "رابعاً: خذوا سترة خفيفة. الحافلة تكون باردة.",
+   "start": 315.68,
+   "end": 320.24
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Beşincisi: telefonunuzu şarj edin.",
+   "ar": "خامساً: اشحنوا هاتفكم.",
+   "start": 320.59,
+   "end": 323.79
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Altıncısı: kalkış saatinden yarım saat önce gelin.",
+   "ar": "سادساً: تعالوا قبل موعد الانطلاق بنصف ساعة.",
+   "start": 324.14,
+   "end": 329.18
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Ben bunları hep yapıyorum.",
+   "ar": "أنا أفعل هذه الأشياء دائماً.",
+   "start": 329.53,
+   "end": 331.73
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Bir kere geç kaldım. Otobüsü kaçırdım.",
+   "ar": "مرة تأخرت. فاتتني الحافلة.",
+   "start": 332.08,
+   "end": 335.16
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "O gün çok üzüldüm.",
+   "ar": "في ذلك اليوم حزنت كثيراً.",
+   "start": 335.51,
+   "end": 337.35
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bir daha olmadı.",
+   "ar": "لم يتكرر ذلك.",
+   "start": 337.7,
+   "end": 339.38
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bir de bilet kaybolmasın.",
+   "ar": "وأيضاً لا تضعوا التذكرة.",
+   "start": 339.73,
+   "end": 341.89
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Bileti telefonun kılıfına koyuyorum.",
+   "ar": "أضع التذكرة في غلاف الهاتف.",
+   "start": 342.24,
+   "end": 345.0
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Böylece kaybolmuyor.",
+   "ar": "وهكذا لا تضيع.",
+   "start": 345.35,
+   "end": 347.27
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Küçük bir alışkanlık, büyük bir rahatlık.",
+   "ar": "عادة صغيرة، وراحة كبيرة.",
+   "start": 347.62,
+   "end": 351.06
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: bileti erken alın.",
+   "ar": "استمعوا الآن: اشتروا التذكرة مبكراً.",
+   "start": 351.41,
+   "end": 354.97
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bir daha: bileti erken alın. Sıra sizde.",
+   "ar": "مرة أخرى: اشتروا التذكرة مبكراً. دوركم.",
+   "start": 355.97,
+   "end": 360.53
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Ve: yarım saat önce gelin.",
+   "ar": "و: تعالوا قبل نصف ساعة.",
+   "start": 366.21,
+   "end": 368.61
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bir daha: yarım saat önce gelin. Sıra sizde.",
+   "ar": "مرة أخرى: تعالوا قبل نصف ساعة. دوركم.",
+   "start": 369.61,
+   "end": 373.97
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Bilet var mı?",
+   "ar": "هل هناك تذكرة؟",
+   "start": 379.65,
+   "end": 380.97
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bir daha: Bilet var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل هناك تذكرة؟ دوركم.",
+   "start": 381.32,
+   "end": 385.68
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Hangi gün?",
+   "ar": "أي يوم؟",
+   "start": 391.36,
+   "end": 392.64
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bir daha: Hangi gün? Sıra sizde.",
+   "ar": "مرة أخرى: أي يوم؟ دوركم.",
+   "start": 392.99,
+   "end": 396.95
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Saat kaçta?",
+   "ar": "في أي ساعة؟",
+   "start": 402.63,
+   "end": 404.15
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: Saat kaçta? Sıra sizde.",
+   "ar": "مرة أخرى: في أي ساعة؟ دوركم.",
+   "start": 404.5,
+   "end": 409.02
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Kaç para?",
+   "ar": "كم السعر؟",
+   "start": 414.7,
+   "end": 415.86
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Bir daha: Kaç para? Sıra sizde.",
+   "ar": "مرة أخرى: كم السعر؟ دوركم.",
+   "start": 416.21,
+   "end": 420.33
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Üç bilet, lütfen.",
+   "ar": "ثلاث تذاكر، من فضلك.",
+   "start": 426.01,
+   "end": 427.65
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Bir daha: Üç bilet, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: ثلاث تذاكر، من فضلك. دوركم.",
+   "start": 428.0,
+   "end": 432.16
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Peron numarası kaç?",
+   "ar": "ما رقم الرصيف؟",
+   "start": 437.84,
+   "end": 439.76
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Bir daha: Peron numarası kaç? Sıra sizde.",
+   "ar": "مرة أخرى: ما رقم الرصيف؟ دوركم.",
+   "start": 440.11,
+   "end": 444.87
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Otobüs kalkıyor.",
+   "ar": "الحافلة تنطلق.",
+   "start": 450.55,
+   "end": 452.19
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Bir daha: Otobüs kalkıyor. Sıra sizde.",
+   "ar": "مرة أخرى: الحافلة تنطلق. دوركم.",
+   "start": 452.54,
+   "end": 456.46
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "İyi yolculuklar.",
+   "ar": "رحلة سعيدة.",
+   "start": 462.14,
+   "end": 463.78
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Bir daha: İyi yolculuklar. Sıra sizde.",
+   "ar": "مرة أخرى: رحلة سعيدة. دوركم.",
+   "start": 464.13,
+   "end": 468.61
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Şimdi tekrar zamanı. Bugünün on cümlesi.",
+   "ar": "الآن وقت المراجعة. عشر جمل من اليوم.",
+   "start": 469.61,
+   "end": 473.97
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Her cümleyi iki kere söylüyorum. İkinci seferde siz de söyleyin.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 474.32,
+   "end": 479.92
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Numara bir. İzmir'e bilet var mı?",
+   "ar": "رقم واحد. هل هناك تذكرة إلى إزمير؟",
+   "start": 480.27,
+   "end": 483.71
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Bir daha: İzmir'e bilet var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل هناك تذكرة إلى إزمير؟ دوركم.",
+   "start": 484.06,
+   "end": 489.1
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Numara iki. Hangi gün?",
+   "ar": "رقم اثنان. أي يوم؟",
+   "start": 494.78,
+   "end": 497.5
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Bir daha: Hangi gün? Sıra sizde.",
+   "ar": "مرة أخرى: أي يوم؟ دوركم.",
+   "start": 497.85,
+   "end": 502.01
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Numara üç. Cuma gecesi.",
+   "ar": "رقم ثلاثة. ليلة الجمعة.",
+   "start": 507.69,
+   "end": 510.41
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bir daha: Cuma gecesi. Sıra sizde.",
+   "ar": "مرة أخرى: ليلة الجمعة. دوركم.",
+   "start": 510.76,
+   "end": 515.0
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Numara dört. Saat kaçta?",
+   "ar": "رقم أربعة. في أي ساعة؟",
+   "start": 520.68,
+   "end": 523.52
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Bir daha: Saat kaçta? Sıra sizde.",
+   "ar": "مرة أخرى: في أي ساعة؟ دوركم.",
+   "start": 523.87,
+   "end": 527.91
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Numara beş. Gece on birde.",
+   "ar": "رقم خمسة. في الحادية عشرة ليلاً.",
+   "start": 533.59,
+   "end": 536.71
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bir daha: Gece on birde. Sıra sizde.",
+   "ar": "مرة أخرى: في الحادية عشرة ليلاً. دوركم.",
+   "start": 537.06,
+   "end": 541.3
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Numara altı. Kaç para?",
+   "ar": "رقم ستة. كم السعر؟",
+   "start": 546.98,
+   "end": 549.5
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bir daha: Kaç para? Sıra sizde.",
+   "ar": "مرة أخرى: كم السعر؟ دوركم.",
+   "start": 549.85,
+   "end": 553.89
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Numara yedi. Üç bilet, lütfen.",
+   "ar": "رقم سبعة. ثلاث تذاكر، من فضلك.",
+   "start": 559.57,
+   "end": 562.41
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Üç bilet, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: ثلاث تذاكر، من فضلك. دوركم.",
+   "start": 562.76,
+   "end": 567.4
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Numara sekiz. Kartla ödedim.",
+   "ar": "رقم ثمانية. دفعت بالبطاقة.",
+   "start": 573.08,
+   "end": 575.96
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Kartla ödedim. Sıra sizde.",
+   "ar": "مرة أخرى: دفعت بالبطاقة. دوركم.",
+   "start": 576.31,
+   "end": 580.95
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Numara dokuz. Peron yedi.",
+   "ar": "رقم تسعة. الرصيف سبعة.",
+   "start": 586.63,
+   "end": 589.47
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bir daha: Peron yedi. Sıra sizde.",
+   "ar": "مرة أخرى: الرصيف سبعة. دوركم.",
+   "start": 589.82,
+   "end": 594.62
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Numara on. İyi yolculuklar.",
+   "ar": "رقم عشرة. رحلة سعيدة.",
+   "start": 600.3,
+   "end": 603.14
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Bir daha: İyi yolculuklar. Sıra sizde.",
+   "ar": "مرة أخرى: رحلة سعيدة. دوركم.",
+   "start": 603.49,
+   "end": 607.81
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Bir blok daha. Altı cümle, iki kere.",
+   "ar": "بلوك آخر. ست جمل، مرتين.",
+   "start": 608.81,
+   "end": 612.25
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "İki bilet alıyorum.",
+   "ar": "أشتري تذكرتين.",
+   "start": 612.6,
+   "end": 614.2
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Bir daha: İki bilet alıyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أشتري تذكرتين. دوركم.",
+   "start": 614.55,
+   "end": 619.43
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Otobüs gece kalkıyor.",
+   "ar": "الحافلة تنطلق ليلاً.",
+   "start": 625.11,
+   "end": 627.71
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Bir daha: Otobüs gece kalkıyor. Sıra sizde.",
+   "ar": "مرة أخرى: الحافلة تنطلق ليلاً. دوركم.",
+   "start": 628.06,
+   "end": 633.18
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Yol sekiz saat sürüyor.",
+   "ar": "الطريق يستغرق ثماني ساعات.",
+   "start": 638.86,
+   "end": 641.22
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Bir daha: Yol sekiz saat sürüyor. Sıra sizde.",
+   "ar": "مرة أخرى: الطريق يستغرق ثماني ساعات. دوركم.",
+   "start": 641.57,
+   "end": 647.37
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Molada çay içtik.",
+   "ar": "شربنا الشاي في الاستراحة.",
+   "start": 653.05,
+   "end": 655.05
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Bir daha: Molada çay içtik. Sıra sizde.",
+   "ar": "مرة أخرى: شربنا الشاي في الاستراحة. دوركم.",
+   "start": 655.4,
+   "end": 660.6
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Sabah vardık.",
+   "ar": "وصلنا صباحاً.",
+   "start": 666.28,
+   "end": 667.88
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Bir daha: Sabah vardık. Sıra sizde.",
+   "ar": "مرة أخرى: وصلنا صباحاً. دوركم.",
+   "start": 668.23,
+   "end": 672.31
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Bilet cüzdanımda.",
+   "ar": "التذكرة في محفظتي.",
+   "start": 677.99,
+   "end": 679.67
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Bir daha: Bilet cüzdanımda. Sıra sizde.",
+   "ar": "مرة أخرى: التذكرة في محفظتي. دوركم.",
+   "start": 680.02,
+   "end": 684.7
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Son alıştırma: altı cümle. Yolculuk.",
+   "ar": "آخر تدريب: ست جمل عن السفر.",
+   "start": 685.7,
+   "end": 690.06
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Bir bilet alıyorum.",
+   "ar": "أشتري تذكرة.",
+   "start": 690.41,
+   "end": 692.17
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Otobüs sekiz saat gidiyor.",
+   "ar": "الحافلة تسير ثماني ساعات.",
+   "start": 692.52,
+   "end": 695.16
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Sabah orada olacağım.",
+   "ar": "سأكون هناك صباحاً.",
+   "start": 695.51,
+   "end": 697.39
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Çantalar hazır.",
+   "ar": "الحقائب جاهزة.",
+   "start": 697.74,
+   "end": 699.46
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Terminal uzak mı?",
+   "ar": "هل المحطة بعيدة؟",
+   "start": 699.81,
+   "end": 701.61
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "İyi yolculuklar dilerim.",
+   "ar": "أتمنى لك رحلة سعيدة.",
+   "start": 701.96,
+   "end": 703.92
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Bir blok daha. Altı cümle, iki kere.",
+   "ar": "بلوك آخر. ست جمل، مرتين.",
+   "start": 704.92,
+   "end": 708.4
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Otobüs nereden kalkıyor?",
+   "ar": "من أين تنطلق الحافلة؟",
+   "start": 708.75,
+   "end": 710.91
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Bir daha: Otobüs nereden kalkıyor? Sıra sizde.",
+   "ar": "مرة أخرى: من أين تنطلق الحافلة؟ دوركم.",
+   "start": 711.26,
+   "end": 716.58
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Peron yedi.",
+   "ar": "الرصيف سبعة.",
+   "start": 722.26,
+   "end": 723.94
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Bir daha: Peron yedi. Sıra sizde.",
+   "ar": "مرة أخرى: الرصيف سبعة. دوركم.",
+   "start": 724.29,
+   "end": 728.21
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Koltuk rahat.",
+   "ar": "المقعد مريح.",
+   "start": 733.89,
+   "end": 735.73
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Bir daha: Koltuk rahat. Sıra sizde.",
+   "ar": "مرة أخرى: المقعد مريح. دوركم.",
+   "start": 736.08,
+   "end": 740.64
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Çocuklar uyudu.",
+   "ar": "نام الأطفال.",
+   "start": 746.32,
+   "end": 748.12
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar uyudu. Sıra sizde.",
+   "ar": "مرة أخرى: نام الأطفال. دوركم.",
+   "start": 748.47,
+   "end": 752.71
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Sabah vardık.",
+   "ar": "وصلنا صباحاً.",
+   "start": 758.39,
+   "end": 760.03
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Bir daha: Sabah vardık. Sıra sizde.",
+   "ar": "مرة أخرى: وصلنا صباحاً. دوركم.",
+   "start": 760.38,
+   "end": 764.22
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Annem bekliyordu.",
+   "ar": "كانت أمي تنتظر.",
+   "start": 769.9,
+   "end": 772.06
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Bir daha: Annem bekliyordu. Sıra sizde.",
+   "ar": "مرة أخرى: كانت أمي تنتظر. دوركم.",
+   "start": 772.41,
+   "end": 777.77
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Bugün için ödevleriniz bunlar.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 778.77,
+   "end": 781.21
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Birinci ödev: bir bilet konuşması yazın.",
+   "ar": "الواجب الأول: اكتبوا حواراً لشراء تذكرة.",
+   "start": 781.56,
+   "end": 785.36
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "İkinci ödev: «saat kaçta» ile üç soru sorun.",
+   "ar": "الواجب الثاني: اسألوا ثلاثة أسئلة بكلمة «في أي ساعة».",
+   "start": 785.71,
+   "end": 790.67
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Üçüncü ödev: bir yolculuk planı yazın.",
+   "ar": "الواجب الثالث: اكتبوا خطة سفر.",
+   "start": 791.02,
+   "end": 794.38
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Dördüncü ödev: «iyi yolculuklar» cümlesini kullanın.",
+   "ar": "الواجب الرابع: استخدموا جملة «رحلة سعيدة».",
+   "start": 794.73,
+   "end": 798.93
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Cümlelerinizi bugün üç kere yüksek sesle söyleyin. Yüksek ses sırdır.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 799.28,
+   "end": 805.24
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Bazı bölümler zor geldiyse, yarın bölümü bir daha dinleyin.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 805.59,
+   "end": 810.31
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde otelde kalıyoruz.",
+   "ar": "في الحلقة القادمة نقيم في الفندق.",
+   "start": 810.66,
+   "end": 813.7
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla olan yolculuğunuzun bir parçası.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 814.05,
+   "end": 819.29
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve podcasti dinleyin.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 819.64,
+   "end": 825.84
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Azar azar, gün be gün Türkçe konuşacaksınız.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 826.19,
+   "end": 830.83
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkürler. A1 seviyesi.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الأول.",
+   "start": 831.18,
+   "end": 836.06
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Çalışmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 836.41,
+   "end": 840.81
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Dinle. Tekrar et. Hatırla.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 841.16,
+   "end": 845.04
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da gelecek bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة على «توركجه كولاي».",
+   "start": 845.39,
+   "end": 848.83
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "f5ae6194",
+  "prefix": "tr-a1-ep16"
+ }
+}

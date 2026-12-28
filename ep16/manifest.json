@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep16",
+ "order": 16,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Otobüs Bileti",
+ "titleAr": "تذكرة الحافلة",
+ "durationSeconds": 848.83,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17722129,
+   "sha256": "3346bc320701262fca530a38de27ed747cb674476913a86b31f682f3d5840280"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11696840,
+   "sha256": "7bbf495b8a38d6da07398a73d6eca30755ad13eb300a4f7ce649791cf850eceb"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9526604,
+   "sha256": "6c81b95292a519894b4ed726ef0fc5d650a8168e78d7cbb72627d7a4e87c9ef9"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "f5ae6194",
+  "prefix": "tr-a1-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 16255,
+ "arVttSha256": "ce51347814ba1a11886096769d1be9c008b0b6f07794c2d6337ce35de0e15470",
+ "arabicLatinLines": []
+}
