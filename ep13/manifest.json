@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep13",
+ "order": 13,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Markette",
+ "titleAr": "في السوق الصغير",
+ "durationSeconds": 815.96,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17406041,
+   "sha256": "bce255e3e3914942241758521663c3f0d5f0ef9b8f60882318bb56b59c0d4139"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11487007,
+   "sha256": "c6beafbb667a54c5f0706a69baaf207c867654c2cab1cd072bc393ce6a2d1fd2"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9391017,
+   "sha256": "d95f2ecf3d8578cf23836b118a85def58b80fe71ad13d493e0b58ae02eb6a7bc"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 187,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "e38ddeb3",
+  "prefix": "tr-a1-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 15518,
+ "arVttSha256": "4eb3faf8fd34b9bf2bac92e5866b5a9ae20e2b27be60f8017b9a589a1558b9c0",
+ "arabicLatinLines": []
+}
