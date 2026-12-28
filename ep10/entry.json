@@ -1,0 +1,1610 @@
+{
+ "id": "tr-a1-ep10",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 10,
+ "titleEn": "Dün Ne Yaptın?",
+ "titleAr": "ماذا فعلت أمس؟",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 832.0,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Merhaba ve «Türkçe Kolay»a hoş geldiniz.",
+   "ar": "أهلاً بكم في «توركجه كولاي».",
+   "start": 0.0,
+   "end": 3.16
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, A1 seviyesi, onuncu bölüm.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة العاشرة.",
+   "start": 3.51,
+   "end": 6.99
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugünün hikâyesi: «Dün Ne Yaptın?»",
+   "ar": "قصة اليوم: «ماذا فعلت أمس؟»",
+   "start": 7.34,
+   "end": 10.46
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Elif dün ne yaptığını anlatıyor. Bugün geçmiş zamanı öğreniyoruz.",
+   "ar": "تحكي إليف ما فعلته أمس. اليوم نتعلم الزمن الماضي.",
+   "start": 10.81,
+   "end": 15.93
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم كرّروا بصوت عالٍ.",
+   "start": 16.28,
+   "end": 20.76
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Bugünün kelimeleri: dün, sabah, öğleden sonra ve gece.",
+   "ar": "كلمات اليوم: أمس، والصبح، وبعد الظهر، والليل.",
+   "start": 21.11,
+   "end": 27.79
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Türkçede geçmiş zaman: gittim, geldim, yaptım.",
+   "ar": "الزمن الماضي في التركية: ذهبت، وجئت، وفعلت.",
+   "start": 28.14,
+   "end": 33.58
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra cümleleri tekrar ediyoruz.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء نكرّر الجمل.",
+   "start": 33.93,
+   "end": 40.89
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on önemli cümleyi birlikte söylüyoruz.",
+   "ar": "وفي النهاية نقول معاً عشر جمل أساسية.",
+   "start": 41.24,
+   "end": 45.04
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 45.39,
+   "end": 47.95
+  },
+  {
+   "n": 11,
+   "speaker": "Kerem",
+   "en": "Dün ne yaptın? Seni görmedim.",
+   "ar": "ماذا فعلتِ أمس؟ لم أرَك.",
+   "start": 48.95,
+   "end": 51.51
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Dün çok yoğundum. Sabah erken kalktım.",
+   "ar": "أمس كنت مشغولة جداً. استيقظت مبكراً في الصباح.",
+   "start": 51.86,
+   "end": 55.46
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Kaçta kalktın?",
+   "ar": "في أي ساعة استيقظتِ؟",
+   "start": 55.81,
+   "end": 57.13
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Beş buçukta. Çocuklar hasta oldu.",
+   "ar": "في الخامسة والنصف. مرض الأطفال.",
+   "start": 57.48,
+   "end": 60.64
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Ne oldu? Ağır mı?",
+   "ar": "ماذا حدث؟ هل الأمر خطير؟",
+   "start": 60.99,
+   "end": 63.11
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Değil. Sadece ateş. Ama korktum.",
+   "ar": "لا. مجرد حرارة. لكنني خفت.",
+   "start": 63.46,
+   "end": 67.18
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Doktora gittiniz mi?",
+   "ar": "هل ذهبتم إلى الطبيب؟",
+   "start": 67.53,
+   "end": 69.25
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Evet. Sabah doktora gittik.",
+   "ar": "نعم. ذهبنا إلى الطبيب صباحاً.",
+   "start": 69.6,
+   "end": 72.24
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Doktor ne dedi?",
+   "ar": "ماذا قال الطبيب؟",
+   "start": 72.59,
+   "end": 74.35
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "İlaç verdi. İki gün dinlenme dedi.",
+   "ar": "أعطى دواءً. وقال راحة يومين.",
+   "start": 74.7,
+   "end": 77.82
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "Şimdi nasıllar?",
+   "ar": "كيف حالهم الآن؟",
+   "start": 78.17,
+   "end": 79.65
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Daha iyiler. Gece iyi uyudular.",
+   "ar": "أفضل. ناموا جيداً في الليل.",
+   "start": 80.0,
+   "end": 82.76
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "Çok sevindim.",
+   "ar": "فرحت كثيراً.",
+   "start": 83.11,
+   "end": 84.39
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Ben de. Ama dün işe gidemedim.",
+   "ar": "وأنا أيضاً. لكنني لم أستطع الذهاب إلى العمل أمس.",
+   "start": 84.74,
+   "end": 87.58
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "İzin aldın mı?",
+   "ar": "هل أخذتِ إذناً بالغياب؟",
+   "start": 87.93,
+   "end": 89.25
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Aldım. Müdür anlayışlıydı.",
+   "ar": "أخذت. كان المدير متفهّماً.",
+   "start": 89.6,
+   "end": 92.28
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "İyi. Sen de dinlendin mi?",
+   "ar": "جيد. هل استرحتِ أنت أيضاً؟",
+   "start": 92.63,
+   "end": 94.79
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Biraz. Öğleden sonra uyudum.",
+   "ar": "قليلاً. نمت بعد الظهر.",
+   "start": 95.14,
+   "end": 97.82
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Kaç saat uyudun?",
+   "ar": "كم ساعة نمتِ؟",
+   "start": 98.17,
+   "end": 99.81
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "İki saat. Sonra çorba yaptım.",
+   "ar": "ساعتين. ثم طبخت شوربة.",
+   "start": 100.16,
+   "end": 103.6
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Çorba iyi gelir.",
+   "ar": "الشوربة مفيدة.",
+   "start": 103.95,
+   "end": 105.95
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Evet. Hepsi içti.",
+   "ar": "نعم. شربها الجميع.",
+   "start": 106.3,
+   "end": 108.54
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Sen de içtin mi?",
+   "ar": "هل شربتِ أنت أيضاً؟",
+   "start": 108.89,
+   "end": 110.37
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "İçtim. Limonlu çorba.",
+   "ar": "شربت. شوربة بالليمون.",
+   "start": 110.72,
+   "end": 113.2
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "Ben de hasta olunca çorba içerim.",
+   "ar": "أنا أيضاً أشرب الشوربة عندما أمرض.",
+   "start": 113.55,
+   "end": 116.99
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Herkes aynı şeyi yapıyor.",
+   "ar": "الجميع يفعل الشيء نفسه.",
+   "start": 117.34,
+   "end": 119.86
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Dün akşam ne yaptın?",
+   "ar": "وماذا فعلتِ مساء أمس؟",
+   "start": 120.21,
+   "end": 121.93
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Erken yattım. Dokuzda.",
+   "ar": "نمت مبكراً. في التاسعة.",
+   "start": 122.28,
+   "end": 124.84
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Birinci bölüm bitti. Önemli cümleleri bir daha dinleyelim.",
+   "ar": "انتهى الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 125.84,
+   "end": 129.68
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Dün ne yaptın?",
+   "ar": "ماذا فعلت أمس؟",
+   "start": 130.03,
+   "end": 131.67
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Bir daha: Dün ne yaptın? Sıra sizde.",
+   "ar": "مرة أخرى: ماذا فعلت أمس؟ دوركم.",
+   "start": 132.02,
+   "end": 136.82
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Sabah erken kalktım.",
+   "ar": "استيقظت مبكراً في الصباح.",
+   "start": 142.5,
+   "end": 144.74
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Bir daha: Sabah erken kalktım. Sıra sizde.",
+   "ar": "مرة أخرى: استيقظت مبكراً في الصباح. دوركم.",
+   "start": 145.09,
+   "end": 149.61
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Çocuklar hasta oldu.",
+   "ar": "مرض الأطفال.",
+   "start": 155.29,
+   "end": 157.25
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar hasta oldu. Sıra sizde.",
+   "ar": "مرة أخرى: مرض الأطفال. دوركم.",
+   "start": 157.6,
+   "end": 162.24
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Doktora gittik.",
+   "ar": "ذهبنا إلى الطبيب.",
+   "start": 167.92,
+   "end": 169.56
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Bir daha: Doktora gittik. Sıra sizde.",
+   "ar": "مرة أخرى: ذهبنا إلى الطبيب. دوركم.",
+   "start": 169.91,
+   "end": 174.27
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "İlaç verdi.",
+   "ar": "أعطى دواءً.",
+   "start": 179.95,
+   "end": 181.47
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Bir daha: İlaç verdi. Sıra sizde.",
+   "ar": "مرة أخرى: أعطى دواءً. دوركم.",
+   "start": 181.82,
+   "end": 185.74
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Gece iyi uyudular.",
+   "ar": "ناموا جيداً في الليل.",
+   "start": 191.42,
+   "end": 193.62
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Bir daha: Gece iyi uyudular. Sıra sizde.",
+   "ar": "مرة أخرى: ناموا جيداً في الليل. دوركم.",
+   "start": 193.97,
+   "end": 199.25
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Öğleden sonra uyudum.",
+   "ar": "نمت بعد الظهر.",
+   "start": 204.93,
+   "end": 206.93
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Bir daha: Öğleden sonra uyudum. Sıra sizde.",
+   "ar": "مرة أخرى: نمت بعد الظهر. دوركم.",
+   "start": 207.28,
+   "end": 212.12
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Erken yattım.",
+   "ar": "نمت مبكراً.",
+   "start": 217.8,
+   "end": 219.4
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Bir daha: Erken yattım. Sıra sizde.",
+   "ar": "مرة أخرى: نمت مبكراً. دوركم.",
+   "start": 219.75,
+   "end": 224.19
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Ben dün çok yürüdüm.",
+   "ar": "أنا مشيت كثيراً أمس.",
+   "start": 225.19,
+   "end": 227.27
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Nereye gittin?",
+   "ar": "إلى أين ذهبت؟",
+   "start": 227.62,
+   "end": 229.3
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "Okula gittim, sonra pazara uğradım.",
+   "ar": "ذهبت إلى المدرسة، ثم مررت بالسوق.",
+   "start": 229.65,
+   "end": 232.57
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Pazardan ne aldın?",
+   "ar": "ماذا اشتريت من السوق؟",
+   "start": 232.92,
+   "end": 234.72
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Domates, peynir ve ekmek aldım.",
+   "ar": "اشتريت طماطم وجبناً وخبزاً.",
+   "start": 235.07,
+   "end": 238.55
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Ben dün hiçbir şey almadım.",
+   "ar": "أنا لم أشترِ شيئاً أمس.",
+   "start": 238.9,
+   "end": 241.46
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Buzdolabında ne var?",
+   "ar": "ماذا في الثلاجة؟",
+   "start": 241.81,
+   "end": 243.81
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Yumurta, süt ve biraz peynir var.",
+   "ar": "بيض وحليب وقليل من الجبن.",
+   "start": 244.16,
+   "end": 248.56
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Yeter. Yarın alışveriş yaparsın.",
+   "ar": "يكفي. غداً تتسوّقين.",
+   "start": 248.91,
+   "end": 251.63
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Evet. Bugün işe gittim, akşam alırım.",
+   "ar": "نعم. اليوم ذهبت إلى العمل، وسأشتري مساءً.",
+   "start": 251.98,
+   "end": 255.34
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Bugün iş nasıldı?",
+   "ar": "كيف كان العمل اليوم؟",
+   "start": 255.69,
+   "end": 257.25
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Sakin geçti. Az müşteri vardı.",
+   "ar": "مرّ هادئاً. كان الزبائن قليلين.",
+   "start": 257.6,
+   "end": 260.36
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "Dün eczane kapalı mıydı?",
+   "ar": "هل كانت الصيدلية مغلقة أمس؟",
+   "start": 260.71,
+   "end": 262.83
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Hayır, arkadaş baktı. Ben evde kaldım.",
+   "ar": "لا، صديقتي اهتمت بها. أنا بقيت في البيت.",
+   "start": 263.18,
+   "end": 266.46
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "İyi bir arkadaş.",
+   "ar": "صديقة طيبة.",
+   "start": 266.81,
+   "end": 268.65
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Evet. Akşam ona teşekkür ettim.",
+   "ar": "نعم. في المساء شكرتها.",
+   "start": 269.0,
+   "end": 272.04
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "Nasıl teşekkür ettin?",
+   "ar": "كيف شكرتها؟",
+   "start": 272.39,
+   "end": 274.35
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Ona bir kutu çikolata aldım.",
+   "ar": "اشتريت لها علبة شوكولاتة.",
+   "start": 274.7,
+   "end": 277.42
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Güzel bir hediye.",
+   "ar": "هدية جميلة.",
+   "start": 277.77,
+   "end": 279.41
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Sen dün akşam ne yaptın?",
+   "ar": "وماذا فعلت أنت مساء أمس؟",
+   "start": 279.76,
+   "end": 282.0
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "Kitap okudum ve erken yattım.",
+   "ar": "قرأت كتاباً ونمت مبكراً.",
+   "start": 282.35,
+   "end": 285.27
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Kaçta yattın?",
+   "ar": "في أي ساعة نمت؟",
+   "start": 285.62,
+   "end": 286.98
+  },
+  {
+   "n": 78,
+   "speaker": "Kerem",
+   "en": "On buçukta. Ama uyuyamadım.",
+   "ar": "في العاشرة والنصف. لكنني لم أستطع النوم.",
+   "start": 287.33,
+   "end": 290.41
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 290.76,
+   "end": 291.96
+  },
+  {
+   "n": 80,
+   "speaker": "Kerem",
+   "en": "Komşunun köpeği havladı.",
+   "ar": "كلب الجار نبح.",
+   "start": 292.31,
+   "end": 294.67
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Hangi komşu?",
+   "ar": "أي جار؟",
+   "start": 295.02,
+   "end": 296.58
+  },
+  {
+   "n": 82,
+   "speaker": "Kerem",
+   "en": "Üst kattaki komşu. Yeni bir köpek aldı.",
+   "ar": "الجار في الطابق الأعلى. اشترى كلباً جديداً.",
+   "start": 296.93,
+   "end": 300.13
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Ah, ben de duydum.",
+   "ar": "آه، أنا أيضاً سمعت.",
+   "start": 300.48,
+   "end": 302.52
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Bu ikinci bölümdü. Önemli cümleleri bir daha dinleyelim.",
+   "ar": "كان هذا الجزء الثاني. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 303.52,
+   "end": 308.16
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Dün çok yürüdüm.",
+   "ar": "مشيت كثيراً أمس.",
+   "start": 308.51,
+   "end": 310.11
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bir daha: Dün çok yürüdüm. Sıra sizde.",
+   "ar": "مرة أخرى: مشيت كثيراً أمس. دوركم.",
+   "start": 310.46,
+   "end": 315.34
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Okula gittim.",
+   "ar": "ذهبت إلى المدرسة.",
+   "start": 321.02,
+   "end": 322.5
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir daha: Okula gittim. Sıra sizde.",
+   "ar": "مرة أخرى: ذهبت إلى المدرسة. دوركم.",
+   "start": 322.85,
+   "end": 327.65
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Pazardan ne aldın?",
+   "ar": "ماذا اشتريت من السوق؟",
+   "start": 333.33,
+   "end": 335.25
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Bir daha: Pazardan ne aldın? Sıra sizde.",
+   "ar": "مرة أخرى: ماذا اشتريت من السوق؟ دوركم.",
+   "start": 335.6,
+   "end": 340.68
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Ekmek aldım.",
+   "ar": "اشتريت خبزاً.",
+   "start": 346.36,
+   "end": 347.72
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bir daha: Ekmek aldım. Sıra sizde.",
+   "ar": "مرة أخرى: اشتريت خبزاً. دوركم.",
+   "start": 348.07,
+   "end": 352.19
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Ben hiçbir şey almadım.",
+   "ar": "أنا لم أشترِ شيئاً.",
+   "start": 357.87,
+   "end": 360.15
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Bir daha: Ben hiçbir şey almadım. Sıra sizde.",
+   "ar": "مرة أخرى: أنا لم أشترِ شيئاً. دوركم.",
+   "start": 360.5,
+   "end": 366.34
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "İş sakin geçti.",
+   "ar": "مرّ العمل هادئاً.",
+   "start": 372.02,
+   "end": 373.78
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Bir daha: İş sakin geçti. Sıra sizde.",
+   "ar": "مرة أخرى: مرّ العمل هادئاً. دوركم.",
+   "start": 374.13,
+   "end": 379.01
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Arkadaş baktı.",
+   "ar": "صديقتي اهتمت بها.",
+   "start": 384.69,
+   "end": 386.25
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bir daha: Arkadaş baktı. Sıra sizde.",
+   "ar": "مرة أخرى: صديقتي اهتمت بها. دوركم.",
+   "start": 386.6,
+   "end": 391.2
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Ona teşekkür ettim.",
+   "ar": "شكرتها.",
+   "start": 396.88,
+   "end": 398.76
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bir daha: Ona teşekkür ettim. Sıra sizde.",
+   "ar": "مرة أخرى: شكرتها. دوركم.",
+   "start": 399.11,
+   "end": 404.43
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Sabah. Elif ve Kerem yine sokakta.",
+   "ar": "الصباح. إليف وكريم في الشارع مرة أخرى.",
+   "start": 405.43,
+   "end": 409.51
+  },
+  {
+   "n": 102,
+   "speaker": "Kerem",
+   "en": "Günaydın. Bugün nasılsın?",
+   "ar": "صباح الخير. كيف حالك اليوم؟",
+   "start": 409.86,
+   "end": 412.18
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "İyiyim. Çocuklar iyileşti.",
+   "ar": "بخير. تعافى الأطفال.",
+   "start": 412.53,
+   "end": 415.13
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Okula gittiler mi?",
+   "ar": "هل ذهبوا إلى المدرسة؟",
+   "start": 415.48,
+   "end": 417.24
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Evet, bu sabah gittiler.",
+   "ar": "نعم، ذهبوا هذا الصباح.",
+   "start": 417.59,
+   "end": 419.87
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Sen işe gittin mi?",
+   "ar": "هل ذهبتِ إلى العمل؟",
+   "start": 420.22,
+   "end": 421.98
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Gittim. Çok iş vardı.",
+   "ar": "ذهبت. كان هناك عمل كثير.",
+   "start": 422.33,
+   "end": 424.89
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Yoruldun mu?",
+   "ar": "هل تعبتِ؟",
+   "start": 425.24,
+   "end": 426.52
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Biraz. Ama iyi bir gün.",
+   "ar": "قليلاً. لكنه يوم جيد.",
+   "start": 426.87,
+   "end": 428.95
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Dün için üzgünüm.",
+   "ar": "أنا آسف على أمس.",
+   "start": 429.3,
+   "end": 431.02
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 431.37,
+   "end": 432.53
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Yardım etmedim. Bilmiyordum.",
+   "ar": "لم أساعد. لم أكن أعرف.",
+   "start": 432.88,
+   "end": 435.32
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Sorun değil. Zaten her şey yolunda.",
+   "ar": "لا مشكلة. كل شيء على ما يرام أصلاً.",
+   "start": 435.67,
+   "end": 438.51
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Yine olsa ararım.",
+   "ar": "لو تكرر، سأتصل.",
+   "start": 438.86,
+   "end": 440.74
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Ara. Yardım iyidir.",
+   "ar": "اتصل. المساعدة جيدة.",
+   "start": 441.09,
+   "end": 443.21
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "Bugün çay içelim mi?",
+   "ar": "هل نشرب الشاي اليوم؟",
+   "start": 443.56,
+   "end": 445.16
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Olur. Ama kısa bir mola.",
+   "ar": "حسناً. لكن استراحة قصيرة.",
+   "start": 445.51,
+   "end": 447.83
+  },
+  {
+   "n": 118,
+   "speaker": "Kerem",
+   "en": "On beş dakika yeter.",
+   "ar": "خمس عشرة دقيقة تكفي.",
+   "start": 448.18,
+   "end": 450.3
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Anlaştık. Kafede buluşalım.",
+   "ar": "اتفقنا. لنتقابل في المقهى.",
+   "start": 450.65,
+   "end": 453.09
+  },
+  {
+   "n": 120,
+   "speaker": "Kerem",
+   "en": "Saat ikide.",
+   "ar": "في الساعة الثانية.",
+   "start": 453.44,
+   "end": 455.0
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "İkide oradayım.",
+   "ar": "سأكون هناك في الثانية.",
+   "start": 455.35,
+   "end": 456.99
+  },
+  {
+   "n": 122,
+   "speaker": "Kerem",
+   "en": "Dünkü çorbayı düşündüm.",
+   "ar": "فكرت في شوربة الأمس.",
+   "start": 457.34,
+   "end": 459.58
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Ne düşündün?",
+   "ar": "ماذا فكرت؟",
+   "start": 459.93,
+   "end": 461.29
+  },
+  {
+   "n": 124,
+   "speaker": "Kerem",
+   "en": "İyi bir çorba insanı iyileştirir.",
+   "ar": "الشوربة الجيدة تشفي الإنسان.",
+   "start": 461.64,
+   "end": 465.04
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Kesinlikle.",
+   "ar": "بالتأكيد.",
+   "start": 465.39,
+   "end": 466.83
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Elif gülümsüyor. Dün zordu, bugün daha iyi.",
+   "ar": "تبتسم إليف. كان أمس صعباً، واليوم أفضل.",
+   "start": 467.18,
+   "end": 472.1
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Bu üçüncü bölümdü. Son önemli cümleler.",
+   "ar": "كان هذا الجزء الثالث. آخر الجمل المهمة.",
+   "start": 473.1,
+   "end": 476.7
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Çocuklar iyileşti.",
+   "ar": "تعافى الأطفال.",
+   "start": 477.05,
+   "end": 478.93
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar iyileşti. Sıra sizde.",
+   "ar": "مرة أخرى: تعافى الأطفال. دوركم.",
+   "start": 479.28,
+   "end": 483.72
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bu sabah gittiler.",
+   "ar": "ذهبوا هذا الصباح.",
+   "start": 489.4,
+   "end": 491.12
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu sabah gittiler. Sıra sizde.",
+   "ar": "مرة أخرى: ذهبوا هذا الصباح. دوركم.",
+   "start": 491.47,
+   "end": 495.67
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Çok iş vardı.",
+   "ar": "كان هناك عمل كثير.",
+   "start": 501.35,
+   "end": 503.07
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Bir daha: Çok iş vardı. Sıra sizde.",
+   "ar": "مرة أخرى: كان هناك عمل كثير. دوركم.",
+   "start": 503.42,
+   "end": 507.54
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Yoruldum ama iyi bir gün.",
+   "ar": "تعبت لكنه يوم جيد.",
+   "start": 513.22,
+   "end": 515.66
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Bir daha: Yoruldum ama iyi bir gün. Sıra sizde.",
+   "ar": "مرة أخرى: تعبت لكنه يوم جيد. دوركم.",
+   "start": 516.01,
+   "end": 521.65
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Yardım etmedim.",
+   "ar": "لم أساعد.",
+   "start": 527.33,
+   "end": 529.09
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Bir daha: Yardım etmedim. Sıra sizde.",
+   "ar": "مرة أخرى: لم أساعد. دوركم.",
+   "start": 529.44,
+   "end": 533.72
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Sorun değil.",
+   "ar": "لا مشكلة.",
+   "start": 539.4,
+   "end": 540.76
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Bir daha: Sorun değil. Sıra sizde.",
+   "ar": "مرة أخرى: لا مشكلة. دوركم.",
+   "start": 541.11,
+   "end": 545.15
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Kafede buluşalım.",
+   "ar": "لنتقابل في المقهى.",
+   "start": 550.83,
+   "end": 552.51
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Bir daha: Kafede buluşalım. Sıra sizde.",
+   "ar": "مرة أخرى: لنتقابل في المقهى. دوركم.",
+   "start": 552.86,
+   "end": 557.66
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "İkide oradayım.",
+   "ar": "سأكون هناك في الثانية.",
+   "start": 563.34,
+   "end": 565.06
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Bir daha: İkide oradayım. Sıra sizde.",
+   "ar": "مرة أخرى: سأكون هناك في الثانية. دوركم.",
+   "start": 565.41,
+   "end": 569.61
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Son olarak sekiz cümle. Okumadan tekrar edin.",
+   "ar": "في النهاية ثماني جمل. كرّروا بعدي، دون قراءة.",
+   "start": 570.61,
+   "end": 574.41
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Dün erken kalktım.",
+   "ar": "استيقظت مبكراً أمس.",
+   "start": 574.76,
+   "end": 576.96
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Doktora gittim.",
+   "ar": "ذهبت إلى الطبيب.",
+   "start": 577.31,
+   "end": 578.71
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Çorba yaptım.",
+   "ar": "طبخت شوربة.",
+   "start": 579.06,
+   "end": 580.42
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Erken yattım.",
+   "ar": "نمت مبكراً.",
+   "start": 580.77,
+   "end": 582.29
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Kitap okudum.",
+   "ar": "قرأت كتاباً.",
+   "start": 582.64,
+   "end": 583.96
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Pazardan ekmek aldım.",
+   "ar": "اشتريت خبزاً من السوق.",
+   "start": 584.31,
+   "end": 586.27
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Bugün iyiyim.",
+   "ar": "أنا بخير اليوم.",
+   "start": 586.62,
+   "end": 588.22
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Yarın görüşürüz.",
+   "ar": "أراك غداً.",
+   "start": 588.57,
+   "end": 590.29
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Son alıştırma: altı cümle. Geçmiş zaman.",
+   "ar": "آخر تدريب: ست جمل في الزمن الماضي.",
+   "start": 591.29,
+   "end": 595.21
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Dün çalıştım.",
+   "ar": "عملت أمس.",
+   "start": 595.56,
+   "end": 597.2
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Sabah çay içtim.",
+   "ar": "شربت الشاي صباحاً.",
+   "start": 597.55,
+   "end": 599.31
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Arkadaşıma gittim.",
+   "ar": "ذهبت إلى صديقي.",
+   "start": 599.66,
+   "end": 601.42
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Bir kitap aldım.",
+   "ar": "اشتريت كتاباً.",
+   "start": 601.77,
+   "end": 603.33
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Geç yattım.",
+   "ar": "نمت متأخراً.",
+   "start": 603.68,
+   "end": 605.0
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "İyi uyudum.",
+   "ar": "نمت جيداً.",
+   "start": 605.35,
+   "end": 606.63
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Şimdi tekrar zamanı. Bugünün hikâyesinden on önemli cümle.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 607.63,
+   "end": 612.95
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Her cümleyi iki kere söylüyorum. İkinci seferde siz de söyleyin.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 613.3,
+   "end": 618.74
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Numara bir. Dün ne yaptın?",
+   "ar": "رقم واحد. ماذا فعلت أمس؟",
+   "start": 619.09,
+   "end": 621.89
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Bir daha: Dün ne yaptın? Sıra sizde.",
+   "ar": "مرة أخرى: ماذا فعلت أمس؟ دوركم.",
+   "start": 622.24,
+   "end": 627.96
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Numara iki. Sabah erken kalktım.",
+   "ar": "رقم اثنان. استيقظت مبكراً في الصباح.",
+   "start": 633.64,
+   "end": 637.4
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Bir daha: Sabah erken kalktım. Sıra sizde.",
+   "ar": "مرة أخرى: استيقظت مبكراً في الصباح. دوركم.",
+   "start": 637.75,
+   "end": 642.75
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Numara üç. Çocuklar hasta oldu.",
+   "ar": "رقم ثلاثة. مرض الأطفال.",
+   "start": 648.43,
+   "end": 651.63
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar hasta oldu. Sıra sizde.",
+   "ar": "مرة أخرى: مرض الأطفال. دوركم.",
+   "start": 651.98,
+   "end": 657.46
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Numara dört. Doktora gittik.",
+   "ar": "رقم أربعة. ذهبنا إلى الطبيب.",
+   "start": 663.14,
+   "end": 666.14
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Bir daha: Doktora gittik. Sıra sizde.",
+   "ar": "مرة أخرى: ذهبنا إلى الطبيب. دوركم.",
+   "start": 666.49,
+   "end": 670.89
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Numara beş. İlaç verdi.",
+   "ar": "رقم خمسة. أعطى دواءً.",
+   "start": 676.57,
+   "end": 679.17
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Bir daha: İlaç verdi. Sıra sizde.",
+   "ar": "مرة أخرى: أعطى دواءً. دوركم.",
+   "start": 679.52,
+   "end": 683.88
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Numara altı. Öğleden sonra uyudum.",
+   "ar": "رقم ستة. نمت بعد الظهر.",
+   "start": 689.56,
+   "end": 692.92
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Bir daha: Öğleden sonra uyudum. Sıra sizde.",
+   "ar": "مرة أخرى: نمت بعد الظهر. دوركم.",
+   "start": 693.27,
+   "end": 697.55
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Numara yedi. Pazardan ekmek aldım.",
+   "ar": "رقم سبعة. اشتريت خبزاً من السوق.",
+   "start": 703.23,
+   "end": 706.99
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Bir daha: Pazardan ekmek aldım. Sıra sizde.",
+   "ar": "مرة أخرى: اشتريت خبزاً من السوق. دوركم.",
+   "start": 707.34,
+   "end": 712.38
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Numara sekiz. Ona teşekkür ettim.",
+   "ar": "رقم ثمانية. شكرتها.",
+   "start": 718.06,
+   "end": 721.22
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Bir daha: Ona teşekkür ettim. Sıra sizde.",
+   "ar": "مرة أخرى: شكرتها. دوركم.",
+   "start": 721.57,
+   "end": 726.41
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Numara dokuz. Erken yattım.",
+   "ar": "رقم تسعة. نمت مبكراً.",
+   "start": 732.09,
+   "end": 735.25
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Bir daha: Erken yattım. Sıra sizde.",
+   "ar": "مرة أخرى: نمت مبكراً. دوركم.",
+   "start": 735.6,
+   "end": 739.48
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Numara on. Bugün iyiyim.",
+   "ar": "رقم عشرة. أنا بخير اليوم.",
+   "start": 745.16,
+   "end": 748.32
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Bir daha: Bugün iyiyim. Sıra sizde.",
+   "ar": "مرة أخرى: أنا بخير اليوم. دوركم.",
+   "start": 748.67,
+   "end": 753.39
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Bugün için ödevleriniz bunlar.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 754.39,
+   "end": 756.75
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Birinci ödev: dün ne yaptığınızı yazın.",
+   "ar": "الواجب الأول: اكتبوا ما فعلتموه أمس.",
+   "start": 757.1,
+   "end": 760.54
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "İkinci ödev: geçmiş zamanda on cümle kurun.",
+   "ar": "الواجب الثاني: اكتبوا عشر جمل في الزمن الماضي.",
+   "start": 760.89,
+   "end": 764.77
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Üçüncü ödev: «dün», «bugün», «yarın» ile üç cümle yazın.",
+   "ar": "الواجب الثالث: اكتبوا ثلاث جمل بكلمات «أمس» و«اليوم» و«غداً».",
+   "start": 765.12,
+   "end": 771.12
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Dördüncü ödev: bir arkadaşınıza dünü sorun.",
+   "ar": "الواجب الرابع: اسألوا صديقاً عن يوم أمس.",
+   "start": 771.47,
+   "end": 775.67
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Cümlelerinizi bugün üç kere yüksek sesle söyleyin. Yüksek ses sırdır.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 776.02,
+   "end": 781.86
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Bazı bölümler zor geldiyse, yarın bölümü bir daha dinleyin.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 782.21,
+   "end": 786.65
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif yalnız anlatıyor: hastanede.",
+   "ar": "في الحلقة القادمة تحكي إليف وحدها: في المستشفى.",
+   "start": 787.0,
+   "end": 791.72
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla olan yolculuğunuzun bir parçası.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 792.07,
+   "end": 797.07
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve podcasti dinleyin.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 797.42,
+   "end": 803.3
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Azar azar, gün be gün Türkçe konuşacaksınız.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 803.65,
+   "end": 808.09
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkürler. A1 seviyesi.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الأول.",
+   "start": 808.44,
+   "end": 812.96
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Çalışmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 813.31,
+   "end": 817.79
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Son bir kere sloganımız: dinle, tekrar et, hatırla.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 818.14,
+   "end": 823.86
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "Dinle. Tekrar et. Hatırla.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 824.21,
+   "end": 828.37
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da gelecek bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة على «توركجه كولاي».",
+   "start": 828.72,
+   "end": 832.0
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "c8161ffb",
+  "prefix": "tr-a1-ep10"
+ }
+}

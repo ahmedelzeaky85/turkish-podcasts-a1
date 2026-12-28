@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep10",
+ "order": 10,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Dün Ne Yaptın?",
+ "titleAr": "ماذا فعلت أمس؟",
+ "durationSeconds": 832.0,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17092428,
+   "sha256": "dee6a836bf94178c6f668a1d0de3e8a531b3daef872af854fc1f704c0abd2d74"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11804293,
+   "sha256": "416e576c5d2f60696e0985243373a91f751c9704a270a6c15feea4e1a49f5282"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9462414,
+   "sha256": "bf3ada2c77a2b040c107591d7a6478bcd881d38737c64bdb0f1d87c904228cd0"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 197,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "c8161ffb",
+  "prefix": "tr-a1-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 16422,
+ "arVttSha256": "2af8c2d4ba808172883cfaeb7e84a3db14cc1c89c20b183c2f98614b0027c84a",
+ "arabicLatinLines": []
+}
