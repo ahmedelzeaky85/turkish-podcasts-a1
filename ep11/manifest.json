@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep11",
+ "order": 11,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Hastanede",
+ "titleAr": "في المستشفى",
+ "durationSeconds": 805.79,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17534781,
+   "sha256": "969e0fc45fd8df4e8e22d8adb669cd5ff6e7036db133c9d44bc4e855c71087bd"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11556104,
+   "sha256": "f8421109332ed93954dc4be9c6ce788656a69adffd55178e44499feae6873e60"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9450658,
+   "sha256": "f76babf29da6cb86c129a9d542592c43690d175ed86d41677e01eabfb1cb6f60"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 187,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "6ba8eec6",
+  "prefix": "tr-a1-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 16042,
+ "arVttSha256": "e02795c5abd65f186da752c615829af7508bf1368334e8fb35f9f93dfb1515bc",
+ "arabicLatinLines": []
+}
