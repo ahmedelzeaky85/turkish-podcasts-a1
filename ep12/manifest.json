@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep12",
+ "order": 12,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Hava Durumu",
+ "titleAr": "الطقس",
+ "durationSeconds": 808.35,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17362849,
+   "sha256": "f02c4c3ff797c490d0f79287e1a4270092c13ff77f69260e88ada289891143a5"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11398431,
+   "sha256": "11b65ddb95d8f87c03fa606e993dbf8fc9fd61e493a4df5230a9ed3fec7ddd07"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9322842,
+   "sha256": "1df63d2b6fa98713f31e8a48d9bd706a65cfc22c6769f747f05c652aa10683fd"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "77b5f827",
+  "prefix": "tr-a1-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 15759,
+ "arVttSha256": "9d761c04627eb53ab848ebadde7f2e11a8d95312c4217d86fd9a1d93b103ddb0",
+ "arabicLatinLines": []
+}

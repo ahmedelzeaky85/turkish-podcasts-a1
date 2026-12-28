@@ -1,0 +1,1544 @@
+{
+ "id": "tr-a1-ep12",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 12,
+ "titleEn": "Hava Durumu",
+ "titleAr": "الطقس",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 808.35,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep12/720.mp4",
+   "bytes": 17362849,
+   "producerVerified": false,
+   "sha256": "f02c4c3ff797c490d0f79287e1a4270092c13ff77f69260e88ada289891143a5"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep12/480.mp4",
+   "bytes": 11398431,
+   "producerVerified": false,
+   "sha256": "11b65ddb95d8f87c03fa606e993dbf8fc9fd61e493a4df5230a9ed3fec7ddd07"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep12/240.mp4",
+   "bytes": 9322842,
+   "producerVerified": false,
+   "sha256": "1df63d2b6fa98713f31e8a48d9bd706a65cfc22c6769f747f05c652aa10683fd"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep12/ep12.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Merhaba ve «Türkçe Kolay»a hoş geldiniz. A1 seviyesi, on ikinci bölüm.",
+   "ar": "أهلاً بكم في «توركجه كولاي». المستوى المبتدئ الأول، الحلقة الثانية عشرة.",
+   "start": 0.0,
+   "end": 6.08
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bugün hava durumundan bahsediyoruz.",
+   "ar": "اليوم نتحدث عن الطقس.",
+   "start": 6.43,
+   "end": 9.43
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Basit kelimeler kullanıyoruz: hava, güneş, yağmur, kar ve rüzgâr.",
+   "ar": "نستخدم كلمات بسيطة: الطقس، والشمس، والمطر، والثلج، والريح.",
+   "start": 9.78,
+   "end": 16.82
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Dinleyin ve cümleleri yüksek sesle tekrar edin. Sonunda birlikte tekrar ediyoruz.",
+   "ar": "استمعوا وكرّروا الجمل بصوت عالٍ. وفي النهاية نراجع معاً.",
+   "start": 17.17,
+   "end": 23.65
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 24.0,
+   "end": 26.56
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: hava nasıl?",
+   "ar": "الجزء الأول: كيف الطقس؟",
+   "start": 27.56,
+   "end": 30.64
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Sabah kalkınca ilk soru şu: hava nasıl?",
+   "ar": "عندما أستيقظ صباحاً أول سؤال هو: كيف الطقس؟",
+   "start": 30.99,
+   "end": 34.87
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Cevap çok kısa olabilir. Hava güzel.",
+   "ar": "الجواب يمكن أن يكون قصيراً جداً. الطقس جميل.",
+   "start": 35.22,
+   "end": 38.58
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Hava güzel.",
+   "ar": "الطقس جميل.",
+   "start": 38.93,
+   "end": 40.13
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hava sıcak.",
+   "ar": "الطقس حار.",
+   "start": 40.48,
+   "end": 42.12
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Hava soğuk.",
+   "ar": "الطقس بارد.",
+   "start": 42.47,
+   "end": 44.11
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Hava açık.",
+   "ar": "الجو صافٍ.",
+   "start": 44.46,
+   "end": 45.86
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Hava kapalı.",
+   "ar": "الجو غائم.",
+   "start": 46.21,
+   "end": 47.73
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Hava rüzgârlı.",
+   "ar": "الجو عاصف.",
+   "start": 48.08,
+   "end": 49.56
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Bugün hava çok güzel.",
+   "ar": "اليوم الطقس جميل جداً.",
+   "start": 49.91,
+   "end": 52.27
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Dün hava soğuktu.",
+   "ar": "أمس كان الطقس بارداً.",
+   "start": 52.62,
+   "end": 54.46
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Yarın hava daha sıcak olacak.",
+   "ar": "غداً سيكون الطقس أكثر حرارة.",
+   "start": 54.81,
+   "end": 57.73
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Şimdi yağmur yağıyor.",
+   "ar": "الآن تمطر.",
+   "start": 58.08,
+   "end": 60.36
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Kar yağıyor.",
+   "ar": "إنها تثلج.",
+   "start": 60.71,
+   "end": 62.19
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Güneş açıyor.",
+   "ar": "الشمس تشرق.",
+   "start": 62.54,
+   "end": 64.1
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Rüzgâr esiyor.",
+   "ar": "الريح تهب.",
+   "start": 64.45,
+   "end": 66.01
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Gökyüzü mavi.",
+   "ar": "السماء زرقاء.",
+   "start": 66.36,
+   "end": 68.24
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Bulutlar var.",
+   "ar": "هناك سحاب.",
+   "start": 68.59,
+   "end": 70.19
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Sokak ıslak.",
+   "ar": "الشارع مبلل.",
+   "start": 70.54,
+   "end": 72.38
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Şemsiyemi almalıyım.",
+   "ar": "يجب أن آخذ مظلتي.",
+   "start": 72.73,
+   "end": 74.73
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Bugün sıcaklık otuz derece.",
+   "ar": "اليوم الحرارة ثلاثون درجة.",
+   "start": 75.08,
+   "end": 77.68
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Kışın sıcaklık beş derece.",
+   "ar": "في الشتاء الحرارة خمس درجات.",
+   "start": 78.03,
+   "end": 80.55
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Hava çok nemli.",
+   "ar": "الجو رطب جداً.",
+   "start": 80.9,
+   "end": 82.54
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Dışarısı çok kuru.",
+   "ar": "الجو في الخارج جاف جداً.",
+   "start": 82.89,
+   "end": 84.65
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Akşam serin oluyor.",
+   "ar": "في المساء يصبح الجو بارداً.",
+   "start": 85.0,
+   "end": 86.84
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Sabah sis var.",
+   "ar": "في الصباح هناك ضباب.",
+   "start": 87.19,
+   "end": 89.27
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Öğleden sonra hava düzeliyor.",
+   "ar": "بعد الظهر يتحسن الطقس.",
+   "start": 89.62,
+   "end": 92.02
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Hava birden değişti.",
+   "ar": "تغيّر الطقس فجأة.",
+   "start": 92.37,
+   "end": 94.17
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: hava güzel.",
+   "ar": "استمعوا الآن: الطقس جميل.",
+   "start": 94.52,
+   "end": 98.2
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Bir daha: hava güzel. Sıra sizde.",
+   "ar": "مرة أخرى: الطقس جميل. دوركم.",
+   "start": 99.2,
+   "end": 104.08
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Şimdi: yağmur yağıyor.",
+   "ar": "الآن: إنها تمطر.",
+   "start": 109.76,
+   "end": 112.0
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Bir daha: yağmur yağıyor. Sıra sizde.",
+   "ar": "مرة أخرى: إنها تمطر. دوركم.",
+   "start": 113.0,
+   "end": 118.32
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Ve: hava soğuk.",
+   "ar": "و: الطقس بارد.",
+   "start": 124.0,
+   "end": 125.72
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Bir daha: hava soğuk. Sıra sizde.",
+   "ar": "مرة أخرى: الطقس بارد. دوركم.",
+   "start": 126.72,
+   "end": 130.92
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "İkinci bölüm: mevsimler.",
+   "ar": "الجزء الثاني: الفصول.",
+   "start": 131.92,
+   "end": 134.24
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Türkçede dört mevsim var.",
+   "ar": "في التركية أربعة فصول.",
+   "start": 134.59,
+   "end": 137.19
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "İlkbahar, yaz, sonbahar ve kış.",
+   "ar": "الربيع، والصيف، والخريف، والشتاء.",
+   "start": 137.54,
+   "end": 142.74
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "İlkbaharda hava ılık olur.",
+   "ar": "في الربيع يكون الطقس معتدلاً.",
+   "start": 143.09,
+   "end": 145.69
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Ağaçlar yeşil olur. Çiçekler açar.",
+   "ar": "تصبح الأشجار خضراء. وتتفتح الأزهار.",
+   "start": 146.04,
+   "end": 150.32
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "İlkbaharda çok yağmur yağar.",
+   "ar": "في الربيع تمطر كثيراً.",
+   "start": 150.67,
+   "end": 153.43
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Yazın hava çok sıcak olur.",
+   "ar": "في الصيف يكون الطقس حاراً جداً.",
+   "start": 153.78,
+   "end": 156.18
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Yazın denize gidiyoruz.",
+   "ar": "في الصيف نذهب إلى البحر.",
+   "start": 156.53,
+   "end": 159.17
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Temmuz ve ağustos en sıcak aylar.",
+   "ar": "يوليو وأغسطس أحرّ الشهور.",
+   "start": 159.52,
+   "end": 162.96
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Sonbaharda hava serin olur.",
+   "ar": "في الخريف يكون الطقس بارداً قليلاً.",
+   "start": 163.31,
+   "end": 165.75
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Yapraklar sararır ve düşer.",
+   "ar": "تصفرّ الأوراق وتسقط.",
+   "start": 166.1,
+   "end": 169.1
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Sonbaharda okullar açılır.",
+   "ar": "في الخريف تفتح المدارس.",
+   "start": 169.45,
+   "end": 172.09
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Kışın hava çok soğuk olur.",
+   "ar": "في الشتاء يكون الطقس بارداً جداً.",
+   "start": 172.44,
+   "end": 175.52
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Kışın kar yağar. Bazen çok kar yağar.",
+   "ar": "في الشتاء يثلج. وأحياناً يثلج كثيراً.",
+   "start": 175.87,
+   "end": 180.59
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Kışın evde oturuyoruz. Çay içiyoruz.",
+   "ar": "في الشتاء نجلس في البيت. نشرب الشاي.",
+   "start": 180.94,
+   "end": 184.94
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Ben en çok ilkbaharı severim.",
+   "ar": "أنا أحب الربيع أكثر من غيره.",
+   "start": 185.29,
+   "end": 188.45
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Yazın geceler kısa, gündüzler uzun.",
+   "ar": "في الصيف الليالي قصيرة والنهار طويل.",
+   "start": 188.8,
+   "end": 192.4
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Kışın geceler uzun, gündüzler kısa.",
+   "ar": "في الشتاء الليالي طويلة والنهار قصير.",
+   "start": 192.75,
+   "end": 197.31
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "İlkbaharda kuşlar geliyor.",
+   "ar": "في الربيع تأتي الطيور.",
+   "start": 197.66,
+   "end": 200.42
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Sonbaharda rüzgâr çok esiyor.",
+   "ar": "في الخريف تهب الريح كثيراً.",
+   "start": 200.77,
+   "end": 203.57
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Kışın güneş erken batıyor.",
+   "ar": "في الشتاء تغيب الشمس مبكراً.",
+   "start": 203.92,
+   "end": 206.88
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Yazın güneş geç batıyor.",
+   "ar": "في الصيف تغيب الشمس متأخراً.",
+   "start": 207.23,
+   "end": 209.87
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Hava ne çok sıcak ne çok soğuk.",
+   "ar": "الطقس ليس حاراً جداً ولا بارداً جداً.",
+   "start": 210.22,
+   "end": 213.18
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Sen hangi mevsimi seversin?",
+   "ar": "وأنت أي فصل تحب؟",
+   "start": 213.53,
+   "end": 216.05
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Hangi mevsimi seversin? Sıra sizde.",
+   "ar": "أي فصل تحب؟ دوركم.",
+   "start": 217.05,
+   "end": 220.33
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Cevap verin: yazı severim. Kışı severim.",
+   "ar": "أجيبوا: أحب الصيف. أحب الشتاء.",
+   "start": 226.01,
+   "end": 230.49
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Çok iyi.",
+   "ar": "جيد جداً.",
+   "start": 230.84,
+   "end": 231.92
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: yağmurlu bir gün.",
+   "ar": "الجزء الثالث: يوم ممطر.",
+   "start": 232.92,
+   "end": 235.52
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Geçen hafta çok yağmur yağdı.",
+   "ar": "في الأسبوع الماضي أمطرت كثيراً.",
+   "start": 235.87,
+   "end": 238.63
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Sabah hava kapalıydı. Sonra yağmur başladı.",
+   "ar": "في الصباح كان الجو غائماً. ثم بدأ المطر.",
+   "start": 238.98,
+   "end": 242.82
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Şemsiyem yoktu. Ismlandım.",
+   "ar": "لم تكن معي مظلة. تبللت.",
+   "start": 243.17,
+   "end": 245.89
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "Çocuklar okuldan ıslak geldi.",
+   "ar": "عاد الأطفال من المدرسة مبللين.",
+   "start": 246.24,
+   "end": 249.0
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Eve geldik ve çay yaptım.",
+   "ar": "عدنا إلى البيت وأعددت الشاي.",
+   "start": 249.35,
+   "end": 251.79
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Dışarıda hava soğuktu, evin içi sıcaktı.",
+   "ar": "في الخارج كان الجو بارداً، وفي البيت كان دافئاً.",
+   "start": 252.14,
+   "end": 255.78
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Yağmur iki saat sürdü.",
+   "ar": "استمر المطر ساعتين.",
+   "start": 256.13,
+   "end": 258.57
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Sonra hava açıldı.",
+   "ar": "ثم صفا الجو.",
+   "start": 258.92,
+   "end": 260.92
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Gökyüzü mavi oldu. Güneş çıktı.",
+   "ar": "أصبحت السماء زرقاء. وظهرت الشمس.",
+   "start": 261.27,
+   "end": 264.39
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Sokaklar hâlâ ıslaktı.",
+   "ar": "كانت الشوارع ما زالت مبللة.",
+   "start": 264.74,
+   "end": 267.22
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Çocuklar su birikintilerinde oynadı.",
+   "ar": "لعب الأطفال في البرك.",
+   "start": 267.57,
+   "end": 270.61
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Ben onlara dedim: dikkat edin, üşütmeyin.",
+   "ar": "قلت لهم: انتبهوا، لا تمرضوا.",
+   "start": 270.96,
+   "end": 274.8
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Ama onlar mutluydu. Su güzeldi.",
+   "ar": "لكنهم كانوا سعداء. الماء كان جميلاً.",
+   "start": 275.15,
+   "end": 278.79
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Ertesi gün hava daha iyiydi.",
+   "ar": "في اليوم التالي كان الطقس أفضل.",
+   "start": 279.14,
+   "end": 281.9
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Güneş vardı, rüzgâr yoktu.",
+   "ar": "كانت هناك شمس، ولم تكن هناك ريح.",
+   "start": 282.25,
+   "end": 284.93
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Parka gittik ve yürüdük.",
+   "ar": "ذهبنا إلى الحديقة ومشينا.",
+   "start": 285.28,
+   "end": 287.56
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Yağmurdan sonra hava temiz oluyor.",
+   "ar": "بعد المطر يصبح الهواء نظيفاً.",
+   "start": 287.91,
+   "end": 290.99
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Bunu seviyorum.",
+   "ar": "أحب ذلك.",
+   "start": 291.34,
+   "end": 292.78
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Ertesi hafta yine yağmur yağdı.",
+   "ar": "في الأسبوع التالي أمطرت مرة أخرى.",
+   "start": 293.13,
+   "end": 296.01
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Bu sefer şemsiyem vardı.",
+   "ar": "هذه المرة كانت معي مظلة.",
+   "start": 296.36,
+   "end": 298.64
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Ayakkabılarım ıslanmadı.",
+   "ar": "لم تبتل أحذيتي.",
+   "start": 298.99,
+   "end": 301.11
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Yağmurda yürümek güzel.",
+   "ar": "المشي في المطر جميل.",
+   "start": 301.46,
+   "end": 303.78
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Ama ev daha iyi.",
+   "ar": "لكن البيت أفضل.",
+   "start": 304.13,
+   "end": 306.05
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Sıcak çay ve kuru giysiler.",
+   "ar": "شاي ساخن وثياب جافة.",
+   "start": 306.4,
+   "end": 309.56
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Dördüncü bölüm: hava ve planlar.",
+   "ar": "الجزء الرابع: الطقس والخطط.",
+   "start": 310.56,
+   "end": 313.8
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Hava planları değiştirir.",
+   "ar": "الطقس يغيّر الخطط.",
+   "start": 314.15,
+   "end": 316.51
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Yağmur varsa, evde kalıyoruz.",
+   "ar": "إذا كان هناك مطر، نبقى في البيت.",
+   "start": 316.86,
+   "end": 319.46
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Hava güzelse, parka gidiyoruz.",
+   "ar": "إذا كان الطقس جميلاً، نذهب إلى الحديقة.",
+   "start": 319.81,
+   "end": 322.53
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Kışın kalın giysiler giyiyoruz.",
+   "ar": "في الشتاء نلبس ثياباً سميكة.",
+   "start": 322.88,
+   "end": 325.96
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Mont, atkı ve eldiven.",
+   "ar": "معطف ووشاح وقفازات.",
+   "start": 326.31,
+   "end": 329.43
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Yazın ince giysiler giyiyoruz.",
+   "ar": "في الصيف نلبس ثياباً خفيفة.",
+   "start": 329.78,
+   "end": 332.58
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Şapka ve güneş gözlüğü.",
+   "ar": "قبعة ونظارة شمسية.",
+   "start": 332.93,
+   "end": 335.45
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Yazın çok su içiyoruz.",
+   "ar": "في الصيف نشرب ماءً كثيراً.",
+   "start": 335.8,
+   "end": 338.2
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Kışın çorba içiyoruz.",
+   "ar": "في الشتاء نشرب الشوربة.",
+   "start": 338.55,
+   "end": 340.91
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Hava durumuna bakıyorum. Her sabah.",
+   "ar": "أنظر إلى حالة الطقس. كل صباح.",
+   "start": 341.26,
+   "end": 343.98
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Telefonda hava durumu var.",
+   "ar": "في الهاتف حالة الطقس.",
+   "start": 344.33,
+   "end": 346.81
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Yarın yağmur var mı?",
+   "ar": "هل هناك مطر غداً؟",
+   "start": 347.16,
+   "end": 349.08
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Yarın yağmur var mı? Sıra sizde.",
+   "ar": "هل هناك مطر غداً؟ دوركم.",
+   "start": 350.08,
+   "end": 353.84
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Hafta sonu hava nasıl olacak?",
+   "ar": "كيف سيكون الطقس في نهاية الأسبوع؟",
+   "start": 359.52,
+   "end": 362.2
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Cumartesi güneş var. Pazar yağmur var.",
+   "ar": "السبت فيه شمس. والأحد فيه مطر.",
+   "start": 362.55,
+   "end": 366.23
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "O zaman cumartesi parka gidiyoruz.",
+   "ar": "إذن يوم السبت نذهب إلى الحديقة.",
+   "start": 366.58,
+   "end": 369.7
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Pazar evde kalıyoruz.",
+   "ar": "ويوم الأحد نبقى في البيت.",
+   "start": 370.05,
+   "end": 372.13
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Cevap: evet, yağmur var. Hayır, hava güzel.",
+   "ar": "الجواب: نعم، هناك مطر. لا، الطقس جميل.",
+   "start": 372.48,
+   "end": 377.84
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Bugün hava nasıl? Sıra sizde.",
+   "ar": "كيف الطقس اليوم؟ دوركم.",
+   "start": 378.84,
+   "end": 382.2
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Cevap: bugün hava güzel. Bugün hava soğuk.",
+   "ar": "الجواب: اليوم الطقس جميل. اليوم الطقس بارد.",
+   "start": 387.88,
+   "end": 392.92
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Çok güzel. Şimdi sekiz cümle.",
+   "ar": "جيد جداً. الآن ثماني جمل.",
+   "start": 393.27,
+   "end": 396.79
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Hava nasıl?",
+   "ar": "كيف الطقس؟",
+   "start": 397.14,
+   "end": 398.54
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Bir daha: Hava nasıl? Sıra sizde.",
+   "ar": "مرة أخرى: كيف الطقس؟ دوركم.",
+   "start": 398.89,
+   "end": 403.57
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Hava güzel.",
+   "ar": "الطقس جميل.",
+   "start": 409.25,
+   "end": 410.53
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Bir daha: Hava güzel. Sıra sizde.",
+   "ar": "مرة أخرى: الطقس جميل. دوركم.",
+   "start": 410.88,
+   "end": 415.52
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Hava çok sıcak.",
+   "ar": "الطقس حار جداً.",
+   "start": 421.2,
+   "end": 423.0
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Bir daha: Hava çok sıcak. Sıra sizde.",
+   "ar": "مرة أخرى: الطقس حار جداً. دوركم.",
+   "start": 423.35,
+   "end": 428.03
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Hava soğuk.",
+   "ar": "الطقس بارد.",
+   "start": 433.71,
+   "end": 435.23
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Bir daha: Hava soğuk. Sıra sizde.",
+   "ar": "مرة أخرى: الطقس بارد. دوركم.",
+   "start": 435.58,
+   "end": 440.3
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Yağmur yağıyor.",
+   "ar": "إنها تمطر.",
+   "start": 445.98,
+   "end": 447.5
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Bir daha: Yağmur yağıyor. Sıra sizde.",
+   "ar": "مرة أخرى: إنها تمطر. دوركم.",
+   "start": 447.85,
+   "end": 452.25
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Kar yağıyor.",
+   "ar": "إنها تثلج.",
+   "start": 457.93,
+   "end": 459.25
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Bir daha: Kar yağıyor. Sıra sizde.",
+   "ar": "مرة أخرى: إنها تثلج. دوركم.",
+   "start": 459.6,
+   "end": 464.24
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Güneş açıyor.",
+   "ar": "الشمس تشرق.",
+   "start": 469.92,
+   "end": 471.4
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Bir daha: Güneş açıyor. Sıra sizde.",
+   "ar": "مرة أخرى: الشمس تشرق. دوركم.",
+   "start": 471.75,
+   "end": 475.87
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Rüzgâr esiyor.",
+   "ar": "الريح تهب.",
+   "start": 481.55,
+   "end": 483.23
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Bir daha: Rüzgâr esiyor. Sıra sizde.",
+   "ar": "مرة أخرى: الريح تهب. دوركم.",
+   "start": 483.58,
+   "end": 488.1
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Şimdi tekrar zamanı. Bugünün on cümlesi.",
+   "ar": "الآن وقت المراجعة. عشر جمل من اليوم.",
+   "start": 489.1,
+   "end": 493.14
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Her cümleyi iki kere söylüyorum. İkinci seferde siz de söyleyin.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 493.49,
+   "end": 498.93
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Numara bir. Hava nasıl?",
+   "ar": "رقم واحد. كيف الطقس؟",
+   "start": 499.28,
+   "end": 501.88
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Bir daha: Hava nasıl? Sıra sizde.",
+   "ar": "مرة أخرى: كيف الطقس؟ دوركم.",
+   "start": 502.23,
+   "end": 506.15
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Numara iki. Hava güzel.",
+   "ar": "رقم اثنان. الطقس جميل.",
+   "start": 511.83,
+   "end": 514.91
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Bir daha: Hava güzel. Sıra sizde.",
+   "ar": "مرة أخرى: الطقس جميل. دوركم.",
+   "start": 515.26,
+   "end": 520.02
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Numara üç. Yağmur yağıyor.",
+   "ar": "رقم ثلاثة. إنها تمطر.",
+   "start": 525.7,
+   "end": 528.38
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Bir daha: Yağmur yağıyor. Sıra sizde.",
+   "ar": "مرة أخرى: إنها تمطر. دوركم.",
+   "start": 528.73,
+   "end": 533.65
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Numara dört. Şemsiyemi almalıyım.",
+   "ar": "رقم أربعة. يجب أن آخذ مظلتي.",
+   "start": 539.33,
+   "end": 542.81
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Bir daha: Şemsiyemi almalıyım. Sıra sizde.",
+   "ar": "مرة أخرى: يجب أن آخذ مظلتي. دوركم.",
+   "start": 543.16,
+   "end": 548.08
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Numara beş. İlkbaharda hava ılık olur.",
+   "ar": "رقم خمسة. في الربيع يكون الطقس معتدلاً.",
+   "start": 553.76,
+   "end": 558.2
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Bir daha: İlkbaharda hava ılık olur. Sıra sizde.",
+   "ar": "مرة أخرى: في الربيع يكون الطقس معتدلاً. دوركم.",
+   "start": 558.55,
+   "end": 563.83
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Numara altı. Yazın çok sıcak olur.",
+   "ar": "رقم ستة. في الصيف يكون حاراً جداً.",
+   "start": 569.51,
+   "end": 572.99
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Bir daha: Yazın çok sıcak olur. Sıra sizde.",
+   "ar": "مرة أخرى: في الصيف يكون حاراً جداً. دوركم.",
+   "start": 573.34,
+   "end": 578.34
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Numara yedi. Kışın kar yağar.",
+   "ar": "رقم سبعة. في الشتاء يثلج.",
+   "start": 584.02,
+   "end": 587.3
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Bir daha: Kışın kar yağar. Sıra sizde.",
+   "ar": "مرة أخرى: في الشتاء يثلج. دوركم.",
+   "start": 587.65,
+   "end": 592.17
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Numara sekiz. Sonbaharda yapraklar düşer.",
+   "ar": "رقم ثمانية. في الخريف تسقط الأوراق.",
+   "start": 597.85,
+   "end": 602.25
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Bir daha: Sonbaharda yapraklar düşer. Sıra sizde.",
+   "ar": "مرة أخرى: في الخريف تسقط الأوراق. دوركم.",
+   "start": 602.6,
+   "end": 608.48
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Numara dokuz. Yağmurdan sonra hava temiz.",
+   "ar": "رقم تسعة. بعد المطر يكون الهواء نظيفاً.",
+   "start": 614.16,
+   "end": 618.04
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Bir daha: Yağmurdan sonra hava temiz. Sıra sizde.",
+   "ar": "مرة أخرى: بعد المطر يكون الهواء نظيفاً. دوركم.",
+   "start": 618.39,
+   "end": 623.83
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Numara on. Bugün hava güzel.",
+   "ar": "رقم عشرة. اليوم الطقس جميل.",
+   "start": 629.51,
+   "end": 632.91
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Bir daha: Bugün hava güzel. Sıra sizde.",
+   "ar": "مرة أخرى: اليوم الطقس جميل. دوركم.",
+   "start": 633.26,
+   "end": 638.54
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Bir blok daha. Altı cümle, iki kere.",
+   "ar": "بلوك آخر. ست جمل، مرتين.",
+   "start": 639.54,
+   "end": 643.18
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Akşam serin oluyor.",
+   "ar": "في المساء يصبح الجو بارداً.",
+   "start": 643.53,
+   "end": 645.37
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Bir daha: Akşam serin oluyor. Sıra sizde.",
+   "ar": "مرة أخرى: في المساء يصبح الجو بارداً. دوركم.",
+   "start": 645.72,
+   "end": 650.48
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Bugün sis var.",
+   "ar": "اليوم هناك ضباب.",
+   "start": 656.16,
+   "end": 658.12
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Bir daha: Bugün sis var. Sıra sizde.",
+   "ar": "مرة أخرى: اليوم هناك ضباب. دوركم.",
+   "start": 658.47,
+   "end": 662.95
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Hava birden değişti.",
+   "ar": "تغيّر الطقس فجأة.",
+   "start": 668.63,
+   "end": 670.75
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Bir daha: Hava birden değişti. Sıra sizde.",
+   "ar": "مرة أخرى: تغيّر الطقس فجأة. دوركم.",
+   "start": 671.1,
+   "end": 675.18
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Kışın güneş erken batıyor.",
+   "ar": "في الشتاء تغيب الشمس مبكراً.",
+   "start": 680.86,
+   "end": 684.02
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Bir daha: Kışın güneş erken batıyor. Sıra sizde.",
+   "ar": "مرة أخرى: في الشتاء تغيب الشمس مبكراً. دوركم.",
+   "start": 684.37,
+   "end": 690.49
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Yağmurda yürümek güzel.",
+   "ar": "المشي في المطر جميل.",
+   "start": 696.17,
+   "end": 698.33
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Bir daha: Yağmurda yürümek güzel. Sıra sizde.",
+   "ar": "مرة أخرى: المشي في المطر جميل. دوركم.",
+   "start": 698.68,
+   "end": 704.12
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Sıcak çay iyi geliyor.",
+   "ar": "الشاي الساخن مفيد.",
+   "start": 709.8,
+   "end": 712.48
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Bir daha: Sıcak çay iyi geliyor. Sıra sizde.",
+   "ar": "مرة أخرى: الشاي الساخن مفيد. دوركم.",
+   "start": 712.83,
+   "end": 718.23
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Son alıştırma: altı cümle. Hava ve mevsimler.",
+   "ar": "آخر تدريب: ست جمل عن الطقس والفصول.",
+   "start": 719.23,
+   "end": 723.43
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Bugün hava kapalı.",
+   "ar": "اليوم الجو غائم.",
+   "start": 723.78,
+   "end": 726.18
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Yarın güneş olacak.",
+   "ar": "غداً ستكون الشمس.",
+   "start": 726.53,
+   "end": 728.41
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Kışın mont giyiyorum.",
+   "ar": "في الشتاء ألبس معطفاً.",
+   "start": 728.76,
+   "end": 730.68
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Yazın denize gidiyoruz.",
+   "ar": "في الصيف نذهب إلى البحر.",
+   "start": 731.03,
+   "end": 733.47
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Rüzgâr çok güçlü.",
+   "ar": "الريح قوية جداً.",
+   "start": 733.82,
+   "end": 735.9
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Kar iki gün sürdü.",
+   "ar": "استمر الثلج يومين.",
+   "start": 736.25,
+   "end": 738.65
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Bugün için ödevleriniz bunlar.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 739.65,
+   "end": 741.97
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Birinci ödev: bugünün havasını anlatın.",
+   "ar": "الواجب الأول: صفوا طقس اليوم.",
+   "start": 742.32,
+   "end": 745.96
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "İkinci ödev: dört mevsimi yazın.",
+   "ar": "الواجب الثاني: اكتبوا الفصول الأربعة.",
+   "start": 746.31,
+   "end": 749.35
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Üçüncü ödev: «hava nasıl» sorusunu sorun.",
+   "ar": "الواجب الثالث: اسألوا سؤال «كيف الطقس».",
+   "start": 749.7,
+   "end": 753.34
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Dördüncü ödev: yarın için bir plan yazın.",
+   "ar": "الواجب الرابع: اكتبوا خطة ليوم غد.",
+   "start": 753.69,
+   "end": 757.41
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Cümlelerinizi bugün üç kere yüksek sesle söyleyin. Yüksek ses sırdır.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 757.76,
+   "end": 763.44
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Bazı bölümler zor geldiyse, yarın bölümü bir daha dinleyin.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 763.79,
+   "end": 768.35
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde markette alışveriş yapıyoruz.",
+   "ar": "في الحلقة القادمة نتسوّق في السوق الصغير.",
+   "start": 768.7,
+   "end": 772.62
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla olan yolculuğunuzun bir parçası.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 772.97,
+   "end": 778.13
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve podcasti dinleyin.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 778.48,
+   "end": 785.2
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Azar azar, gün be gün Türkçe konuşacaksınız.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 785.55,
+   "end": 790.35
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkürler. A1 seviyesi.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الأول.",
+   "start": 790.7,
+   "end": 795.38
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Çalışmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 795.73,
+   "end": 800.57
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Dinle. Tekrar et. Hatırla.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 800.92,
+   "end": 804.8
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da gelecek bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة على «توركجه كولاي».",
+   "start": 805.15,
+   "end": 808.35
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "77b5f827",
+  "prefix": "tr-a1-ep12"
+ }
+}
