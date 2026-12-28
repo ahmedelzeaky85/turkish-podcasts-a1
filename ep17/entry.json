@@ -1,0 +1,1554 @@
+{
+ "id": "tr-a1-ep17",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 17,
+ "titleEn": "Otelde",
+ "titleAr": "في الفندق",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 891.76,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Merhaba ve «Türkçe Kolay»a hoş geldiniz. A1 seviyesi, on yedinci bölüm.",
+   "ar": "أهلاً بكم في «توركجه كولاي». المستوى المبتدئ الأول، الحلقة السابعة عشرة.",
+   "start": 0.0,
+   "end": 6.32
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bugün otelde kalıyoruz.",
+   "ar": "اليوم نقيم في الفندق.",
+   "start": 6.67,
+   "end": 8.87
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Basit kelimeler kullanıyoruz: oda, anahtar, kahvaltı ve çıkış.",
+   "ar": "نستخدم كلمات بسيطة: الغرفة، والمفتاح، والفطور، والمغادرة.",
+   "start": 9.22,
+   "end": 15.54
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Dinleyin ve cümleleri yüksek sesle tekrar edin. Sonunda birlikte tekrar ediyoruz.",
+   "ar": "استمعوا وكرّروا الجمل بصوت عالٍ. وفي النهاية نراجع معاً.",
+   "start": 15.89,
+   "end": 21.85
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 22.2,
+   "end": 24.48
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: oda aramak.",
+   "ar": "الجزء الأول: البحث عن غرفة.",
+   "start": 25.48,
+   "end": 28.0
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Geçen ay başka bir şehirde bir toplantı vardı.",
+   "ar": "في الشهر الماضي كان هناك اجتماع في مدينة أخرى.",
+   "start": 28.35,
+   "end": 32.19
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "İki gün kalmam gerekti.",
+   "ar": "كان عليّ أن أبقى يومين.",
+   "start": 32.54,
+   "end": 34.66
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Önce otel aradım.",
+   "ar": "أولاً بحثت عن فندق.",
+   "start": 35.01,
+   "end": 36.77
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "İnternette baktım. Birçok otel var.",
+   "ar": "نظرت في الإنترنت. هناك فنادق كثيرة.",
+   "start": 37.12,
+   "end": 40.12
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Fiyatlar farklı: bazıları ucuz, bazıları pahalı.",
+   "ar": "الأسعار مختلفة: بعضها رخيص وبعضها غالي.",
+   "start": 40.47,
+   "end": 45.23
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Ben merkeze yakın bir otel seçtim.",
+   "ar": "اخترت فندقاً قريباً من المركز.",
+   "start": 45.58,
+   "end": 48.3
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Otelin adı «Yeşil Ev».",
+   "ar": "اسم الفندق «البيت الأخضر».",
+   "start": 48.65,
+   "end": 51.13
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Küçük bir otel. On iki odası var.",
+   "ar": "فندق صغير. فيه اثنتا عشرة غرفة.",
+   "start": 51.48,
+   "end": 54.52
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Telefonla aradım ve sordum: boş odanız var mı?",
+   "ar": "اتصلت هاتفياً وسألت: هل لديكم غرفة فارغة؟",
+   "start": 54.87,
+   "end": 58.91
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Resepsiyon dedi: evet, var. Hangi tarih?",
+   "ar": "قال الاستقبال: نعم، يوجد. أي تاريخ؟",
+   "start": 59.26,
+   "end": 63.3
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Ben dedim: on iki ve on üç mayıs.",
+   "ar": "قلت: الثاني عشر والثالث عشر من مايو.",
+   "start": 63.65,
+   "end": 67.13
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "O dedi: iki gece, değil mi?",
+   "ar": "قال: ليلتان، أليس كذلك؟",
+   "start": 67.48,
+   "end": 69.68
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Ben dedim: evet, iki gece.",
+   "ar": "قلت: نعم، ليلتان.",
+   "start": 70.03,
+   "end": 72.95
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "O dedi: bir kişilik oda var. Gecelik sekiz yüz lira.",
+   "ar": "قال: هناك غرفة لشخص واحد. الليلة بثمان مئة ليرة.",
+   "start": 73.3,
+   "end": 78.02
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Ben dedim: kahvaltı dahil mi?",
+   "ar": "قلت: هل الفطور مشمول؟",
+   "start": 78.37,
+   "end": 81.09
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "O dedi: evet, kahvaltı dahil.",
+   "ar": "قال: نعم، الفطور مشمول.",
+   "start": 81.44,
+   "end": 84.76
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Ben dedim: tamam, rezervasyon yapalım.",
+   "ar": "قلت: حسناً، لنُجرِ الحجز.",
+   "start": 85.11,
+   "end": 88.07
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: boş odanız var mı?",
+   "ar": "استمعوا الآن: هل لديكم غرفة فارغة؟",
+   "start": 88.42,
+   "end": 91.58
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Rezervasyon kolay bir kelime.",
+   "ar": "«Rezervasyon» كلمة سهلة.",
+   "start": 91.93,
+   "end": 94.49
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Ama uzun. Yavaş söyleyin.",
+   "ar": "لكنها طويلة. قولوها ببطء.",
+   "start": 94.84,
+   "end": 97.6
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Re-zer-vas-yon.",
+   "ar": "ري-زر-فاس-يون.",
+   "start": 97.95,
+   "end": 99.59
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Bir daha: rezervasyon.",
+   "ar": "مرة أخرى: حجز.",
+   "start": 99.94,
+   "end": 102.46
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Bir daha: rezervasyon. Sıra sizde.",
+   "ar": "مرة أخرى: حجز. دوركم.",
+   "start": 103.46,
+   "end": 108.3
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Bir daha: boş odanız var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل لديكم غرفة فارغة؟ دوركم.",
+   "start": 109.3,
+   "end": 113.58
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Ve: kahvaltı dahil mi?",
+   "ar": "و: هل الفطور مشمول؟",
+   "start": 119.26,
+   "end": 122.06
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Bir daha: kahvaltı dahil mi? Sıra sizde.",
+   "ar": "مرة أخرى: هل الفطور مشمول؟ دوركم.",
+   "start": 123.06,
+   "end": 127.58
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "İkinci bölüm: otele gelmek.",
+   "ar": "الجزء الثاني: الوصول إلى الفندق.",
+   "start": 128.58,
+   "end": 131.34
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Perşembe akşamı otele geldim.",
+   "ar": "مساء الخميس وصلت إلى الفندق.",
+   "start": 131.69,
+   "end": 134.29
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Resepsiyonda genç bir adam vardı.",
+   "ar": "كان في الاستقبال شاب.",
+   "start": 134.64,
+   "end": 137.4
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Dedim: merhaba, rezervasyonum var. Adım Elif.",
+   "ar": "قلت: مرحباً، لديّ حجز. اسمي إليف.",
+   "start": 137.75,
+   "end": 142.27
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "O dedi: bir dakika, bakayım.",
+   "ar": "قال: لحظة، دعني أنظر.",
+   "start": 142.62,
+   "end": 145.18
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Sonra dedi: evet, iki gece. Hoş geldiniz.",
+   "ar": "ثم قال: نعم، ليلتان. أهلاً بكم.",
+   "start": 145.53,
+   "end": 149.81
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Kimliğimi istedi. Ben verdim.",
+   "ar": "طلب هويتي. أعطيتها له.",
+   "start": 150.16,
+   "end": 152.8
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Bir form doldurdum.",
+   "ar": "ملأت استمارة.",
+   "start": 153.15,
+   "end": 154.87
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Sonra dedi: odanız ikinci katta. Yüz dört numara.",
+   "ar": "ثم قال: غرفتكم في الطابق الثاني. رقم مئة وأربعة.",
+   "start": 155.22,
+   "end": 159.62
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Anahtarı verdi.",
+   "ar": "أعطاني المفتاح.",
+   "start": 159.97,
+   "end": 161.65
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Dedi: asansör solda, merdiven sağda.",
+   "ar": "قال: المصعد على اليسار، والسلّم على اليمين.",
+   "start": 162.0,
+   "end": 165.76
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Ben dedim: teşekkür ederim. Kahvaltı saat kaçta?",
+   "ar": "قلت: شكراً. في أي ساعة الفطور؟",
+   "start": 166.11,
+   "end": 169.95
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "O dedi: yediden ona kadar.",
+   "ar": "قال: من السابعة إلى العاشرة.",
+   "start": 170.3,
+   "end": 173.26
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Ben dedim: çok iyi. İyi akşamlar.",
+   "ar": "قلت: جيد جداً. مساء الخير.",
+   "start": 173.61,
+   "end": 176.89
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Oda küçük ama temizdi.",
+   "ar": "كانت الغرفة صغيرة لكنها نظيفة.",
+   "start": 177.24,
+   "end": 180.16
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir yatak, bir masa ve bir dolap vardı.",
+   "ar": "كان فيها سرير وطاولة وخزانة.",
+   "start": 180.51,
+   "end": 185.03
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Pencere sokağa bakıyordu.",
+   "ar": "كانت النافذة تطل على الشارع.",
+   "start": 185.38,
+   "end": 187.66
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Duş sıcaktı. Bu önemli.",
+   "ar": "الدش كان ساخناً. هذا مهم.",
+   "start": 188.01,
+   "end": 190.73
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Çantayı açtım ve giysileri dolaba koydum.",
+   "ar": "فتحت الحقيبة ووضعت الثياب في الخزانة.",
+   "start": 191.08,
+   "end": 194.84
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Odada bir de küçük bir televizyon vardı.",
+   "ar": "كان في الغرفة أيضاً تلفاز صغير.",
+   "start": 195.19,
+   "end": 198.27
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Ama açmadım. Yorgundum.",
+   "ar": "لكنني لم أشغّله. كنت متعبة.",
+   "start": 198.62,
+   "end": 201.22
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Saat on birde yattım.",
+   "ar": "نمت في الحادية عشرة.",
+   "start": 201.57,
+   "end": 203.57
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Sabah alarm saat altı buçukta çaldı.",
+   "ar": "في الصباح رنّ المنبه في السادسة والنصف.",
+   "start": 203.92,
+   "end": 207.44
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Kalktım ve pencereyi açtım.",
+   "ar": "قمت وفتحت النافذة.",
+   "start": 207.79,
+   "end": 210.55
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Sonra yatağa oturdum ve dinlendim.",
+   "ar": "ثم جلست على السرير واسترحت.",
+   "start": 210.9,
+   "end": 214.14
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: rezervasyonum var.",
+   "ar": "استمعوا الآن: لديّ حجز.",
+   "start": 214.49,
+   "end": 217.85
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Bir daha: rezervasyonum var. Sıra sizde.",
+   "ar": "مرة أخرى: لديّ حجز. دوركم.",
+   "start": 218.85,
+   "end": 223.25
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Ve: anahtar, lütfen.",
+   "ar": "و: المفتاح، من فضلك.",
+   "start": 228.93,
+   "end": 231.05
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Bir daha: anahtar, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: المفتاح، من فضلك. دوركم.",
+   "start": 232.05,
+   "end": 236.93
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: otelde iki gün.",
+   "ar": "الجزء الثالث: يومان في الفندق.",
+   "start": 237.93,
+   "end": 241.09
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Sabah kahvaltı alt kattaydı.",
+   "ar": "في الصباح كان الفطور في الطابق السفلي.",
+   "start": 241.44,
+   "end": 244.04
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Ekmek, peynir, zeytin, yumurta ve çay vardı.",
+   "ar": "كان هناك خبز وجبن وزيتون وبيض وشاي.",
+   "start": 244.39,
+   "end": 249.55
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Ben iki bardak çay içtim.",
+   "ar": "شربت كوبي شاي.",
+   "start": 249.9,
+   "end": 252.22
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Yan masada bir aile vardı.",
+   "ar": "على الطاولة المجاورة كانت هناك عائلة.",
+   "start": 252.57,
+   "end": 255.37
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Selam verdim. Onlar da selam verdi.",
+   "ar": "سلّمت. وسلّموا أيضاً.",
+   "start": 255.72,
+   "end": 258.76
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Gündüz toplantıdaydım.",
+   "ar": "في النهار كنت في الاجتماع.",
+   "start": 259.11,
+   "end": 261.11
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Akşam otele döndüm. Yorgundum.",
+   "ar": "في المساء عدت إلى الفندق. كنت متعبة.",
+   "start": 261.46,
+   "end": 264.62
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Resepsiyondaki adama sordum: yakında bir lokanta var mı?",
+   "ar": "سألت الشاب في الاستقبال: هل هناك مطعم قريب؟",
+   "start": 264.97,
+   "end": 269.05
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "O dedi: sağda bir lokanta var, çok iyi.",
+   "ar": "قال: على اليمين هناك مطعم، جيد جداً.",
+   "start": 269.4,
+   "end": 273.0
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Ben oraya gittim ve çorba içtim.",
+   "ar": "ذهبت إلى هناك وشربت شوربة.",
+   "start": 273.35,
+   "end": 276.51
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "İkinci gün hava güzeldi.",
+   "ar": "في اليوم الثاني كان الطقس جميلاً.",
+   "start": 276.86,
+   "end": 279.26
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Toplantıdan sonra biraz yürüdüm.",
+   "ar": "بعد الاجتماع مشيت قليلاً.",
+   "start": 279.61,
+   "end": 282.53
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Şehri gezdim. Bir park ve bir müze gördüm.",
+   "ar": "تجوّلت في المدينة. رأيت حديقة ومتحفاً.",
+   "start": 282.88,
+   "end": 286.8
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Akşam otelde çay içtim.",
+   "ar": "في المساء شربت الشاي في الفندق.",
+   "start": 287.15,
+   "end": 289.67
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Resepsiyondaki adam bana şehri anlattı.",
+   "ar": "حدّثني الشاب في الاستقبال عن المدينة.",
+   "start": 290.02,
+   "end": 293.22
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Dedi: müze pazartesi kapalı.",
+   "ar": "قال: المتحف مغلق يوم الاثنين.",
+   "start": 293.57,
+   "end": 296.41
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "Ben dedim: iyi ki söylediniz.",
+   "ar": "قلت: جيد أنك أخبرتني.",
+   "start": 296.76,
+   "end": 299.32
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "O güldü. Ben de güldüm.",
+   "ar": "ضحك. وأنا أيضاً ضحكت.",
+   "start": 299.67,
+   "end": 302.35
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Küçük otellerde insan konuşuyor.",
+   "ar": "في الفنادق الصغيرة يتحدث الناس.",
+   "start": 302.7,
+   "end": 305.66
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: yakında bir lokanta var mı?",
+   "ar": "استمعوا الآن: هل هناك مطعم قريب؟",
+   "start": 306.01,
+   "end": 309.85
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Bir daha: yakında bir lokanta var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل هناك مطعم قريب؟ دوركم.",
+   "start": 310.85,
+   "end": 316.21
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Ve: iki bardak çay içtim.",
+   "ar": "و: شربت كوبي شاي.",
+   "start": 321.89,
+   "end": 324.45
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Bir daha: iki bardak çay içtim. Sıra sizde.",
+   "ar": "مرة أخرى: شربت كوبي شاي. دوركم.",
+   "start": 325.45,
+   "end": 330.73
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Dördüncü bölüm: otelden çıkmak.",
+   "ar": "الجزء الرابع: مغادرة الفندق.",
+   "start": 331.73,
+   "end": 335.05
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Cumartesi sabahı çıkış günüydü.",
+   "ar": "صباح السبت كان يوم المغادرة.",
+   "start": 335.4,
+   "end": 337.88
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Çıkış saat on ikiydi.",
+   "ar": "وقت المغادرة كان الثانية عشرة.",
+   "start": 338.23,
+   "end": 340.35
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Ben dokuzda kahvaltı yaptım.",
+   "ar": "تناولت الفطور في التاسعة.",
+   "start": 340.7,
+   "end": 343.46
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Sonra çantayı topladım.",
+   "ar": "ثم جمعت الحقيبة.",
+   "start": 343.81,
+   "end": 346.41
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Resepsiyona gittim ve dedim: çıkış yapmak istiyorum.",
+   "ar": "ذهبت إلى الاستقبال وقلت: أريد المغادرة.",
+   "start": 346.76,
+   "end": 350.56
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "O dedi: iki gece, bin altı yüz lira.",
+   "ar": "قال: ليلتان، ألف وست مئة ليرة.",
+   "start": 350.91,
+   "end": 354.35
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Ben sordum: kartla ödeyebilir miyim?",
+   "ar": "سألت: هل أستطيع الدفع بالبطاقة؟",
+   "start": 354.7,
+   "end": 357.58
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "O dedi: tabii.",
+   "ar": "قال: طبعاً.",
+   "start": 357.93,
+   "end": 359.81
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Ödedim ve fatura istedim.",
+   "ar": "دفعت وطلبت فاتورة.",
+   "start": 360.16,
+   "end": 362.6
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Faturayı aldım ve çantayı aldım.",
+   "ar": "أخذت الفاتورة وأخذت الحقيبة.",
+   "start": 362.95,
+   "end": 365.91
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "O dedi: yine bekleriz.",
+   "ar": "قال: ننتظركم مرة أخرى.",
+   "start": 366.26,
+   "end": 368.5
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Ben dedim: teşekkür ederim, her şey çok iyiydi.",
+   "ar": "قلت: شكراً، كل شيء كان جيداً جداً.",
+   "start": 368.85,
+   "end": 372.69
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Otelden çıktım ve terminale gittim.",
+   "ar": "خرجت من الفندق وذهبت إلى المحطة.",
+   "start": 373.04,
+   "end": 376.24
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "İyi bir iki gündü.",
+   "ar": "كان يومين جيدين.",
+   "start": 376.59,
+   "end": 378.55
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Şimdi dinleyin: çıkış yapmak istiyorum.",
+   "ar": "استمعوا الآن: أريد المغادرة.",
+   "start": 378.9,
+   "end": 382.06
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bir daha: çıkış yapmak istiyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أريد المغادرة. دوركم.",
+   "start": 383.06,
+   "end": 386.74
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Ve: fatura, lütfen.",
+   "ar": "و: الفاتورة، من فضلك.",
+   "start": 392.42,
+   "end": 394.62
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bir daha: fatura, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: الفاتورة، من فضلك. دوركم.",
+   "start": 395.62,
+   "end": 400.34
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Boş odanız var mı?",
+   "ar": "هل لديكم غرفة فارغة؟",
+   "start": 406.02,
+   "end": 407.7
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: Boş odanız var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل لديكم غرفة فارغة؟ دوركم.",
+   "start": 408.05,
+   "end": 412.85
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Rezervasyonum var.",
+   "ar": "لديّ حجز.",
+   "start": 418.53,
+   "end": 420.21
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Bir daha: Rezervasyonum var. Sıra sizde.",
+   "ar": "مرة أخرى: لديّ حجز. دوركم.",
+   "start": 420.56,
+   "end": 425.64
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "İki gece kalacağım.",
+   "ar": "سأبقى ليلتين.",
+   "start": 431.32,
+   "end": 433.12
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Bir daha: İki gece kalacağım. Sıra sizde.",
+   "ar": "مرة أخرى: سأبقى ليلتين. دوركم.",
+   "start": 433.47,
+   "end": 437.83
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Kahvaltı dahil mi?",
+   "ar": "هل الفطور مشمول؟",
+   "start": 443.51,
+   "end": 445.35
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Bir daha: Kahvaltı dahil mi? Sıra sizde.",
+   "ar": "مرة أخرى: هل الفطور مشمول؟ دوركم.",
+   "start": 445.7,
+   "end": 449.82
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Anahtar, lütfen.",
+   "ar": "المفتاح، من فضلك.",
+   "start": 455.5,
+   "end": 457.3
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Bir daha: Anahtar, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: المفتاح، من فضلك. دوركم.",
+   "start": 457.65,
+   "end": 462.53
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Oda ikinci katta.",
+   "ar": "الغرفة في الطابق الثاني.",
+   "start": 468.21,
+   "end": 470.25
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Bir daha: Oda ikinci katta. Sıra sizde.",
+   "ar": "مرة أخرى: الغرفة في الطابق الثاني. دوركم.",
+   "start": 470.6,
+   "end": 475.52
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Çıkış yapmak istiyorum.",
+   "ar": "أريد المغادرة.",
+   "start": 481.2,
+   "end": 483.08
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Bir daha: Çıkış yapmak istiyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أريد المغادرة. دوركم.",
+   "start": 483.43,
+   "end": 487.71
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Fatura, lütfen.",
+   "ar": "الفاتورة، من فضلك.",
+   "start": 493.39,
+   "end": 495.27
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Bir daha: Fatura, lütfen. Sıra sizde.",
+   "ar": "مرة أخرى: الفاتورة، من فضلك. دوركم.",
+   "start": 495.62,
+   "end": 499.98
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Şimdi tekrar zamanı. Bugünün on cümlesi.",
+   "ar": "الآن وقت المراجعة. عشر جمل من اليوم.",
+   "start": 500.98,
+   "end": 505.02
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Her cümleyi iki kere söylüyorum. İkinci seferde siz de söyleyin.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 505.37,
+   "end": 511.21
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Numara bir. Boş odanız var mı?",
+   "ar": "رقم واحد. هل لديكم غرفة فارغة؟",
+   "start": 511.56,
+   "end": 514.52
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bir daha: Boş odanız var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل لديكم غرفة فارغة؟ دوركم.",
+   "start": 514.87,
+   "end": 519.23
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Numara iki. İki gece kalacağım.",
+   "ar": "رقم اثنان. سأبقى ليلتين.",
+   "start": 524.91,
+   "end": 527.99
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Bir daha: İki gece kalacağım. Sıra sizde.",
+   "ar": "مرة أخرى: سأبقى ليلتين. دوركم.",
+   "start": 528.34,
+   "end": 532.54
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Numara üç. Gecelik sekiz yüz lira.",
+   "ar": "رقم ثلاثة. الليلة بثمان مئة ليرة.",
+   "start": 538.22,
+   "end": 541.42
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bir daha: Gecelik sekiz yüz lira. Sıra sizde.",
+   "ar": "مرة أخرى: الليلة بثمان مئة ليرة. دوركم.",
+   "start": 541.77,
+   "end": 547.01
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Numara dört. Kahvaltı dahil mi?",
+   "ar": "رقم أربعة. هل الفطور مشمول؟",
+   "start": 552.69,
+   "end": 555.77
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bir daha: Kahvaltı dahil mi? Sıra sizde.",
+   "ar": "مرة أخرى: هل الفطور مشمول؟ دوركم.",
+   "start": 556.12,
+   "end": 560.92
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Numara beş. Rezervasyonum var.",
+   "ar": "رقم خمسة. لديّ حجز.",
+   "start": 566.6,
+   "end": 569.36
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Rezervasyonum var. Sıra sizde.",
+   "ar": "مرة أخرى: لديّ حجز. دوركم.",
+   "start": 569.71,
+   "end": 574.39
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Numara altı. Oda ikinci katta.",
+   "ar": "رقم ستة. الغرفة في الطابق الثاني.",
+   "start": 580.07,
+   "end": 583.19
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Oda ikinci katta. Sıra sizde.",
+   "ar": "مرة أخرى: الغرفة في الطابق الثاني. دوركم.",
+   "start": 583.54,
+   "end": 588.78
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Numara yedi. Kahvaltı yediden ona kadar.",
+   "ar": "رقم سبعة. الفطور من السابعة إلى العاشرة.",
+   "start": 594.46,
+   "end": 598.58
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bir daha: Kahvaltı yediden ona kadar. Sıra sizde.",
+   "ar": "مرة أخرى: الفطور من السابعة إلى العاشرة. دوركم.",
+   "start": 598.93,
+   "end": 604.37
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Numara sekiz. Çıkış saat on iki.",
+   "ar": "رقم ثمانية. وقت المغادرة الثانية عشرة.",
+   "start": 610.05,
+   "end": 613.85
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Bir daha: Çıkış saat on iki. Sıra sizde.",
+   "ar": "مرة أخرى: وقت المغادرة الثانية عشرة. دوركم.",
+   "start": 614.2,
+   "end": 619.92
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Numara dokuz. Kartla ödeyebilir miyim?",
+   "ar": "رقم تسعة. هل أستطيع الدفع بالبطاقة؟",
+   "start": 625.6,
+   "end": 628.96
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Bir daha: Kartla ödeyebilir miyim? Sıra sizde.",
+   "ar": "مرة أخرى: هل أستطيع الدفع بالبطاقة؟ دوركم.",
+   "start": 629.31,
+   "end": 633.95
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Numara on. Yine bekleriz.",
+   "ar": "رقم عشرة. ننتظركم مرة أخرى.",
+   "start": 639.63,
+   "end": 642.31
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Bir daha: Yine bekleriz. Sıra sizde.",
+   "ar": "مرة أخرى: ننتظركم مرة أخرى. دوركم.",
+   "start": 642.66,
+   "end": 646.78
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Bir blok daha. Altı cümle, iki kere.",
+   "ar": "بلوك آخر. ست جمل، مرتين.",
+   "start": 647.78,
+   "end": 651.1
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Otel küçük ama temiz.",
+   "ar": "الفندق صغير لكنه نظيف.",
+   "start": 651.45,
+   "end": 653.85
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Bir daha: Otel küçük ama temiz. Sıra sizde.",
+   "ar": "مرة أخرى: الفندق صغير لكنه نظيف. دوركم.",
+   "start": 654.2,
+   "end": 659.36
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Odada bir yatak var.",
+   "ar": "في الغرفة سرير واحد.",
+   "start": 665.04,
+   "end": 667.52
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Bir daha: Odada bir yatak var. Sıra sizde.",
+   "ar": "مرة أخرى: في الغرفة سرير واحد. دوركم.",
+   "start": 667.87,
+   "end": 673.11
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Pencere sokağa bakıyor.",
+   "ar": "النافذة تطل على الشارع.",
+   "start": 678.79,
+   "end": 680.87
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Bir daha: Pencere sokağa bakıyor. Sıra sizde.",
+   "ar": "مرة أخرى: النافذة تطل على الشارع. دوركم.",
+   "start": 681.22,
+   "end": 686.14
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Saat on birde yattım.",
+   "ar": "نمت في الحادية عشرة.",
+   "start": 691.82,
+   "end": 693.94
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Bir daha: Saat on birde yattım. Sıra sizde.",
+   "ar": "مرة أخرى: نمت في الحادية عشرة. دوركم.",
+   "start": 694.29,
+   "end": 699.21
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Sabah erken kalktım.",
+   "ar": "استيقظت مبكراً في الصباح.",
+   "start": 704.89,
+   "end": 706.93
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Bir daha: Sabah erken kalktım. Sıra sizde.",
+   "ar": "مرة أخرى: استيقظت مبكراً في الصباح. دوركم.",
+   "start": 707.28,
+   "end": 712.52
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Çıkışta fatura aldım.",
+   "ar": "عند المغادرة أخذت فاتورة.",
+   "start": 718.2,
+   "end": 720.16
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Bir daha: Çıkışta fatura aldım. Sıra sizde.",
+   "ar": "مرة أخرى: عند المغادرة أخذت فاتورة. دوركم.",
+   "start": 720.51,
+   "end": 725.59
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Son alıştırma: altı cümle. Otel.",
+   "ar": "آخر تدريب: ست جمل عن الفندق.",
+   "start": 726.59,
+   "end": 730.75
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Bir otel arıyorum.",
+   "ar": "أبحث عن فندق.",
+   "start": 731.1,
+   "end": 733.06
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Oda temiz ve küçük.",
+   "ar": "الغرفة نظيفة وصغيرة.",
+   "start": 733.41,
+   "end": 735.65
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Duş sıcak.",
+   "ar": "الدش ساخن.",
+   "start": 736.0,
+   "end": 737.36
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Kahvaltı alt katta.",
+   "ar": "الفطور في الطابق السفلي.",
+   "start": 737.71,
+   "end": 739.99
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "İki gün kaldım.",
+   "ar": "بقيت يومين.",
+   "start": 740.34,
+   "end": 741.98
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "İyi bir oteldi.",
+   "ar": "كان فندقاً جيداً.",
+   "start": 742.33,
+   "end": 743.97
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Bir blok daha. Altı cümle, iki kere.",
+   "ar": "بلوك آخر. ست جمل، مرتين.",
+   "start": 744.97,
+   "end": 748.49
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Otel merkeze yakın.",
+   "ar": "الفندق قريب من المركز.",
+   "start": 748.84,
+   "end": 751.0
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Bir daha: Otel merkeze yakın. Sıra sizde.",
+   "ar": "مرة أخرى: الفندق قريب من المركز. دوركم.",
+   "start": 751.35,
+   "end": 755.83
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Bir kişilik oda istiyorum.",
+   "ar": "أريد غرفة لشخص واحد.",
+   "start": 761.51,
+   "end": 763.63
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kişilik oda istiyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أريد غرفة لشخص واحد. دوركم.",
+   "start": 763.98,
+   "end": 769.62
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Anahtarı alabilir miyim?",
+   "ar": "هل آخذ المفتاح؟",
+   "start": 775.3,
+   "end": 777.38
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Bir daha: Anahtarı alabilir miyim? Sıra sizde.",
+   "ar": "مرة أخرى: هل آخذ المفتاح؟ دوركم.",
+   "start": 777.73,
+   "end": 783.49
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Asansör solda.",
+   "ar": "المصعد على اليسار.",
+   "start": 789.17,
+   "end": 790.97
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Bir daha: Asansör solda. Sıra sizde.",
+   "ar": "مرة أخرى: المصعد على اليسار. دوركم.",
+   "start": 791.32,
+   "end": 795.88
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Oda sessizdi.",
+   "ar": "كانت الغرفة هادئة.",
+   "start": 801.56,
+   "end": 803.48
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Bir daha: Oda sessizdi. Sıra sizde.",
+   "ar": "مرة أخرى: كانت الغرفة هادئة. دوركم.",
+   "start": 803.83,
+   "end": 808.67
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Teşekkür ederim, iyi günler.",
+   "ar": "شكراً، نهاراً سعيداً.",
+   "start": 814.35,
+   "end": 816.39
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Bir daha: Teşekkür ederim, iyi günler. Sıra sizde.",
+   "ar": "مرة أخرى: شكراً، نهاراً سعيداً. دوركم.",
+   "start": 816.74,
+   "end": 821.78
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Bugün için ödevleriniz bunlar.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 822.78,
+   "end": 825.42
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Birinci ödev: bir otel rezervasyonu yazın.",
+   "ar": "الواجب الأول: اكتبوا حجز فندق.",
+   "start": 825.77,
+   "end": 829.25
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "İkinci ödev: «var mı» ile beş soru sorun.",
+   "ar": "الواجب الثاني: اسألوا خمسة أسئلة بكلمة «var mı».",
+   "start": 829.6,
+   "end": 834.08
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Üçüncü ödev: odanızı üç cümleyle anlatın.",
+   "ar": "الواجب الثالث: صفوا غرفتكم بثلاث جمل.",
+   "start": 834.43,
+   "end": 838.11
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Dördüncü ödev: saatleri otelde kullanın.",
+   "ar": "الواجب الرابع: استخدموا الساعات في سياق الفندق.",
+   "start": 838.46,
+   "end": 842.5
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Cümlelerinizi bugün üç kere yüksek sesle söyleyin. Yüksek ses sırdır.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 842.85,
+   "end": 848.57
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Bazı bölümler zor geldiyse, yarın bölümü bir daha dinleyin.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 848.92,
+   "end": 853.36
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde bayramı kutluyoruz.",
+   "ar": "في الحلقة القادمة نحتفل بالعيد.",
+   "start": 853.71,
+   "end": 856.67
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla olan yolculuğunuzun bir parçası.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 857.02,
+   "end": 862.38
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve podcasti dinleyin.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 862.73,
+   "end": 869.61
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Azar azar, gün be gün Türkçe konuşacaksınız.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 869.96,
+   "end": 874.48
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkürler. A1 seviyesi.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الأول.",
+   "start": 874.83,
+   "end": 879.71
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Çalışmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 880.06,
+   "end": 884.66
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Dinle. Tekrar et. Hatırla.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 885.01,
+   "end": 888.13
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da gelecek bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة على «توركجه كولاي».",
+   "start": 888.48,
+   "end": 891.76
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "1c619520",
+  "prefix": "tr-a1-ep17"
+ }
+}

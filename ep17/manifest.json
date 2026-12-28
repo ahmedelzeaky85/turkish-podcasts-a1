@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep17",
+ "order": 17,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Otelde",
+ "titleAr": "في الفندق",
+ "durationSeconds": 891.76,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18972315,
+   "sha256": "9562bf49a1fe91500c962804846a12761420ca8241556c0f4d552376db7c1c92"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12465574,
+   "sha256": "68b75cd057d3e9f723dff083cbc328414ebc751dc0dbeda2347b839b2e355e2d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10164095,
+   "sha256": "3edcdb491034b8f559428181900aadf2d1564ea0f53b27ebda7b4131eb66cdbf"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 190,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "1c619520",
+  "prefix": "tr-a1-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 17022,
+ "arVttSha256": "5708731f9e34f58a603c1fcfc8409f3d3b4af161266c3221571a0726d65c615f",
+ "arabicLatinLines": []
+}
