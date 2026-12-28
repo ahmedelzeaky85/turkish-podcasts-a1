@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep15",
+ "order": 15,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Komşu Daveti",
+ "titleAr": "دعوة الجيران",
+ "durationSeconds": 835.07,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17388440,
+   "sha256": "db03238cddb7612341758b3b025ae4818f9c612c475ebfa6ec1a97837bedaa23"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11440840,
+   "sha256": "874415bec97c7d15c2875dd0a7e0a14ba157110156f7714171cbd9d2d53b0974"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9308252,
+   "sha256": "2cff9a53464276938d78eb8dc6a97098c0f7abfbd9be8d4c96cdd85ce0db9abc"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "8ffb6c54",
+  "prefix": "tr-a1-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 15749,
+ "arVttSha256": "28287615df26ed2669bbb15417ebf751aa5fdc7c49847eb87354d86a28602378",
+ "arabicLatinLines": []
+}
