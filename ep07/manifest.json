@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep07",
+ "order": 7,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Saat Kaçta?",
+ "titleAr": "في أي ساعة؟",
+ "durationSeconds": 850.91,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17652822,
+   "sha256": "066a056b3b29f9e5eefd79d32b4c5f8b1c782a3c9e86ca9072f5fbfa252b3ce2"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12201781,
+   "sha256": "ad7c5b062e39f1acdeb439f58ec9abf156eb3f987a908a8574c1568af1f36a5c"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9858679,
+   "sha256": "6534340f1854d24230da86684f9760d0e9af9d4d14ef1a1bff5fe36971309d1a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 194,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 194,
+  "ver": "0a7ec1ef",
+  "prefix": "tr-a1-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 17060,
+ "arVttSha256": "88f99b6a6f4be7ec95e618c4c445bdab292c6b6def0ec5ec63581e47246a7890",
+ "arabicLatinLines": []
+}
