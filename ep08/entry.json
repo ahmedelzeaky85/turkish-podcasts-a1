@@ -1,0 +1,1570 @@
+{
+ "id": "tr-a1-ep08",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 8,
+ "titleEn": "İş ve Meslekler",
+ "titleAr": "العمل والمهن",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 845.65,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Merhaba ve «Türkçe Kolay»a hoş geldiniz.",
+   "ar": "أهلاً بكم في «توركجه كولاي».",
+   "start": 0.0,
+   "end": 3.44
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, A1 seviyesi, sekizinci bölüm.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة الثامنة.",
+   "start": 3.79,
+   "end": 7.07
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugünün hikâyesi: «İş ve Meslekler»",
+   "ar": "قصة اليوم: «العمل والمهن»",
+   "start": 7.42,
+   "end": 11.3
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Elif ve Kerem mahallede çalışan insanları anlatıyor.",
+   "ar": "تحكي إليف وكريم عن الناس الذين يعملون في الحي.",
+   "start": 11.65,
+   "end": 16.69
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم كرّروا بصوت عالٍ.",
+   "start": 17.04,
+   "end": 21.52
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Bugünün kelimeleri: iş, meslek, doktor, hemşire ve şoför.",
+   "ar": "كلمات اليوم: العمل، والمهنة، والطبيب، والممرضة، والسائق.",
+   "start": 21.87,
+   "end": 29.79
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Türkçede soru: ne iş yapıyorsun? Nerede çalışıyorsun?",
+   "ar": "السؤال في التركية: ماذا تعمل؟ وأين تعمل؟",
+   "start": 30.14,
+   "end": 34.9
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra cümleleri tekrar ediyoruz.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء نكرّر الجمل.",
+   "start": 35.25,
+   "end": 41.49
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on önemli cümleyi birlikte söylüyoruz.",
+   "ar": "وفي النهاية نقول معاً عشر جمل أساسية.",
+   "start": 41.84,
+   "end": 45.92
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 46.27,
+   "end": 48.75
+  },
+  {
+   "n": 11,
+   "speaker": "Kerem",
+   "en": "Mahallede kim nerede çalışıyor, biliyor musun?",
+   "ar": "هل تعرفين من يعمل أين في الحي؟",
+   "start": 49.75,
+   "end": 52.87
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Biraz. Fırıncı sabah dörtte başlıyor.",
+   "ar": "قليلاً. الخبّاز يبدأ في الرابعة صباحاً.",
+   "start": 53.22,
+   "end": 56.54
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Dörtte mi? Çok erken.",
+   "ar": "في الرابعة؟ مبكر جداً.",
+   "start": 56.89,
+   "end": 59.41
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Evet. Ekmek altıda hazır.",
+   "ar": "نعم. الخبز جاهز في السادسة.",
+   "start": 59.76,
+   "end": 62.76
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Manav da erken açıyor.",
+   "ar": "بائع الخضار أيضاً يفتح مبكراً.",
+   "start": 63.11,
+   "end": 64.91
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Manav saat yedide açıyor.",
+   "ar": "بائع الخضار يفتح في السابعة.",
+   "start": 65.26,
+   "end": 67.46
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Kasap ne zaman açıyor?",
+   "ar": "ومتى يفتح الجزّار؟",
+   "start": 67.81,
+   "end": 69.81
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Sekizde. Kasabın oğlu da orada çalışıyor.",
+   "ar": "في الثامنة. ابن الجزّار يعمل هناك أيضاً.",
+   "start": 70.16,
+   "end": 73.56
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Eczacı sensin.",
+   "ar": "والصيدلانية هي أنت.",
+   "start": 73.91,
+   "end": 75.63
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Evet, ben eczacıyım. Eczane köşede.",
+   "ar": "نعم، أنا صيدلانية. الصيدلية عند الزاوية.",
+   "start": 75.98,
+   "end": 79.82
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "Doktor nerede?",
+   "ar": "وأين الطبيب؟",
+   "start": 80.17,
+   "end": 81.81
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Doktor hastanede çalışıyor. Sağlık ocağı da var.",
+   "ar": "الطبيب يعمل في المستشفى. وهناك مركز صحي أيضاً.",
+   "start": 82.16,
+   "end": 86.52
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "Hemşire de var mı?",
+   "ar": "هل توجد ممرضة أيضاً؟",
+   "start": 86.87,
+   "end": 88.43
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "İki hemşire var. Biri gece çalışıyor.",
+   "ar": "هناك ممرضتان. إحداهما تعمل ليلاً.",
+   "start": 88.78,
+   "end": 92.5
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "Gece çalışmak zor.",
+   "ar": "العمل ليلاً صعب.",
+   "start": 92.85,
+   "end": 94.73
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Evet, ama maaşı iyi.",
+   "ar": "نعم، لكن راتبها جيد.",
+   "start": 95.08,
+   "end": 97.56
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "Sen kaç yıldır eczacısın?",
+   "ar": "منذ كم سنة أنتِ صيدلانية؟",
+   "start": 97.91,
+   "end": 100.11
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Altı yıldır. Üç yıl başka bir şehirde çalıştım.",
+   "ar": "منذ ست سنوات. عملت ثلاث سنوات في مدينة أخرى.",
+   "start": 100.46,
+   "end": 104.06
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Hangi şehirde?",
+   "ar": "في أي مدينة؟",
+   "start": 104.41,
+   "end": 106.21
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Ankara'da. Orada tanıştık eşimle.",
+   "ar": "في أنقرة. هناك تعرّفت على زوجي.",
+   "start": 106.56,
+   "end": 109.28
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Ne güzel.",
+   "ar": "كم هذا جميل.",
+   "start": 109.63,
+   "end": 110.79
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Sen kaç yıldır öğretmensin?",
+   "ar": "ومنذ كم سنة أنت أستاذ؟",
+   "start": 111.14,
+   "end": 113.86
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "On iki yıldır. Aynı okulda sekiz yıl.",
+   "ar": "منذ اثنتي عشرة سنة. ثماني سنوات في المدرسة نفسها.",
+   "start": 114.21,
+   "end": 117.73
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Uzun zaman.",
+   "ar": "وقت طويل.",
+   "start": 118.08,
+   "end": 119.72
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "Evet, öğrencileri tanıyorum artık.",
+   "ar": "نعم، أعرف الطلاب الآن.",
+   "start": 120.07,
+   "end": 122.87
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Öğrenciler seni seviyor mu?",
+   "ar": "هل يحبك الطلاب؟",
+   "start": 123.22,
+   "end": 125.5
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Sanırım seviyorlar.",
+   "ar": "أظن أنهم يحبونني.",
+   "start": 125.85,
+   "end": 127.97
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Öğretmen olmak güzel iş.",
+   "ar": "أن تكون أستاذاً عمل جميل.",
+   "start": 128.32,
+   "end": 130.56
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Birinci bölüm bitti. Önemli cümleleri bir daha dinleyelim.",
+   "ar": "انتهى الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 131.56,
+   "end": 135.72
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Ne iş yapıyorsun?",
+   "ar": "ماذا تعمل؟",
+   "start": 136.07,
+   "end": 137.79
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Bir daha: Ne iş yapıyorsun? Sıra sizde.",
+   "ar": "مرة أخرى: ماذا تعمل؟ دوركم.",
+   "start": 138.14,
+   "end": 142.46
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Ben eczacıyım.",
+   "ar": "أنا صيدلانية.",
+   "start": 148.14,
+   "end": 150.1
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Bir daha: Ben eczacıyım. Sıra sizde.",
+   "ar": "مرة أخرى: أنا صيدلانية. دوركم.",
+   "start": 150.45,
+   "end": 155.05
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Nerede çalışıyorsun?",
+   "ar": "أين تعمل؟",
+   "start": 160.73,
+   "end": 162.57
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Bir daha: Nerede çalışıyorsun? Sıra sizde.",
+   "ar": "مرة أخرى: أين تعمل؟ دوركم.",
+   "start": 162.92,
+   "end": 167.6
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Hastanede çalışıyorum.",
+   "ar": "أعمل في المستشفى.",
+   "start": 173.28,
+   "end": 175.12
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Bir daha: Hastanede çalışıyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أعمل في المستشفى. دوركم.",
+   "start": 175.47,
+   "end": 179.87
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Kaç yıldır?",
+   "ar": "منذ كم سنة؟",
+   "start": 185.55,
+   "end": 187.03
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Bir daha: Kaç yıldır? Sıra sizde.",
+   "ar": "مرة أخرى: منذ كم سنة؟ دوركم.",
+   "start": 187.38,
+   "end": 191.74
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Altı yıldır.",
+   "ar": "منذ ست سنوات.",
+   "start": 197.42,
+   "end": 198.82
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Bir daha: Altı yıldır. Sıra sizde.",
+   "ar": "مرة أخرى: منذ ست سنوات. دوركم.",
+   "start": 199.17,
+   "end": 203.13
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Gece çalışmak zor.",
+   "ar": "العمل ليلاً صعب.",
+   "start": 208.81,
+   "end": 210.93
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Bir daha: Gece çalışmak zor. Sıra sizde.",
+   "ar": "مرة أخرى: العمل ليلاً صعب. دوركم.",
+   "start": 211.28,
+   "end": 216.04
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Maaşı iyi.",
+   "ar": "راتبها جيد.",
+   "start": 221.72,
+   "end": 223.12
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Bir daha: Maaşı iyi. Sıra sizde.",
+   "ar": "مرة أخرى: راتبها جيد. دوركم.",
+   "start": 223.47,
+   "end": 227.67
+  },
+  {
+   "n": 56,
+   "speaker": "Kerem",
+   "en": "Duyduğuma göre yeni bir dükkân açılıyor.",
+   "ar": "سمعت أن متجراً جديداً سيُفتح.",
+   "start": 228.67,
+   "end": 231.59
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Nerede?",
+   "ar": "أين؟",
+   "start": 231.94,
+   "end": 233.06
+  },
+  {
+   "n": 58,
+   "speaker": "Kerem",
+   "en": "Meydanın karşısında, eski bankanın yerinde.",
+   "ar": "مقابل الساحة، في مكان المصرف القديم.",
+   "start": 233.41,
+   "end": 237.41
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Ne dükkânı?",
+   "ar": "أي نوع من المتاجر؟",
+   "start": 237.76,
+   "end": 239.04
+  },
+  {
+   "n": 60,
+   "speaker": "Kerem",
+   "en": "Bir kitapçı. Sahibi genç bir kadın.",
+   "ar": "مكتبة. صاحبتها امرأة شابة.",
+   "start": 239.39,
+   "end": 242.95
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Ne güzel. Kitapçıya ihtiyaç var.",
+   "ar": "كم هذا جميل. نحتاج مكتبة.",
+   "start": 243.3,
+   "end": 246.14
+  },
+  {
+   "n": 62,
+   "speaker": "Kerem",
+   "en": "Sahibi öğretmenmiş, bırakmış.",
+   "ar": "يقال إنها كانت أستاذة، ثم تركت العمل.",
+   "start": 246.49,
+   "end": 249.13
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Neden bırakmış?",
+   "ar": "لماذا تركت؟",
+   "start": 249.48,
+   "end": 251.08
+  },
+  {
+   "n": 64,
+   "speaker": "Kerem",
+   "en": "Bilmiyorum. Belki dükkân daha iyi.",
+   "ar": "لا أعرف. ربما المتجر أفضل.",
+   "start": 251.43,
+   "end": 254.59
+  },
+  {
+   "n": 65,
+   "speaker": "Elif",
+   "en": "Kitapçıda çalışmak güzel olurdu.",
+   "ar": "العمل في مكتبة سيكون جميلاً.",
+   "start": 254.94,
+   "end": 257.66
+  },
+  {
+   "n": 66,
+   "speaker": "Kerem",
+   "en": "Sen eczaneden memnun değil misin?",
+   "ar": "ألا أنت راضية في الصيدلية؟",
+   "start": 258.01,
+   "end": 260.85
+  },
+  {
+   "n": 67,
+   "speaker": "Elif",
+   "en": "Memnunum. Ama bazen yoruluyorum.",
+   "ar": "أنا راضية. لكنني أتعب أحياناً.",
+   "start": 261.2,
+   "end": 264.4
+  },
+  {
+   "n": 68,
+   "speaker": "Kerem",
+   "en": "Her iş yorucu.",
+   "ar": "كل عمل متعب.",
+   "start": 264.75,
+   "end": 266.47
+  },
+  {
+   "n": 69,
+   "speaker": "Elif",
+   "en": "Doğru. Ama bazı işler daha yorucu.",
+   "ar": "صحيح. لكن بعض الأعمال أكثر تعباً.",
+   "start": 266.82,
+   "end": 270.22
+  },
+  {
+   "n": 70,
+   "speaker": "Kerem",
+   "en": "Mesela?",
+   "ar": "مثل ماذا؟",
+   "start": 270.57,
+   "end": 271.73
+  },
+  {
+   "n": 71,
+   "speaker": "Elif",
+   "en": "İnşaat işi. Ya da şoförlük.",
+   "ar": "أعمال البناء. أو قيادة السيارات.",
+   "start": 272.08,
+   "end": 275.2
+  },
+  {
+   "n": 72,
+   "speaker": "Kerem",
+   "en": "Şoförler çok çalışıyor.",
+   "ar": "السائقون يعملون كثيراً.",
+   "start": 275.55,
+   "end": 277.95
+  },
+  {
+   "n": 73,
+   "speaker": "Elif",
+   "en": "Ama insanları bir yere götürüyorlar.",
+   "ar": "لكنهم يوصلون الناس إلى أماكنهم.",
+   "start": 278.3,
+   "end": 280.9
+  },
+  {
+   "n": 74,
+   "speaker": "Kerem",
+   "en": "Bu iyi bir şey.",
+   "ar": "هذا شيء جيد.",
+   "start": 281.25,
+   "end": 282.89
+  },
+  {
+   "n": 75,
+   "speaker": "Elif",
+   "en": "Sen başka bir iş ister misin?",
+   "ar": "هل تريد عملاً آخر؟",
+   "start": 283.24,
+   "end": 286.24
+  },
+  {
+   "n": 76,
+   "speaker": "Kerem",
+   "en": "Hayır. Öğretmenlik benim işim.",
+   "ar": "لا. التعليم هو عملي.",
+   "start": 286.59,
+   "end": 289.27
+  },
+  {
+   "n": 77,
+   "speaker": "Elif",
+   "en": "Ben de eczacılığı seviyorum.",
+   "ar": "أنا أيضاً أحب الصيدلة.",
+   "start": 289.62,
+   "end": 291.98
+  },
+  {
+   "n": 78,
+   "speaker": "Kerem",
+   "en": "O zaman iyi.",
+   "ar": "إذن هذا جيد.",
+   "start": 292.33,
+   "end": 293.61
+  },
+  {
+   "n": 79,
+   "speaker": "Elif",
+   "en": "İnsan işini sevmeli.",
+   "ar": "على الإنسان أن يحب عمله.",
+   "start": 293.96,
+   "end": 296.4
+  },
+  {
+   "n": 80,
+   "speaker": "Kerem",
+   "en": "Kesinlikle.",
+   "ar": "بالتأكيد.",
+   "start": 296.75,
+   "end": 297.99
+  },
+  {
+   "n": 81,
+   "speaker": "Elif",
+   "en": "Yeni kitapçıya gidelim mi?",
+   "ar": "هل نذهب إلى المكتبة الجديدة؟",
+   "start": 298.34,
+   "end": 300.42
+  },
+  {
+   "n": 82,
+   "speaker": "Kerem",
+   "en": "Cumartesi açılıyor. Gidelim.",
+   "ar": "تفتح يوم السبت. لنذهب.",
+   "start": 300.77,
+   "end": 303.09
+  },
+  {
+   "n": 83,
+   "speaker": "Elif",
+   "en": "Bu ikinci bölümdü. Önemli cümleleri bir daha dinleyelim.",
+   "ar": "كان هذا الجزء الثاني. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 304.09,
+   "end": 308.61
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Yeni bir dükkân açılıyor.",
+   "ar": "متجر جديد سيُفتح.",
+   "start": 308.96,
+   "end": 311.2
+  },
+  {
+   "n": 85,
+   "speaker": "Elif",
+   "en": "Bir daha: Yeni bir dükkân açılıyor. Sıra sizde.",
+   "ar": "مرة أخرى: متجر جديد سيُفتح. دوركم.",
+   "start": 311.55,
+   "end": 315.87
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Meydanın karşısında.",
+   "ar": "مقابل الساحة.",
+   "start": 321.55,
+   "end": 323.67
+  },
+  {
+   "n": 87,
+   "speaker": "Elif",
+   "en": "Bir daha: Meydanın karşısında. Sıra sizde.",
+   "ar": "مرة أخرى: مقابل الساحة. دوركم.",
+   "start": 324.02,
+   "end": 328.82
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Bir kitapçı.",
+   "ar": "مكتبة.",
+   "start": 334.5,
+   "end": 336.14
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kitapçı. Sıra sizde.",
+   "ar": "مرة أخرى: مكتبة. دوركم.",
+   "start": 336.49,
+   "end": 341.45
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Kitapçıya ihtiyaç var.",
+   "ar": "نحن نحتاج مكتبة.",
+   "start": 347.13,
+   "end": 349.17
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Bir daha: Kitapçıya ihtiyaç var. Sıra sizde.",
+   "ar": "مرة أخرى: نحن نحتاج مكتبة. دوركم.",
+   "start": 349.52,
+   "end": 354.4
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Sen memnun değil misin?",
+   "ar": "ألا أنت راضٍ؟",
+   "start": 360.08,
+   "end": 362.0
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bir daha: Sen memnun değil misin? Sıra sizde.",
+   "ar": "مرة أخرى: ألا أنت راضٍ؟ دوركم.",
+   "start": 362.35,
+   "end": 367.31
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Memnunum ama yoruluyorum.",
+   "ar": "أنا راضٍ لكنني أتعب.",
+   "start": 372.99,
+   "end": 375.71
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Bir daha: Memnunum ama yoruluyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أنا راضٍ لكنني أتعب. دوركم.",
+   "start": 376.06,
+   "end": 380.94
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Her iş yorucu.",
+   "ar": "كل عمل متعب.",
+   "start": 386.62,
+   "end": 388.7
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Bir daha: Her iş yorucu. Sıra sizde.",
+   "ar": "مرة أخرى: كل عمل متعب. دوركم.",
+   "start": 389.05,
+   "end": 393.89
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "İnsan işini sevmeli.",
+   "ar": "على الإنسان أن يحب عمله.",
+   "start": 399.57,
+   "end": 401.73
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Bir daha: İnsan işini sevmeli. Sıra sizde.",
+   "ar": "مرة أخرى: على الإنسان أن يحب عمله. دوركم.",
+   "start": 402.08,
+   "end": 407.48
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Cumartesi. Yeni kitapçı açılıyor.",
+   "ar": "السبت. المكتبة الجديدة تفتح.",
+   "start": 408.48,
+   "end": 411.52
+  },
+  {
+   "n": 101,
+   "speaker": "Kerem",
+   "en": "Dükkân güzel olmuş.",
+   "ar": "المتجر صار جميلاً.",
+   "start": 411.87,
+   "end": 413.59
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Evet, raflar ahşap. Işık da iyi.",
+   "ar": "نعم، الرفوف خشبية. والإضاءة جيدة أيضاً.",
+   "start": 413.94,
+   "end": 417.3
+  },
+  {
+   "n": 103,
+   "speaker": "Kerem",
+   "en": "Sahibi geldi. Adı Nehir.",
+   "ar": "جاءت صاحبتها. اسمها نهر.",
+   "start": 417.65,
+   "end": 420.09
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Memnun oldum. Ben Elif, komşuyum.",
+   "ar": "تشرّفت. أنا إليف، جارة.",
+   "start": 420.44,
+   "end": 423.92
+  },
+  {
+   "n": 105,
+   "speaker": "Kerem",
+   "en": "Ben Kerem. Okulda öğretmenim.",
+   "ar": "أنا كريم. أستاذ في المدرسة.",
+   "start": 424.27,
+   "end": 427.07
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Kaç yıldır kitapçı işi yapıyorsunuz?",
+   "ar": "منذ كم سنة تعملين في بيع الكتب؟",
+   "start": 427.42,
+   "end": 430.42
+  },
+  {
+   "n": 107,
+   "speaker": "Kerem",
+   "en": "Bu benim ilk dükkânım. Önceden öğretmendim.",
+   "ar": "هذا متجري الأول. كنت أستاذة سابقاً.",
+   "start": 430.77,
+   "end": 434.49
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Neden bıraktınız?",
+   "ar": "لماذا تركتِ؟",
+   "start": 434.84,
+   "end": 436.4
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "en": "Sınıf çok kalabalıktı. Kitaplarla çalışmak istedim.",
+   "ar": "الصف كان مزدحماً جداً. أردت العمل مع الكتب.",
+   "start": 436.75,
+   "end": 440.83
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Anlıyorum.",
+   "ar": "أفهم ذلك.",
+   "start": 441.18,
+   "end": 442.26
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "en": "Siz ne iş yapıyorsunuz?",
+   "ar": "وأنتِ ماذا تعملين؟",
+   "start": 442.61,
+   "end": 444.65
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Ben eczacıyım. Eczane köşede.",
+   "ar": "أنا صيدلانية. الصيدلية عند الزاوية.",
+   "start": 445.0,
+   "end": 448.76
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "O zaman komşuyuz. Hoş geldiniz.",
+   "ar": "إذن نحن جيران. أهلاً بكم.",
+   "start": 449.11,
+   "end": 451.87
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Kitabınız çok güzel. Başarılar.",
+   "ar": "متجركم جميل جداً. بالتوفيق.",
+   "start": 452.22,
+   "end": 455.3
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Teşekkür ederim. Her cumartesi açığız.",
+   "ar": "شكراً لكم. نحن مفتوحون كل سبت.",
+   "start": 455.65,
+   "end": 458.49
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Çocuklar için kitap var mı?",
+   "ar": "هل توجد كتب للأطفال؟",
+   "start": 458.84,
+   "end": 461.12
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Var, arkada. Resimli kitaplar.",
+   "ar": "نعم، في الخلف. كتب مصوّرة.",
+   "start": 461.47,
+   "end": 464.47
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Emre ve Zeynep için bakayım.",
+   "ar": "سأبحث لأمره وزينب.",
+   "start": 464.82,
+   "end": 467.26
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Yardım edeyim.",
+   "ar": "سأساعدك.",
+   "start": 467.61,
+   "end": 468.85
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Çok naziksiniz.",
+   "ar": "أنتم لطفاء جداً.",
+   "start": 469.2,
+   "end": 470.84
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Elif iki kitap alıyor. Çocuklar çok sevinecek.",
+   "ar": "تشتري إليف كتابين. سيكون الأطفال سعداء جداً.",
+   "start": 471.19,
+   "end": 475.35
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Bu üçüncü bölümdü. Son önemli cümleler.",
+   "ar": "كان هذا الجزء الثالث. آخر الجمل المهمة.",
+   "start": 476.35,
+   "end": 480.03
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Dükkân güzel olmuş.",
+   "ar": "المتجر صار جميلاً.",
+   "start": 480.38,
+   "end": 482.18
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bir daha: Dükkân güzel olmuş. Sıra sizde.",
+   "ar": "مرة أخرى: المتجر صار جميلاً. دوركم.",
+   "start": 482.53,
+   "end": 487.13
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Bu benim ilk dükkânım.",
+   "ar": "هذا متجري الأول.",
+   "start": 492.81,
+   "end": 495.01
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu benim ilk dükkânım. Sıra sizde.",
+   "ar": "مرة أخرى: هذا متجري الأول. دوركم.",
+   "start": 495.36,
+   "end": 500.48
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Önceden öğretmendim.",
+   "ar": "كنت أستاذة سابقاً.",
+   "start": 506.16,
+   "end": 508.12
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Bir daha: Önceden öğretmendim. Sıra sizde.",
+   "ar": "مرة أخرى: كنت أستاذة سابقاً. دوركم.",
+   "start": 508.47,
+   "end": 513.43
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Sınıf çok kalabalıktı.",
+   "ar": "الصف كان مزدحماً جداً.",
+   "start": 519.11,
+   "end": 521.43
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bir daha: Sınıf çok kalabalıktı. Sıra sizde.",
+   "ar": "مرة أخرى: الصف كان مزدحماً جداً. دوركم.",
+   "start": 521.78,
+   "end": 526.66
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Kitaplarla çalışmak istedim.",
+   "ar": "أردت العمل مع الكتب.",
+   "start": 532.34,
+   "end": 534.62
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bir daha: Kitaplarla çalışmak istedim. Sıra sizde.",
+   "ar": "مرة أخرى: أردت العمل مع الكتب. دوركم.",
+   "start": 534.97,
+   "end": 539.33
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Çocuklar için kitap var mı?",
+   "ar": "هل توجد كتب للأطفال؟",
+   "start": 545.01,
+   "end": 547.41
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar için kitap var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل توجد كتب للأطفال؟ دوركم.",
+   "start": 547.76,
+   "end": 552.8
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Çok naziksiniz.",
+   "ar": "أنتم لطفاء جداً.",
+   "start": 558.48,
+   "end": 560.2
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bir daha: Çok naziksiniz. Sıra sizde.",
+   "ar": "مرة أخرى: أنتم لطفاء جداً. دوركم.",
+   "start": 560.55,
+   "end": 564.83
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Başarılar.",
+   "ar": "بالتوفيق.",
+   "start": 570.51,
+   "end": 571.67
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Bir daha: Başarılar. Sıra sizde.",
+   "ar": "مرة أخرى: بالتوفيق. دوركم.",
+   "start": 572.02,
+   "end": 575.46
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Son olarak sekiz cümle. Okumadan tekrar edin.",
+   "ar": "في النهاية ثماني جمل. كرّروا بعدي، دون قراءة.",
+   "start": 576.46,
+   "end": 580.9
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Ben öğretmenim.",
+   "ar": "أنا أستاذ.",
+   "start": 581.25,
+   "end": 583.17
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Ben eczacıyım.",
+   "ar": "أنا صيدلانية.",
+   "start": 583.52,
+   "end": 585.2
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Hastanede çalışıyorum.",
+   "ar": "أعمل في المستشفى.",
+   "start": 585.55,
+   "end": 587.63
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Kaç yıldır çalışıyorsun?",
+   "ar": "منذ كم سنة تعمل؟",
+   "start": 587.98,
+   "end": 590.1
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "İşimi seviyorum.",
+   "ar": "أحب عملي.",
+   "start": 590.45,
+   "end": 591.97
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Her iş yorucu.",
+   "ar": "كل عمل متعب.",
+   "start": 592.32,
+   "end": 594.08
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Yeni bir dükkân açılıyor.",
+   "ar": "متجر جديد سيُفتح.",
+   "start": 594.43,
+   "end": 596.47
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Başarılar dilerim.",
+   "ar": "أتمنى لك التوفيق.",
+   "start": 596.82,
+   "end": 598.34
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Son alıştırma: altı cümle. Meslekler.",
+   "ar": "آخر تدريب: ست جمل عن المهن.",
+   "start": 599.34,
+   "end": 603.3
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Doktor hastanede çalışıyor.",
+   "ar": "الطبيب يعمل في المستشفى.",
+   "start": 603.65,
+   "end": 606.45
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Hemşire gece çalışıyor.",
+   "ar": "الممرضة تعمل ليلاً.",
+   "start": 606.8,
+   "end": 609.36
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Şoför otobüs kullanıyor.",
+   "ar": "السائق يقود الحافلة.",
+   "start": 609.71,
+   "end": 612.27
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Aşçı mutfakta çalışıyor.",
+   "ar": "الطبّاخ يعمل في المطبخ.",
+   "start": 612.62,
+   "end": 615.46
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Öğretmen okulda ders veriyor.",
+   "ar": "الأستاذ يدرّس في المدرسة.",
+   "start": 615.81,
+   "end": 618.81
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Eczacı ilaç satıyor.",
+   "ar": "الصيدلاني يبيع الدواء.",
+   "start": 619.16,
+   "end": 621.92
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Şimdi tekrar zamanı. Bugünün hikâyesinden on önemli cümle.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 622.92,
+   "end": 628.12
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Her cümleyi iki kere söylüyorum. İkinci seferde siz de söyleyin.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 628.47,
+   "end": 633.91
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Numara bir. Ne iş yapıyorsun?",
+   "ar": "رقم واحد. ماذا تعمل؟",
+   "start": 634.26,
+   "end": 637.22
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Bir daha: Ne iş yapıyorsun? Sıra sizde.",
+   "ar": "مرة أخرى: ماذا تعمل؟ دوركم.",
+   "start": 637.57,
+   "end": 642.45
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Numara iki. Ben eczacıyım.",
+   "ar": "رقم اثنان. أنا صيدلانية.",
+   "start": 648.13,
+   "end": 651.13
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Bir daha: Ben eczacıyım. Sıra sizde.",
+   "ar": "مرة أخرى: أنا صيدلانية. دوركم.",
+   "start": 651.48,
+   "end": 656.2
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Numara üç. Nerede çalışıyorsun?",
+   "ar": "رقم ثلاثة. أين تعمل؟",
+   "start": 661.88,
+   "end": 665.24
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Bir daha: Nerede çalışıyorsun? Sıra sizde.",
+   "ar": "مرة أخرى: أين تعمل؟ دوركم.",
+   "start": 665.59,
+   "end": 669.79
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Numara dört. Altı yıldır çalışıyorum.",
+   "ar": "رقم أربعة. أعمل منذ ست سنوات.",
+   "start": 675.47,
+   "end": 678.91
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Bir daha: Altı yıldır çalışıyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أعمل منذ ست سنوات. دوركم.",
+   "start": 679.26,
+   "end": 685.74
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Numara beş. Doktor hastanede çalışıyor.",
+   "ar": "رقم خمسة. الطبيب يعمل في المستشفى.",
+   "start": 691.42,
+   "end": 695.9
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Bir daha: Doktor hastanede çalışıyor. Sıra sizde.",
+   "ar": "مرة أخرى: الطبيب يعمل في المستشفى. دوركم.",
+   "start": 696.25,
+   "end": 701.45
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Numara altı. Gece çalışmak zor.",
+   "ar": "رقم ستة. العمل ليلاً صعب.",
+   "start": 707.13,
+   "end": 710.69
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Bir daha: Gece çalışmak zor. Sıra sizde.",
+   "ar": "مرة أخرى: العمل ليلاً صعب. دوركم.",
+   "start": 711.04,
+   "end": 715.84
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Numara yedi. İşimi seviyorum.",
+   "ar": "رقم سبعة. أحب عملي.",
+   "start": 721.52,
+   "end": 724.28
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Bir daha: İşimi seviyorum. Sıra sizde.",
+   "ar": "مرة أخرى: أحب عملي. دوركم.",
+   "start": 724.63,
+   "end": 729.19
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Numara sekiz. Yeni bir dükkân açılıyor.",
+   "ar": "رقم ثمانية. متجر جديد سيُفتح.",
+   "start": 734.87,
+   "end": 738.15
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Bir daha: Yeni bir dükkân açılıyor. Sıra sizde.",
+   "ar": "مرة أخرى: متجر جديد سيُفتح. دوركم.",
+   "start": 738.5,
+   "end": 743.62
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Numara dokuz. Çocuklar için kitap var mı?",
+   "ar": "رقم تسعة. هل توجد كتب للأطفال؟",
+   "start": 749.3,
+   "end": 752.94
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Bir daha: Çocuklar için kitap var mı? Sıra sizde.",
+   "ar": "مرة أخرى: هل توجد كتب للأطفال؟ دوركم.",
+   "start": 753.29,
+   "end": 758.61
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Numara on. Başarılar.",
+   "ar": "رقم عشرة. بالتوفيق.",
+   "start": 764.29,
+   "end": 766.77
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Bir daha: Başarılar. Sıra sizde.",
+   "ar": "مرة أخرى: بالتوفيق. دوركم.",
+   "start": 767.12,
+   "end": 770.8
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Bugün için ödevleriniz bunlar.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 771.8,
+   "end": 774.32
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Birinci ödev: kendi mesleğinizi anlatın.",
+   "ar": "الواجب الأول: تحدّثوا عن مهنتكم.",
+   "start": 774.67,
+   "end": 778.11
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "İkinci ödev: beş meslek yazın.",
+   "ar": "الواجب الثاني: اكتبوا خمس مهن.",
+   "start": 778.46,
+   "end": 781.74
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Üçüncü ödev: «nerede çalışıyorsun» sorusunu sorun.",
+   "ar": "الواجب الثالث: اسألوا سؤال «أين تعمل».",
+   "start": 782.09,
+   "end": 786.41
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Dördüncü ödev: mahallenizdeki işleri sayın.",
+   "ar": "الواجب الرابع: اذكروا الأعمال في حيّكم.",
+   "start": 786.76,
+   "end": 790.56
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Cümlelerinizi bugün üç kere yüksek sesle söyleyin. Yüksek ses sırdır.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 790.91,
+   "end": 796.91
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Bazı bölümler zor geldiyse, yarın bölümü bir daha dinleyin.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 797.26,
+   "end": 801.82
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif yol soruyor ve yol tarif ediyor.",
+   "ar": "في الحلقة القادمة تسأل إليف عن الطريق وتشرحه.",
+   "start": 802.17,
+   "end": 806.61
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla olan yolculuğunuzun bir parçası.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 806.96,
+   "end": 811.76
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve podcasti dinleyin.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 812.11,
+   "end": 818.19
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Azar azar, gün be gün Türkçe konuşacaksınız.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 818.54,
+   "end": 822.34
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkürler. A1 seviyesi.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المبتدئ الأول.",
+   "start": 822.69,
+   "end": 827.17
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Çalışmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 827.52,
+   "end": 832.08
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Son bir kere sloganımız: dinle, tekrar et, hatırla.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 832.43,
+   "end": 838.15
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Dinle. Tekrar et. Hatırla.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 838.5,
+   "end": 842.1
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da gelecek bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة على «توركجه كولاي».",
+   "start": 842.45,
+   "end": 845.65
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "baf590ba",
+  "prefix": "tr-a1-ep08"
+ }
+}

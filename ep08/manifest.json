@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep08",
+ "order": 8,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "İş ve Meslekler",
+ "titleAr": "العمل والمهن",
+ "durationSeconds": 845.65,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17506828,
+   "sha256": "42d2f554dec1d21ed618689ef2024d00ac7dd3ce5f4f0f2d97b8943791d31a2c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12155829,
+   "sha256": "ceaf5d815973922327bfb0b884362dc44ca79819b0e4b46c3edeeb46ecfe2a9b"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9808334,
+   "sha256": "93682d2e45a702e6885b0911a5bfaf8337f1617dac92ed8273027baf84433fe8"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 192,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "baf590ba",
+  "prefix": "tr-a1-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 16235,
+ "arVttSha256": "c55049c3455072da8a1ee295041b6ca5c4e8b2969aae1d6abe36ccc70471945d",
+ "arabicLatinLines": []
+}
