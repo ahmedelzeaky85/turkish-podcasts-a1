@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep03",
+ "order": 3,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Şehirde Nerede?",
+ "titleAr": "أين في المدينة؟",
+ "durationSeconds": 857.43,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17842186,
+   "sha256": "03f5d9a4a45cba87a327692038dc9df4b7efc01cae110ac3268aeee6d8b6b8fa"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12288995,
+   "sha256": "c459a85f8d1998c31ed7f594e44f7572f8fd260fdd731fe49adc7f592350294f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9911079,
+   "sha256": "3dc5f8630a5b80a3f2611d2ef73ef7922c670d60b90be9224ad9b8e9a7f9aa93"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 194,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 194,
+  "ver": "84f7d70e",
+  "prefix": "tr-a1-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 16962,
+ "arVttSha256": "53a9b282868dfc07b69b9d8e8c6c258e292e673025328ca9d5ec6fd96ac044e0",
+ "arabicLatinLines": []
+}
