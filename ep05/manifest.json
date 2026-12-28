@@ -1,0 +1,41 @@
+{
+ "id": "tr-a1-ep05",
+ "order": 5,
+ "level": "A1",
+ "language": "tr",
+ "titleEn": "Kafede",
+ "titleAr": "في المقهى",
+ "durationSeconds": 836.02,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17195708,
+   "sha256": "bc93b9a6197e24080861f0d9a3ab80baf9a14a1b1aad7353554e3769eb183df7"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11895121,
+   "sha256": "655d43b1e6e6c340cd3900fb2dbcea4e68aa6eda6079b518c4ecb79afdf96c6c"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9568184,
+   "sha256": "d57bafae39af865f2106df9a2ad79044ce2df9788f0200f695fb434e3efabaab"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 199,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-a1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 199,
+  "ver": "21a63601",
+  "prefix": "tr-a1-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 16775,
+ "arVttSha256": "7a2b12569c046488dd8d6b29b1758f5ca327c7d45f8b1f34eb87f66123e163fa",
+ "arabicLatinLines": []
+}
